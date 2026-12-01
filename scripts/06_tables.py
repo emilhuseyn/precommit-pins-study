@@ -91,6 +91,70 @@ for d in DR:
     if d["state"] == "disagrees":
         dis[(d["repo"], d["tool"])].append(d["specifier"])
 M.update(nDisagreeExact=num(sum(1 for v in dis.values() if any(s.startswith("==") for s in v))))
+# Amendment A2: RQ5 (history) and RQ6 (frozen tags)
+HI = json.load(open(os.path.join(R, "history.json"), encoding="utf-8"))
+R6 = json.load(open(os.path.join(R, "rq6.json"), encoding="utf-8"))
+CH = list(csv.DictReader(open(os.path.join(R, "rq5_changes.csv"), encoding="utf-8")))
+hmw = HI["latency_mw_bot_vs_person"]
+dirn = HI["direction"]
+bot_repos = {c["repo"] for c in CH if c["actor"] != "person"}
+M.update(nHistRepos=num(HI["repos_with_history"]), nHistFail=num(sum(HI["history_failures"].values())),
+         nUnparsableVersions=num(HI["unparsable_versions"]),
+         medConfigCommits=num(HI["commits_touching_config_median"]),
+         medConfigAgeYears=num(HI["config_age_days_median"] / 365.25, 1),
+         nReposAnyChange=num(HI["repos_with_any_pin_change"]["k"]), pReposAnyChange=p(HI["repos_with_any_pin_change"]),
+         nPinChanges=num(HI["pin_changes"]), nUp=num(dirn.get("up", 0)), nDown=num(dirn.get("down", 0)),
+         nSameVersion=num(dirn.get("same version", 0)), nUnknownDir=num(dirn.get("unknown", 0)),
+         pUp=num(100 * dirn.get("up", 0) / HI["pin_changes"], 1) + r"\%",
+         nBotRepos=num(len(bot_repos)), pBotRepos=num(100 * len(bot_repos) / HI["repos_with_history"], 1) + r"\%",
+         nLatBot=num(HI["latency_n"]["bot"]), nLatPerson=num(HI["latency_n"]["person"]),
+         medLatBot=num(HI["latency_median_days"]["bot"], 1), medLatPerson=num(HI["latency_median_days"]["person"], 1),
+         nLatNegative=num(HI["latency_negative"]),
+         hmwZ=num(hmw["z"], 2), hmwR=num(hmw["rank_biserial"], 2),
+         hmwP=r"<0.001" if hmw["p"] < 0.001 else num(hmw["p"], 3),
+         medSkipBot=num(HI["skipped_median_by_actor"]["bot"]), medSkipPerson=num(HI["skipped_median_by_actor"]["person"]),
+         tagsReadOn=R6["raw_tags_read_on"])
+for k, v in HI["actor"].items():
+    M["pActor" + "".join(w.capitalize() for w in k.replace("-", " ").replace(".", " ").split())] = p(v)
+pc6 = R6["pairs_by_class"]
+M.update(nFrozenPairs=num(R6["frozen_pairs"]), nFrozenSame=num(pc6.get("same commit", 0)),
+         nFrozenTagObject=num(pc6.get("same commit (hash is the annotated tag object)", 0)),
+         nFrozenVPrefix=num(pc6.get("same commit (comment adds or drops the v prefix)", 0)),
+         nFrozenMoved=num(pc6.get("tag moved to another commit", 0)),
+         nFrozenMovedByDesign=num(R6["moved_pairs_moving_by_design"]),
+         nFrozenMovedRelease=num(R6["moved_pairs_release_tag"]),
+         nFrozenOtherTag=num(pc6.get("hash is the commit of another tag", 0)),
+         nFrozenNeverTag=num(pc6.get("comment names a version that was never a tag", 0)),
+         nFrozenDeleted=num(pc6.get("tag deleted", 0)),
+         nFrozenUnreadable=num(pc6.get("hook repository unreadable", 0)),
+         nFrozenMismatchNaive=num(R6["frozen_pairs"] - pc6.get("same commit", 0) - pc6.get("hook repository unreadable", 0)),
+         nSnapFrozen=num(R6["snapshot_frozen_comment_pins"]),
+         nSnapFrozenTagObject=num(R6["snapshot_frozen_comment_by_class"].get("same commit (hash is the annotated tag object)", 0)))
+assert R6["unclassified"] == 0, "RQ6 has unclassified frozen pairs"
+
+# Table: pin changes by actor
+lat_by = HI["latency_median_days_by_actor"]
+with open(os.path.join(T, "actors.tex"), "w", encoding="utf-8", newline="\n") as fh:
+    fh.write("\\begin{tabular}{@{}lrrrr@{}}\n\\toprule\nAuthor of the change & Pin changes & Share & "
+             "Changes with a latency & Median latency (days)\\\\\n\\colrule\n")
+    for k, v in HI["actor"].items():
+        fh.write(f"{k[0].upper() + k[1:] if k != 'pre-commit.ci' else k} & {num(v['k'])} & {p(v)} & "
+                 f"{num(HI['latency_n_by_actor'][k])} & {num(lat_by[k], 1)}\\\\\n")
+    fh.write(f"\\colrule\nAll & {num(HI['pin_changes'])} & 100\\% & "
+             f"{num(sum(HI['latency_n_by_actor'].values()))} & \\\\\n\\botrule\n\\end{{tabular}}\n")
+
+# Table: RQ6 classification of frozen pairs
+ORDER = ["same commit", "same commit (hash is the annotated tag object)", "same commit (comment adds or drops the v prefix)",
+         "tag moved to another commit", "hash is the commit of another tag", "comment names a version that was never a tag",
+         "tag deleted", "hook repository unreadable"]
+assert set(pc6) <= set(ORDER), set(pc6) - set(ORDER)
+with open(os.path.join(T, "frozen.tex"), "w", encoding="utf-8", newline="\n") as fh:
+    fh.write("\\begin{tabular}{@{}lrr@{}}\n\\toprule\nWhere the named tag points today & Pairs & (hook, tag) cases\\\\\n\\colrule\n")
+    for k in ORDER:
+        if k in pc6:
+            fh.write(f"{k[0].upper() + k[1:]} & {num(pc6[k])} & {num(R6['hook_tag_cases_by_class'][k])}\\\\\n")
+    fh.write(f"\\colrule\nAll frozen pairs & {num(R6['frozen_pairs'])} & \\\\\n\\botrule\n\\end{{tabular}}\n")
+
 with open(os.path.join(B, "numbers.tex"), "w", encoding="utf-8", newline="\n") as fh:
     fh.write("% generated by scripts/06_tables.py from results/numbers.json - do not edit\n")
     for k, v in M.items():

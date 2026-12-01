@@ -240,4 +240,5 @@ def main():
           sum(1 for v in own.values() if v["status"] == 301))
 
 
-main()
+if __name__ == "__main__":
+    main()

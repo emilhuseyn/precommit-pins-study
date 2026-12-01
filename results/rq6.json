@@ -1,0 +1,36 @@
+{
+ "frozen_pairs": 786,
+ "pairs_by_class": {
+  "same commit": 616,
+  "same commit (hash is the annotated tag object)": 108,
+  "tag moved to another commit": 31,
+  "same commit (comment adds or drops the v prefix)": 20,
+  "hook repository unreadable": 6,
+  "hash is the commit of another tag": 2,
+  "comment names a version that was never a tag": 2,
+  "tag deleted": 1
+ },
+ "hook_tag_cases_by_class": {
+  "same commit": 616,
+  "same commit (hash is the annotated tag object)": 108,
+  "same commit (comment adds or drops the v prefix)": 20,
+  "hook repository unreadable": 6,
+  "tag moved to another commit": 3,
+  "hash is the commit of another tag": 2,
+  "comment names a version that was never a tag": 2,
+  "tag deleted": 1
+ },
+ "moved_pairs_moving_by_design": 30,
+ "moved_pairs_release_tag": 1,
+ "moved_release_tag_cases": [
+  "github.com/zizmorcore/zizmor-pre-commit v1.17.0"
+ ],
+ "moved_release_tag_configurations": 1,
+ "unclassified": 0,
+ "raw_tags_read_on": "2026-12-01",
+ "snapshot_frozen_comment_pins": 81,
+ "snapshot_frozen_comment_by_class": {
+  "same commit (hash is the annotated tag object)": 80,
+  "tag moved to another commit": 1
+ }
+}

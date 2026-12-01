@@ -1,0 +1,787 @@
+hook,sha,tag,status,now,repos,first_seen,example_repo
+github.com/abravalheri/validate-pyproject,17e12779811926f000bdfa1795f9e3735dd71ac3,0.26,same commit,17e12779811926f000bdfa1795f9e3735dd71ac3,7,2026-09-23T08:32:58+02:00,astral-sh/ruff
+github.com/abravalheri/validate-pyproject,4b2e70d08cb2ccd26d1fba73588de41c7a5d50b7,v0.25,same commit,4b2e70d08cb2ccd26d1fba73588de41c7a5d50b7,8,2026-06-30T00:40:12-07:00,astral-sh/ruff
+github.com/abravalheri/validate-pyproject,78f5e0f104cfa803d0597eaa924b4de3becd3e3e,v0.24.1,same commit,78f5e0f104cfa803d0597eaa924b4de3becd3e3e,2,2026-01-20T09:29:55+01:00,guillp/requests_oauth2client
+github.com/abravalheri/validate-pyproject,82d21874c3242e4dc27bb47641c996902ef64eef,v0.27,same commit,82d21874c3242e4dc27bb47641c996902ef64eef,3,2026-10-27T15:14:59-04:00,pypa/build
+github.com/adamchainz/blacken-docs,78a9dcbecf4f755f65d1f3dec556bc249d723600,1.19.1,tag points elsewhere,0bc601e0cc771b26b206a46d3b298ef951b43c7c,10,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/adamchainz/blacken-docs,960ead214cd1184149d366c6d27ca6c369ce46b6,1.16.0,same commit,960ead214cd1184149d366c6d27ca6c369ce46b6,1,2023-08-17T08:37:42-07:00,numpy/numpydoc
+github.com/adamchainz/blacken-docs,dda8db18cfc68df532abf33b185ecd12d5b7b326,1.20.0,tag points elsewhere,fda77690955e9b63c6687d8806bafd56a526e45f,13,2025-10-07T11:07:58+01:00,adamchainz/django-browser-reload
+github.com/adamchainz/blacken-docs,fda77690955e9b63c6687d8806bafd56a526e45f,1.20.0,same commit,fda77690955e9b63c6687d8806bafd56a526e45f,6,2025-12-14T09:36:08+01:00,apache/airflow
+github.com/adamchainz/djade-pre-commit,097fdcef353da8e007b548283e95dd2d21a11166,1.5.0,tag points elsewhere,46ae142971f704efc7d0ba189a7e8191b746d27c,2,2025-09-06T22:30:20Z,adamchainz/django-browser-reload
+github.com/adamchainz/djade-pre-commit,434f2162d6f7959cc2ec23763dc483666813b1d6,1.4.0,tag points elsewhere,78f778fe7e7638f8b5611a7b93ba7e23aee00589,2,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/adamchainz/djade-pre-commit,47481957f135f6af9121b2af9c415155d260cc8e,1.6.0,tag points elsewhere,fc2b7d8c505e637f83379d5cbe8936ac7a3a0955,2,2025-10-07T11:07:58+01:00,adamchainz/django-browser-reload
+github.com/adamchainz/djade-pre-commit,52a7ce253113456c2a1113186a4a19b15c8b68af,1.9.0,tag points elsewhere,b8bfd27da9514450edbc0fe5254bc3ba3d3032c6,2,2026-03-08T21:01:00Z,adamchainz/django-browser-reload
+github.com/adamchainz/djade-pre-commit,728ec80e88767be989d18b53ed47753c85f3f0b8,1.10.0,tag points elsewhere,9f474ebafbfcc67f1323dbdc8acee975db3c95b2,2,2026-11-04T18:12:08Z,adamchainz/django-browser-reload
+github.com/adamchainz/djade-pre-commit,b6828b1064af86487535f33efae05afe54822659,1.7.0,tag points elsewhere,6eccb07d7204d8833a6d623ac9813a9e62ca8ca4,2,2026-01-05T18:20:11Z,adamchainz/django-browser-reload
+github.com/adamchainz/django-upgrade,4864562a5d05a7ff3bce99bc31f892eeb396fc00,1.30.0,tag points elsewhere,1db0cbd209d6c4dc78191593942e6269fae99e8d,5,2026-03-08T21:01:00Z,adamchainz/django-browser-reload
+github.com/adamchainz/django-upgrade,553731fe59437e0bd2cf18b10144116422bed259,1.29.1,tag points elsewhere,05589e6da630cc5b9b589e183fa7c81f0b1fbed7,5,2025-11-15T22:55:55Z,adamchainz/django-browser-reload
+github.com/adamchainz/django-upgrade,5a815b88d9286ba45b8c1a4b56e695ff5645c65e,1.33.0,tag points elsewhere,5ccd385680292c5e5b10bedf0a3e509b5e6e9da8,5,2026-10-25T23:27:07Z,adamchainz/django-browser-reload
+github.com/adamchainz/django-upgrade,700530171ecf380bc829a64388f49d14ecd61c53,1.25.0,tag points elsewhere,779b1ca7b3680799b0febc98070409b94f1841c1,5,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/adamchainz/django-upgrade,801c22cf0b32793544572cb0a81655e51879f561,1.27.0,tag points elsewhere,afa51574551c60662d9cd865c156bad27cfb9ef3,5,2025-09-06T22:30:20Z,adamchainz/django-browser-reload
+github.com/adamchainz/django-upgrade,bdcc9646c249f00ec9781751791e7b75b48b3722,1.31.1,tag points elsewhere,5adcd2667f92470d6637737d60c5d3fc00105e6b,4,2026-07-24T22:22:06+01:00,adamchainz/django-browser-reload
+github.com/adamchainz/django-upgrade,c03f1b1e703cd967c5fd94e29c61f111e8b0eaf0,1.29.0,tag points elsewhere,f5d4d0e4f3dd60ab07607067895bb4ca2f54a5ab,5,2025-10-07T11:07:58+01:00,adamchainz/django-browser-reload
+github.com/adamchainz/django-upgrade,e668ea858b908d23a9702b24214f4fc5d07ed50f,1.32.0,tag points elsewhere,423ab5081e037d3c692113d654d49ea9e3ee0066,3,2026-09-08T23:28:58+01:00,adamchainz/django-browser-reload
+github.com/adrienverge/yamllint,79a6b2b1392eaf49cdd32ac4f14be1a809bbd8f7,v1.37.1,same commit,79a6b2b1392eaf49cdd32ac4f14be1a809bbd8f7,1,2025-08-11T23:23:42+02:00,apache/airflow
+github.com/adrienverge/yamllint,cba56bcde1fdd01c1deb3f945e69764c291a6530,v1.38.0,same commit,cba56bcde1fdd01c1deb3f945e69764c291a6530,4,2026-07-20T19:10:55-04:00,SciTools/cartopy
+github.com/aio-libs/sort-all,5d8f20f6bb58adc5f2d74542bdfade65a0244366,v1.3.0,same commit,5d8f20f6bb58adc5f2d74542bdfade65a0244366,1,2026-07-20T19:10:55-04:00,SciTools/cartopy
+github.com/asottile/pyupgrade,12af25eb252deaaecb6b259df40d01f42e716dc3,v3.15.2,same commit,12af25eb252deaaecb6b259df40d01f42e716dc3,1,2024-04-01T13:35:38-04:00,numpy/numpydoc
+github.com/asottile/pyupgrade,19364aa1b2ac289ce75e6bbe93994f7b4b9425f6,v3.19.0,same commit,19364aa1b2ac289ce75e6bbe93994f7b4b9425f6,2,2024-12-29T17:24:47Z,cucumber/gherkin
+github.com/asottile/pyupgrade,1bbebc88c6925a4e56fd5446b830b12c38c1c24a,v3.15.0,same commit,1bbebc88c6925a4e56fd5446b830b12c38c1c24a,1,2023-11-06T11:43:29-08:00,numpy/numpydoc
+github.com/asottile/pyupgrade,37bfa06d791fd38fb4e54910b36a2ff57641b074,v3.20.0,same commit,37bfa06d791fd38fb4e54910b36a2ff57641b074,2,2025-07-25T11:18:33-05:00,pycountry/pycountry
+github.com/asottile/pyupgrade,75992aaa40730136014f34227e0135f63fc951b4,v3.21.2,same commit,75992aaa40730136014f34227e0135f63fc951b4,12,2026-06-20T18:13:13+05:30,HIPS/autograd
+github.com/asottile/pyupgrade,b3e813e5d60a472ba815a45d107bbdf106405973,v3.10.1,same commit,b3e813e5d60a472ba815a45d107bbdf106405973,1,2023-08-17T08:37:42-07:00,numpy/numpydoc
+github.com/asottile/pyupgrade,ce40a160603ab0e7d9c627ae33d7ef3906e2d2b2,v3.19.1,same commit,ce40a160603ab0e7d9c627ae33d7ef3906e2d2b2,12,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/asottile/pyupgrade,df17dfa3911b81b4a27190b0eea5b1debc7ffa0a,v3.15.1,same commit,df17dfa3911b81b4a27190b0eea5b1debc7ffa0a,1,2024-03-05T19:05:06-08:00,numpy/numpydoc
+github.com/asottile/pyupgrade,f22ea0651f4355c655cc581f67813c991c74a312,v3.22.0,same commit,f22ea0651f4355c655cc581f67813c991c74a312,5,2026-11-05T21:19:25+01:00,HIPS/autograd
+github.com/asottile/pyupgrade,ffb735bf0dc786a3a1e6b08043440b0bdef5bef8,v3.13.0,same commit,ffb735bf0dc786a3a1e6b08043440b0bdef5bef8,1,2023-10-02T16:18:48-04:00,numpy/numpydoc
+github.com/asottile/yesqa,265e9ff7c83add4949f81bb5fe14f4a743ffb04c,v1.4.0,same commit,265e9ff7c83add4949f81bb5fe14f4a743ffb04c,3,2022-08-14T15:30:18+03:00,executablebooks/mdurl
+github.com/asottile/yesqa,35cf7dc24fa922927caded7a21b2a8cb04bf8e10,v1.3.0,same commit,35cf7dc24fa922927caded7a21b2a8cb04bf8e10,5,2022-04-12T23:11:43+03:00,executablebooks/mdurl
+github.com/asottile/yesqa,644ede78511c02fc6f8e03e014cc1ddcfbf1e1f5,v1.2.3,same commit,644ede78511c02fc6f8e03e014cc1ddcfbf1e1f5,5,2021-07-20T00:05:15+03:00,executablebooks/mdurl
+github.com/asottile/yesqa,7a009f3ee493c796827ee334f9058b110a0e0db8,v1.2.1,same commit,7a009f3ee493c796827ee334f9058b110a0e0db8,1,2020-09-01T20:16:46+03:00,python-pillow/Pillow
+github.com/asottile/yesqa,b13a51aa54142c59219c764e9f9362c049b439ed,v1.2.0,same commit,b13a51aa54142c59219c764e9f9362c049b439ed,1,2020-06-08T21:08:58+10:00,python-pillow/Pillow
+github.com/asottile/yesqa,f2ae90cf9e1661ade79d0881186ce4fd7ba6ee79,v1.5.0,same commit,f2ae90cf9e1661ade79d0881186ce4fd7ba6ee79,4,2023-12-01T16:19:23+02:00,executablebooks/mdurl
+github.com/astral-sh/ruff-pre-commit,01a675ea018f2fb714478a5ffb83fcea8374bb06,v0.15.21,same commit,01a675ea018f2fb714478a5ffb83fcea8374bb06,12,2026-07-14T04:36:06+05:30,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,0431f238e57190b696d22a57a87eb3d0b22c0036,v0.3.1,same commit,0431f238e57190b696d22a57a87eb3d0b22c0036,1,2024-03-08T12:41:47+01:00,PyWavelets/pywt
+github.com/astral-sh/ruff-pre-commit,0470f7c8a653e950f7cc5a653204ceb3fde4c02a,v0.15.0,same commit,0470f7c8a653e950f7cc5a653204ceb3fde4c02a,1,2026-02-04T09:32:13Z,holoviz/holoviews
+github.com/astral-sh/ruff-pre-commit,0470f7c8a653e950f7cc5a653204ceb3fde4c02a,v0.15.1,tag points elsewhere,fa93bc3224c614a0e9786d3e2d3d48edcca246eb,1,2026-02-11T13:33:36Z,jax-ml/jax
+github.com/astral-sh/ruff-pre-commit,0671d8ab202c4ac093b78433ae5baf74f3fc7246,v0.15.15,same commit,0671d8ab202c4ac093b78433ae5baf74f3fc7246,19,2026-06-12T22:25:15+02:00,adamchainz/django-browser-reload
+github.com/astral-sh/ruff-pre-commit,0839f92796ae388643a08a21640a029b322be5c2,v0.15.2,same commit,0839f92796ae388643a08a21640a029b322be5c2,1,2026-02-25T11:29:46-08:00,pallets/werkzeug
+github.com/astral-sh/ruff-pre-commit,0b19ef1fd6ad680ed7752d6daba883ce1265a6de,v0.12.2,same commit,0b19ef1fd6ad680ed7752d6daba883ce1265a6de,11,2025-07-08T20:13:44-04:00,NVIDIA/cuda-python
+github.com/astral-sh/ruff-pre-commit,0c7b6c989466a93942def1f84baf36ddfcd60c83,v0.15.14,same commit,0c7b6c989466a93942def1f84baf36ddfcd60c83,3,2026-06-02T03:14:42Z,holoviz/holoviews
+github.com/astral-sh/ruff-pre-commit,0ccbb5b7942d83fbcf7cb5e0fd99633efd2351d7,v0.3.5,same commit,0ccbb5b7942d83fbcf7cb5e0fd99633efd2351d7,2,2024-04-05T05:45:56-07:00,scientific-python/lazy-loader
+github.com/astral-sh/ruff-pre-commit,12753357c00c3fb8615100354c9fdc6ab80b044d,v0.11.10,same commit,12753357c00c3fb8615100354c9fdc6ab80b044d,9,2025-05-19T12:21:36Z,adamchainz/django-browser-reload
+github.com/astral-sh/ruff-pre-commit,1a1f58ba4c35362efe8fed2279715a905baee93d,v0.14.8,same commit,1a1f58ba4c35362efe8fed2279715a905baee93d,2,2025-12-05T08:38:47+01:00,holoviz/holoviews
+github.com/astral-sh/ruff-pre-commit,1d42195ebc67a509991eaf68c2353e0181003a95,v0.1.14,same commit,1d42195ebc67a509991eaf68c2353e0181003a95,1,2024-01-26T12:48:28+01:00,scikit-image/scikit-image
+github.com/astral-sh/ruff-pre-commit,1dc9eb131c2ea4816c708e4d85820d2cc8542683,v0.5.0,same commit,1dc9eb131c2ea4816c708e4d85820d2cc8542683,3,2024-07-04T13:19:26-07:00,networkx/networkx
+github.com/astral-sh/ruff-pre-commit,1f1e8bf348ff38fc88619a38d3ca4d9c56abea49,v0.16.5,same commit,1f1e8bf348ff38fc88619a38d3ca4d9c56abea49,9,2026-08-31T20:32:25+02:00,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,22f0422809455ec89ffdcf5a00170ba816e42ddb,v0.15.16,same commit,22f0422809455ec89ffdcf5a00170ba816e42ddb,10,2026-06-17T22:35:56-04:00,boto/boto3
+github.com/astral-sh/ruff-pre-commit,24e02b24b8ab2b7c76225602d13fa60e12d114e6,v0.11.9,same commit,24e02b24b8ab2b7c76225602d13fa60e12d114e6,5,2025-05-16T10:48:56-07:00,jax-ml/jax
+github.com/astral-sh/ruff-pre-commit,25bcf95026b96e2dd3c0aec3090c3d6ef6ca2e6c,v0.17.3,same commit,25bcf95026b96e2dd3c0aec3090c3d6ef6ca2e6c,44,2026-11-05T21:19:25+01:00,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,2700fd5671c633760d912769c041bfcde2b9a01b,v0.15.22,same commit,2700fd5671c633760d912769c041bfcde2b9a01b,14,2026-07-21T10:13:15+02:00,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,2eeb5678de71a00c0902cbda7105d328432f72cb,v0.16.8,same commit,2eeb5678de71a00c0902cbda7105d328432f72cb,18,2026-10-01T19:37:40Z,SciTools/cartopy
+github.com/astral-sh/ruff-pre-commit,321478e58f4938179c6b86e4ddfa923d1547a49b,v0.16.6,same commit,321478e58f4938179c6b86e4ddfa923d1547a49b,21,2026-09-08T08:04:10+05:30,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,36243b70e5ce219623c3503f5afba0f8c96fda55,v0.14.7,same commit,36243b70e5ce219623c3503f5afba0f8c96fda55,9,2025-12-06T23:27:14Z,adamchainz/django-cors-headers
+github.com/astral-sh/ruff-pre-commit,36c161038ec6d1447949edd5c0060436cb483c9b,v0.0.289,same commit,36c161038ec6d1447949edd5c0060436cb483c9b,1,2023-09-18T06:07:02-07:00,PyWavelets/pywt
+github.com/astral-sh/ruff-pre-commit,38bfb07c0c64c304f47eb52090f8288150c77730,v0.17.1,same commit,38bfb07c0c64c304f47eb52090f8288150c77730,26,2026-10-20T19:49:46-07:00,astral-sh/ruff
+github.com/astral-sh/ruff-pre-commit,39d9ac5938dadb73df0564a45f163e25ff9fa6e2,v0.16.1,same commit,39d9ac5938dadb73df0564a45f163e25ff9fa6e2,29,2026-08-04T02:41:05+05:30,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,3b3f7c3f57fe9925356faf5fe6230835138be230,v0.15.17,same commit,3b3f7c3f57fe9925356faf5fe6230835138be230,10,2026-06-25T01:42:45-04:00,boto/boto3
+github.com/astral-sh/ruff-pre-commit,3b4bc031619cde2e0a9f3c4441ac7cc8227245a4,v0.14.1,same commit,3b4bc031619cde2e0a9f3c4441ac7cc8227245a4,2,2025-10-20T12:32:01-07:00,pallets/click
+github.com/astral-sh/ruff-pre-commit,44b5042edab9382aba712eed4f9c7bab7a3d6a3e,v0.17.0,same commit,44b5042edab9382aba712eed4f9c7bab7a3d6a3e,11,2026-10-14T12:13:48+01:00,astral-sh/ruff
+github.com/astral-sh/ruff-pre-commit,45ef068da5f21267bb2a7ec4a623092959f09ce5,v0.14.14,same commit,45ef068da5f21267bb2a7ec4a623092959f09ce5,11,2026-02-11T22:55:37Z,adamchainz/django-browser-reload
+github.com/astral-sh/ruff-pre-commit,488940d9de1b658fac229e34c521d75a6ea476f2,v0.14.5,same commit,488940d9de1b658fac229e34c521d75a6ea476f2,3,2025-11-17T09:53:55-08:00,pallets/click
+github.com/astral-sh/ruff-pre-commit,4924b0e01e032fea073ad04a1c5cfa7e4add0afb,v0.15.6,same commit,4924b0e01e032fea073ad04a1c5cfa7e4add0afb,3,2026-03-14T22:50:26-07:00,pallets/click
+github.com/astral-sh/ruff-pre-commit,4cbc74d53fe5634e58e0e65db7d28939c9cec3f7,v0.12.7,same commit,4cbc74d53fe5634e58e0e65db7d28939c9cec3f7,9,2025-08-05T12:00:30+01:00,adamchainz/django-browser-reload
+github.com/astral-sh/ruff-pre-commit,54a455f7ce629598b7535ff828fd5fb796f4b83f,v0.12.9,same commit,54a455f7ce629598b7535ff828fd5fb796f4b83f,2,2025-08-15T15:37:55-07:00,jax-ml/jax
+github.com/astral-sh/ruff-pre-commit,5ba58aca0bd5bc7c0e1c0fc45af2e88d6a2bde83,v0.14.10,same commit,5ba58aca0bd5bc7c0e1c0fc45af2e88d6a2bde83,16,2026-01-06T11:44:15-05:00,NVIDIA/cuda-python
+github.com/astral-sh/ruff-pre-commit,5e2fb545eba1ea9dc051f6f962d52fe8f76a9794,v0.15.13,same commit,5e2fb545eba1ea9dc051f6f962d52fe8f76a9794,7,2026-05-26T01:27:51Z,holoviz/holoviews
+github.com/astral-sh/ruff-pre-commit,65dbdb59d2f2d9c3bdc343c566821ad3319ddaa3,v0.16.3,same commit,65dbdb59d2f2d9c3bdc343c566821ad3319ddaa3,12,2026-08-17T20:52:38+02:00,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,6fcbf19c7cf351a8dc3517a0fed3ebfa05610de2,v0.0.290,same commit,6fcbf19c7cf351a8dc3517a0fed3ebfa05610de2,1,2023-09-18T10:53:30-07:00,PyWavelets/pywt
+github.com/astral-sh/ruff-pre-commit,6fec9b7edb08fd9989088709d864a7826dc74e80,v0.15.12,same commit,6fec9b7edb08fd9989088709d864a7826dc74e80,19,2026-05-13T11:17:37+01:00,adamchainz/django-browser-reload
+github.com/astral-sh/ruff-pre-commit,73413df07b4ab0bf103ca1ae73c7cec5c0ace593,v0.9.2,same commit,73413df07b4ab0bf103ca1ae73c7cec5c0ace593,1,2025-01-16T10:43:26-08:00,networkx/networkx
+github.com/astral-sh/ruff-pre-commit,73b0f6d59bbfcb75e17a4653d581c9dfaca13969,v0.12.5,same commit,73b0f6d59bbfcb75e17a4653d581c9dfaca13969,1,2025-08-12T11:06:27+02:00,cucumber/gherkin
+github.com/astral-sh/ruff-pre-commit,745be0411e3c150e246d527e531e5a221b8c3462,v0.15.19,same commit,745be0411e3c150e246d527e531e5a221b8c3462,4,2026-06-30T00:40:12-07:00,astral-sh/ruff
+github.com/astral-sh/ruff-pre-commit,75b98813cfb7e663870a28c74366a1e99d7bfe79,v0.6.9,same commit,75b98813cfb7e663870a28c74366a1e99d7bfe79,2,2024-10-07T14:06:39-04:00,numpy/numpydoc
+github.com/astral-sh/ruff-pre-commit,76e47323a83cd9795e4ff9a1de1c0d2eef610f17,v0.11.11,same commit,76e47323a83cd9795e4ff9a1de1c0d2eef610f17,3,2025-05-28T13:47:32-07:00,pallets/itsdangerous
+github.com/astral-sh/ruff-pre-commit,77039ccbba72c8aede339c5f8ae29b42aced0a2e,v0.15.18,same commit,77039ccbba72c8aede339c5f8ae29b42aced0a2e,10,2026-06-20T18:13:13+05:30,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,7c55798a78262d14b2074abf623d8a992ebb70d4,v0.16.2,same commit,7c55798a78262d14b2074abf623d8a992ebb70d4,11,2026-08-10T19:55:01+02:00,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,895ebb389825c29bd4e0addcf7579d6c69d199cc,v0.9.6,same commit,895ebb389825c29bd4e0addcf7579d6c69d199cc,1,2025-02-10T23:15:01Z,pytest-dev/pytest-bdd
+github.com/astral-sh/ruff-pre-commit,8983acb92ee4b01924893632cf90af926fa608f0,v0.7.0,same commit,8983acb92ee4b01924893632cf90af926fa608f0,1,2024-10-21T21:58:41+01:00,jax-ml/jax
+github.com/astral-sh/ruff-pre-commit,89c421dff2e1026ba12cdb9ebd731f4a83aa8021,v0.8.6,same commit,89c421dff2e1026ba12cdb9ebd731f4a83aa8021,5,2025-06-30T13:15:13+02:00,cucumber/gherkin
+github.com/astral-sh/ruff-pre-commit,8b5112a3b2ad121439a2092f8ff548c0d80f2514,v0.6.1,same commit,8b5112a3b2ad121439a2092f8ff548c0d80f2514,2,2024-08-27T15:23:13-07:00,jax-ml/jax
+github.com/astral-sh/ruff-pre-commit,971923581912ef60a6b70dbf0c3e9a39563c9d47,v0.11.4,same commit,971923581912ef60a6b70dbf0c3e9a39563c9d47,2,2025-04-15T12:59:25-04:00,numpy/numpydoc
+github.com/astral-sh/ruff-pre-commit,9aeda5d1f4bbd212c557da1ea78eca9e8c829e19,v0.11.13,same commit,9aeda5d1f4bbd212c557da1ea78eca9e8c829e19,5,2025-06-08T11:14:49-07:00,pallets/click
+github.com/astral-sh/ruff-pre-commit,9b1e9a33f1b33f6ecc2fdbb8d7cc894e951106e4,v0.14.13,same commit,9b1e9a33f1b33f6ecc2fdbb8d7cc894e951106e4,2,2026-01-20T09:29:55+01:00,guillp/requests_oauth2client
+github.com/astral-sh/ruff-pre-commit,9c89adb347f6b973f4905a4be0051eb2ecf85dea,v0.13.3,same commit,9c89adb347f6b973f4905a4be0051eb2ecf85dea,11,2025-10-10T21:39:18-04:00,NVIDIA/cuda-python
+github.com/astral-sh/ruff-pre-commit,a113f03edeabb71305f025e6e14bd2cd68660e29,v0.13.1,same commit,a113f03edeabb71305f025e6e14bd2cd68660e29,1,2025-09-25T10:40:30+01:00,jax-ml/jax
+github.com/astral-sh/ruff-pre-commit,a27a2e47c7751b639d2b5badf0ef6ff11fee893f,v0.15.4,same commit,a27a2e47c7751b639d2b5badf0ef6ff11fee893f,10,2026-03-08T21:01:00Z,adamchainz/django-browser-reload
+github.com/astral-sh/ruff-pre-commit,a56c0b927e6465d37cae3e97d35d4d18ab2b96cd,v0.16.9,same commit,a56c0b927e6465d37cae3e97d35d4d18ab2b96cd,18,2026-10-01T12:00:54+02:00,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,aab412d509121cb5f7533134b7e67f9fab59c682,v0.16.4,same commit,aab412d509121cb5f7533134b7e67f9fab59c682,17,2026-08-24T20:24:36+02:00,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,aad66557af3b56ba6d4d69cd1b6cba87cef50cbb,v0.14.3,same commit,aad66557af3b56ba6d4d69cd1b6cba87cef50cbb,10,2025-11-15T22:55:55Z,adamchainz/django-browser-reload
+github.com/astral-sh/ruff-pre-commit,abe8946973726245279f972c708ebcd6ae0ec272,v0.1.13,same commit,abe8946973726245279f972c708ebcd6ae0ec272,1,2024-01-18T20:56:23-08:00,scientific-python/lazy-loader
+github.com/astral-sh/ruff-pre-commit,b831c3dc5d27d9da294ae4e915773b99aa24a7c5,v0.15.10,same commit,b831c3dc5d27d9da294ae4e915773b99aa24a7c5,2,2026-04-14T10:54:13+02:00,holoviz/pyviz_comms
+github.com/astral-sh/ruff-pre-commit,b969e2851312ca2b24bbec879ba4954341d1bd12,v0.15.5,same commit,b969e2851312ca2b24bbec879ba4954341d1bd12,3,2026-03-11T16:52:29+01:00,holoviz/holoviews
+github.com/astral-sh/ruff-pre-commit,c0f278f1254ccc8fb09676bcdb8d847e7db493e5,v0.17.4,same commit,c0f278f1254ccc8fb09676bcdb8d847e7db493e5,23,2026-11-11T00:59:43Z,astral-sh/ruff
+github.com/astral-sh/ruff-pre-commit,c59bba8fb259db0fec2bbb77ad8ba51ea7341b56,v0.15.20,same commit,c59bba8fb259db0fec2bbb77ad8ba51ea7341b56,36,2026-06-29T23:22:19+05:30,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,c60c980e561ed3e73101667fe8365c609d19a438,v0.15.9,same commit,c60c980e561ed3e73101667fe8365c609d19a438,18,2026-04-06T23:43:12Z,NVIDIA/cuda-python
+github.com/astral-sh/ruff-pre-commit,cb8c523fd4835aba42af70f4cad5568db4df0b6c,v0.16.0,same commit,cb8c523fd4835aba42af70f4cad5568db4df0b6c,14,2026-08-01T19:36:52Z,SciTools/cartopy
+github.com/astral-sh/ruff-pre-commit,cc915bbf189077041f55bc59c4c0cf7f30cc921f,v0.6.8,same commit,cc915bbf189077041f55bc59c4c0cf7f30cc921f,1,2024-09-30T09:24:58-07:00,scikit-image/scikit-image
+github.com/astral-sh/ruff-pre-commit,d19233b89771be2d89273f163f5edc5a39bbc34a,v0.11.12,same commit,d19233b89771be2d89273f163f5edc5a39bbc34a,11,2025-06-05T10:23:30+01:00,adamchainz/django-browser-reload
+github.com/astral-sh/ruff-pre-commit,d1b833175a5d08a925900115526febd8fe71c98e,v0.15.11,same commit,d1b833175a5d08a925900115526febd8fe71c98e,6,2026-04-30T09:45:55+02:00,aio-libs/aiobotocore
+github.com/astral-sh/ruff-pre-commit,db90487f48a9dd992d243ef63c156eaffddeaf28,v0.12.11,same commit,db90487f48a9dd992d243ef63c156eaffddeaf28,9,2025-09-06T22:30:20Z,adamchainz/django-browser-reload
+github.com/astral-sh/ruff-pre-commit,e05c5c0818279e5ac248ac9e954431ba58865e61,v0.15.7,same commit,e05c5c0818279e5ac248ac9e954431ba58865e61,3,2026-03-26T15:38:18Z,holoviz/holoviews
+github.com/astral-sh/ruff-pre-commit,e8f7d69b957a30acb2c875078d5fd012de24b64c,v0.16.7,same commit,e8f7d69b957a30acb2c875078d5fd012de24b64c,8,2026-09-15T07:37:43+05:30,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,ef6cf06c079dd6b299dfc720b0f14400c9d168e1,v0.17.5,same commit,ef6cf06c079dd6b299dfc720b0f14400c9d168e1,5,2026-11-18T00:57:49Z,astral-sh/ruff
+github.com/astral-sh/ruff-pre-commit,f0b5944bef86f50d875305821a0ab0d8c601e465,v0.8.4,same commit,f0b5944bef86f50d875305821a0ab0d8c601e465,2,2024-12-31T19:22:48Z,pytest-dev/pytest-bdd
+github.com/astral-sh/ruff-pre-commit,f0fe93c067104b76ffb58852abe79673a8429bd1,v0.11.8,same commit,f0fe93c067104b76ffb58852abe79673a8429bd1,1,2025-05-02T21:44:07+05:30,networkx/networkx
+github.com/astral-sh/ruff-pre-commit,f12be1ebaa5351c1fc76472de98db2c3446c8253,v0.16.10,same commit,f12be1ebaa5351c1fc76472de98db2c3446c8253,35,2026-10-06T16:28:24+02:00,HIPS/autograd
+github.com/astral-sh/ruff-pre-commit,f298305809c552671cc47e0fec0ba43e96c146a2,v0.13.2,same commit,f298305809c552671cc47e0fec0ba43e96c146a2,2,2025-09-29T22:57:41-04:00,NVIDIA/cuda-python
+github.com/astral-sh/ruff-pre-commit,f368fb366ff7f2f808dd324b83a6d32267799e19,v0.17.2,same commit,f368fb366ff7f2f808dd324b83a6d32267799e19,21,2026-10-24T19:43:36Z,NVIDIA/cuda-python
+github.com/astral-sh/ruff-pre-commit,f8a3f8c471fb698229face5ed7640a64900b781e,v0.4.4,same commit,f8a3f8c471fb698229face5ed7640a64900b781e,1,2024-05-11T08:13:26-07:00,numpy/numpydoc
+github.com/astral-sh/ruff-pre-commit,f9351c924055bf6c7b4a4670237d3ce141e9f57c,v0.14.0,same commit,f9351c924055bf6c7b4a4670237d3ce141e9f57c,1,2026-10-28T15:39:01-07:00,vllm-project/vllm
+github.com/astral-sh/ruff-pre-commit,fa1ed65ba95bfa7771a71003a9d74402541f5a5c,v0.14.6,same commit,fa1ed65ba95bfa7771a71003a9d74402541f5a5c,1,2025-11-25T11:08:18-08:00,pallets/werkzeug
+github.com/astral-sh/ruff-pre-commit,fa93bc3224c614a0e9786d3e2d3d48edcca246eb,v0.15.1,same commit,fa93bc3224c614a0e9786d3e2d3d48edcca246eb,1,2026-02-16T21:23:14-06:00,pycountry/pycountry
+github.com/astral-sh/ty-pre-commit,18b2b8bb1b9b90d2d21283756e89b07fc9c747bf,v0.0.95,same commit,18b2b8bb1b9b90d2d21283756e89b07fc9c747bf,1,2026-11-04T09:42:20-05:00,dbfixtures/pytest-postgresql
+github.com/astral-sh/ty-pre-commit,55b90b9b17c398bf664dd80a913668780e29a812,v0.0.85,same commit,55b90b9b17c398bf664dd80a913668780e29a812,1,2026-10-07T21:29:20-04:00,mwaskom/seaborn
+github.com/astral-sh/ty-pre-commit,9389fceae2108b9cc4a7dd47d5bd0f62be2ffd08,v0.0.96,same commit,9389fceae2108b9cc4a7dd47d5bd0f62be2ffd08,1,2026-11-10T04:14:20Z,dbfixtures/pytest-postgresql
+github.com/astral-sh/ty-pre-commit,e4a50d912d68b67c54d09868c5ad11a1c787da00,v0.0.97,same commit,e4a50d912d68b67c54d09868c5ad11a1c787da00,1,2026-11-12T04:15:02Z,dbfixtures/pytest-postgresql
+github.com/astral-sh/ty-pre-commit,f2f06f50bd9eed99488dad7aee9aed711a7d8d3e,v0.0.98,same commit,f2f06f50bd9eed99488dad7aee9aed711a7d8d3e,1,2026-11-13T04:14:16Z,dbfixtures/pytest-postgresql
+github.com/astral-sh/uv-pre-commit,00eaed0068329eb6ca6bcb8de7b46c372d8d1c19,0.13.9,same commit,00eaed0068329eb6ca6bcb8de7b46c372d8d1c19,1,2026-11-18T08:52:23+01:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,016d6d8dbc18eb9cc42594297fa8af0c79f6df72,0.9.12,same commit,016d6d8dbc18eb9cc42594297fa8af0c79f6df72,1,2025-11-25T11:08:18-08:00,pallets/werkzeug
+github.com/astral-sh/uv-pre-commit,0397b68f6f88c024f1d2b355a9818779f6336d16,0.11.3,same commit,0397b68f6f88c024f1d2b355a9818779f6336d16,4,2026-05-01T19:47:29+03:00,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,0f34924c4110aca2294a4e4204aac7b3e31803fb,0.12.7,same commit,0f34924c4110aca2294a4e4204aac7b3e31803fb,1,2026-09-04T17:12:15Z,urllib3/urllib3
+github.com/astral-sh/uv-pre-commit,0f4b65a503cc866b9b5e62dda2020f7943b01a65,0.12.22,same commit,0f4b65a503cc866b9b5e62dda2020f7943b01a65,1,2026-10-02T17:01:42-07:00,pallets/markupsafe
+github.com/astral-sh/uv-pre-commit,14ac15b122e538e407d036ff45e3895b7cf4a2bf,0.7.3,same commit,14ac15b122e538e407d036ff45e3895b7cf4a2bf,4,2025-05-15T12:09:23-04:00,pallets/click
+github.com/astral-sh/uv-pre-commit,17a6b18b8006d390e476d419631aae885cadfa40,0.12.17,same commit,17a6b18b8006d390e476d419631aae885cadfa40,1,2026-09-21T19:52:23Z,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,1ce7e7fa8aa6eda60e54755509a9380b0f1c5d08,v0.9.30,tag absent now,,2,2026-02-10T16:27:56Z,open-telemetry/opentelemetry-python-contrib
+github.com/astral-sh/uv-pre-commit,254dd0011fda0cd4bbb281ff135792b157e43e1f,0.11.17,same commit,254dd0011fda0cd4bbb281ff135792b157e43e1f,1,2026-06-01T20:16:29Z,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,2a7c5cc44508119d0935b71797f61725c41af307,0.8.3,same commit,2a7c5cc44508119d0935b71797f61725c41af307,1,2025-08-12T11:06:27+02:00,cucumber/gherkin
+github.com/astral-sh/uv-pre-commit,2aeb804518b4373dbf5adb8dddc5466d9a6e6b21,0.12.19,same commit,2aeb804518b4373dbf5adb8dddc5466d9a6e6b21,2,2026-09-27T10:46:14-07:00,pallets/werkzeug
+github.com/astral-sh/uv-pre-commit,2bdae3f98a1af0d9da051cbc3fedf68b8f8594db,0.11.11,same commit,2bdae3f98a1af0d9da051cbc3fedf68b8f8594db,1,2026-05-08T17:57:26+03:00,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,2e145a365871c9fef3715d38b9b7393ce4174c85,0.13.0,same commit,2e145a365871c9fef3715d38b9b7393ce4174c85,5,2026-10-13T15:11:52-05:00,astral-sh/ty
+github.com/astral-sh/uv-pre-commit,34caa24c9623d336f140bafe8c7f3d341e02f5c8,0.9.4,same commit,34caa24c9623d336f140bafe8c7f3d341e02f5c8,2,2025-10-20T12:32:01-07:00,pallets/click
+github.com/astral-sh/uv-pre-commit,36bed8143874b34d77931e1236de048cf551e940,0.11.30,same commit,36bed8143874b34d77931e1236de048cf551e940,1,2026-07-22T01:32:23+01:00,astral-sh/ty
+github.com/astral-sh/uv-pre-commit,46787482b9fb2003c56e0f7592e312ef381829d9,0.13.6,same commit,46787482b9fb2003c56e0f7592e312ef381829d9,6,2026-10-27T17:22:45-07:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,4f783b6470be305483837130a5be2e21ed7ff52b,0.12.13,same commit,4f783b6470be305483837130a5be2e21ed7ff52b,2,2026-09-15T01:18:36+02:00,pytest-dev/pytest-bdd
+github.com/astral-sh/uv-pre-commit,5403c16080c62d2568b9adab14249214641a9d1a,0.12.21,same commit,5403c16080c62d2568b9adab14249214641a9d1a,3,2026-09-30T08:28:46+02:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,5763f5f580fa24d9d32c85bc3bae8cca4a8f8945,0.7.9,same commit,5763f5f580fa24d9d32c85bc3bae8cca4a8f8945,1,2025-06-01T11:49:17-07:00,pallets-eco/blinker
+github.com/astral-sh/uv-pre-commit,5900cba2cfe6d20f562458d4d308ac55569f92eb,0.12.0,same commit,5900cba2cfe6d20f562458d4d308ac55569f92eb,5,2026-07-30T09:09:25-04:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,5ccbe86b8ad6bd7c28b6944a7553c075ae833637,0.9.21,same commit,5ccbe86b8ad6bd7c28b6944a7553c075ae833637,2,2026-01-05T08:50:52-08:00,pallets/flask
+github.com/astral-sh/uv-pre-commit,648bdbfd6bb1a82f132ecc2c666e0d1b2e4b0d94,0.7.8,same commit,648bdbfd6bb1a82f132ecc2c666e0d1b2e4b0d94,4,2025-05-29T10:15:53-07:00,pallets-eco/blinker
+github.com/astral-sh/uv-pre-commit,659a7789596d520c849e9c96525119e9fbaa731f,0.11.8,same commit,659a7789596d520c849e9c96525119e9fbaa731f,1,2026-05-04T19:33:13Z,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,69e5d7b46d7a93b633431a498a46cf3a8a2181f4,0.11.31,same commit,69e5d7b46d7a93b633431a498a46cf3a8a2181f4,1,2026-07-22T08:25:48+02:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,6a280ba12b7901e47757c868c8c13c6a624c9ecb,0.11.7,same commit,6a280ba12b7901e47757c868c8c13c6a624c9ecb,1,2026-09-04T19:01:12+03:00,urllib3/urllib3
+github.com/astral-sh/uv-pre-commit,7720020191168f707a43279c65b6bf9cdf7ed04e,0.12.10,same commit,7720020191168f707a43279c65b6bf9cdf7ed04e,2,2026-09-07T20:03:44Z,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,84ed656d5ada0b07830b74fb0fe18b3bc1029441,0.11.26,same commit,84ed656d5ada0b07830b74fb0fe18b3bc1029441,2,2026-07-02T01:41:04-07:00,astral-sh/ty
+github.com/astral-sh/uv-pre-commit,856f55170f70dc7523c45a215ecdedc44709e2a6,0.12.6,same commit,856f55170f70dc7523c45a215ecdedc44709e2a6,2,2026-08-26T08:12:56+02:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,8afdb18d56d3bd3edea0c4ddde96965d6894f5f3,0.9.26,same commit,8afdb18d56d3bd3edea0c4ddde96965d6894f5f3,1,2026-01-24T17:14:20-08:00,pallets/flask
+github.com/astral-sh/uv-pre-commit,8d582f54b8e4cc5a61a85eeed1f54bbdb1e294fc,0.12.3,same commit,8d582f54b8e4cc5a61a85eeed1f54bbdb1e294fc,1,2026-08-11T22:43:07-04:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,8ff2449591c8de025b17661ba76d60237a1ae62b,0.12.1,same commit,8ff2449591c8de025b17661ba76d60237a1ae62b,4,2026-08-05T08:08:16+02:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,92110f8f7c622b1f544fd9b509fd3588e4bec7c2,0.10.6,same commit,92110f8f7c622b1f544fd9b509fd3588e4bec7c2,1,2026-02-25T11:29:46-08:00,pallets/werkzeug
+github.com/astral-sh/uv-pre-commit,92791afd0b37b081bdc48d250ecc6aed11b6beac,0.11.13,same commit,92791afd0b37b081bdc48d250ecc6aed11b6beac,1,2026-05-11T19:30:45Z,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,9b16a472943852b803af3785c45041dcf10b9f12,0.12.18,same commit,9b16a472943852b803af3785c45041dcf10b9f12,3,2026-09-23T08:32:58+02:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,9e8320f8d22dfa502984f75bb72d6bba825e570c,0.8.22,same commit,9e8320f8d22dfa502984f75bb72d6bba825e570c,1,2025-09-25T08:54:33-07:00,pallets/markupsafe
+github.com/astral-sh/uv-pre-commit,a1785f8e81fe9936d828bef574e6db07e8c8c374,0.12.23,same commit,a1785f8e81fe9936d828bef574e6db07e8c8c374,4,2026-10-05T14:01:42Z,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,a1a56a60ddf7e9ba639fdd9f00f852d63ede4c04,0.10.10,same commit,a1a56a60ddf7e9ba639fdd9f00f852d63ede4c04,2,2026-03-14T22:50:26-07:00,pallets/click
+github.com/astral-sh/uv-pre-commit,a621b109bab2e7e832d98c88fd3e83399f4e6657,0.7.12,same commit,a621b109bab2e7e832d98c88fd3e83399f4e6657,5,2025-06-08T11:14:49-07:00,pallets/click
+github.com/astral-sh/uv-pre-commit,b17b79c1cab56c3d1025ad36cb117fe602e570fd,0.11.23,same commit,b17b79c1cab56c3d1025ad36cb117fe602e570fd,1,2026-06-23T20:04:38+03:00,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,b1b0a3ca3d67a225af2a0a786f939e8a6381aa3a,0.11.27,same commit,b1b0a3ca3d67a225af2a0a786f939e8a6381aa3a,1,2026-07-07T20:30:53-04:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,b6675a113e27a9b18f3d60c05794d62ca80c7ab5,0.9.9,same commit,b6675a113e27a9b18f3d60c05794d62ca80c7ab5,3,2025-11-17T09:53:55-08:00,pallets/click
+github.com/astral-sh/uv-pre-commit,b7359babf83a050dcd7bf892538f3df09c3d4ba6,0.11.29,same commit,b7359babf83a050dcd7bf892538f3df09c3d4ba6,1,2026-07-20T19:49:04Z,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,b84c4a0a90bd58c7d82ae8f0d4d5e77b1ddd3ce6,0.12.5,same commit,b84c4a0a90bd58c7d82ae8f0d4d5e77b1ddd3ce6,3,2026-08-19T07:48:42+02:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,b9d5257d60a86c20fd9a3919d548e08ba5ab905b,0.13.8,same commit,b9d5257d60a86c20fd9a3919d548e08ba5ab905b,3,2026-11-16T20:09:44Z,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,c665864e22f27255a10d82e14f8ccea6843fd65e,0.11.19,same commit,c665864e22f27255a10d82e14f8ccea6843fd65e,2,2026-06-07T23:45:36+03:00,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,d153933366256874470b9d8395de436c50714f41,0.12.9,same commit,d153933366256874470b9d8395de436c50714f41,2,2026-09-02T05:50:57+01:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,d1df990f871e616da38bb602a2671d5e840b9989,0.13.7,same commit,d1df990f871e616da38bb602a2671d5e840b9989,4,2026-11-04T08:50:23+01:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,d4acaec07ac3bc6017fba3c3b8e9810af1b615db,0.13.1,same commit,d4acaec07ac3bc6017fba3c3b8e9810af1b615db,4,2026-10-14T13:21:22+02:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,d9fca3320346514799461a80b0753eb45d707d46,0.11.28,same commit,d9fca3320346514799461a80b0753eb45d707d46,3,2026-07-07T21:14:22-04:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,dd409d04a3fa4a50f918dddb3ad3c6d8f46ab2cd,0.13.4,same commit,dd409d04a3fa4a50f918dddb3ad3c6d8f46ab2cd,3,2026-10-20T20:44:34Z,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,e38709b2694c2988ab0c618ee63ac156e155d5c4,0.10.9,same commit,e38709b2694c2988ab0c618ee63ac156e155d5c4,1,2026-03-08T16:20:07-07:00,pallets/flask
+github.com/astral-sh/uv-pre-commit,e3e6ef7d9bda544b2e795782dbd7d2a4fbd7eb6d,0.11.32,same commit,e3e6ef7d9bda544b2e795782dbd7d2a4fbd7eb6d,2,2026-07-24T08:31:09-07:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,e3f880aff673113aeb3e424ea3ee58e2807f9453,0.12.11,same commit,e3f880aff673113aeb3e424ea3ee58e2807f9453,2,2026-09-09T07:58:58+02:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,eaecadae7e858b1c3449db8172193c4c966262d1,0.7.10,same commit,eaecadae7e858b1c3449db8172193c4c966262d1,1,2025-06-04T11:57:09-07:00,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,ed07c6e8889cf83a7245866d1dd007d1f93bf55e,0.9.13,same commit,ed07c6e8889cf83a7245866d1dd007d1f93bf55e,1,2025-11-28T17:27:38-08:00,pallets/werkzeug
+github.com/astral-sh/uv-pre-commit,eec2b3c4f52295313b08b04f928ab2479e468b5c,0.12.15,same commit,eec2b3c4f52295313b08b04f928ab2479e468b5c,2,2026-09-16T08:16:30+02:00,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,eeca16c54e09b4d9a848259e46bae14737944348,0.13.5,same commit,eeca16c54e09b4d9a848259e46bae14737944348,7,2026-10-22T23:29:36Z,astral-sh/ruff
+github.com/astral-sh/uv-pre-commit,f19149a31a5aad375f89df042b796688201d6840,0.11.16,same commit,f19149a31a5aad375f89df042b796688201d6840,1,2026-05-26T22:24:03+03:00,pallets-eco/cachelib
+github.com/astral-sh/uv-pre-commit,f9572a6b06237978e1d52fad0ae55bac5e36da26,0.8.12,same commit,f9572a6b06237978e1d52fad0ae55bac5e36da26,1,2025-08-19T13:41:24-07:00,pallets/flask
+github.com/astral-sh/uv-pre-commit,fc310cf5c89c3772bdfae0073eeb2f200b6118bb,0.11.25,same commit,fc310cf5c89c3772bdfae0073eeb2f200b6118bb,2,2026-07-01T01:09:42-07:00,astral-sh/ruff
+github.com/biomejs/pre-commit,08eb05de15ce57c7eb9c9ef536540ad13098d687,v2.5.10,tag points elsewhere,055c65a8144b42a1f56908484127aec0c614fb85,1,2026-08-24T18:20:42Z,scverse/scverse-misc
+github.com/biomejs/pre-commit,14ca40ece1f3137d278ba53855521bfec129e1f5,v2.5.12,tag points elsewhere,922fba1f8fd9f9f096d04586e54369a31e6c1c31,1,2026-09-07T18:21:08Z,scverse/scverse-misc
+github.com/biomejs/pre-commit,221fa73eac76e0540995318b44e2efb2774af990,v2.5.14,tag points elsewhere,df12125767e3be2d945f0239811b308ff2a32c3f,1,2026-09-21T18:11:33Z,scverse/scverse-misc
+github.com/biomejs/pre-commit,3e8b293b5e343b39246e76fed741691f0206b3d4,v2.5.8,tag points elsewhere,81bba2b97bae28f568b6e8096457664c930a7bbb,1,2026-08-17T20:38:11+02:00,scverse/scverse-misc
+github.com/biomejs/pre-commit,8a54093106c1c85f977afbb95ada8685786a2999,v2.5.11,tag points elsewhere,c4d01b70e92b66e6a88739145624279889634e92,1,2026-08-31T18:29:29Z,scverse/scverse-misc
+github.com/biomejs/pre-commit,9043c78f09d0d322ff458336dcb1aefcdfdbb8a0,v2.6.3,tag points elsewhere,f9fccc969fb42a59a17a1a430df9f38851f9b2da,1,2026-10-26T19:53:21+01:00,scverse/scverse-misc
+github.com/biomejs/pre-commit,94dfd97e59f6fcc5abec3bf328ed6108a82fa760,v2.5.7,tag points elsewhere,d33e749f5f528a95923598b3bf7bdfbc9a7a56d6,1,2026-08-10T18:19:51Z,scverse/scverse-misc
+github.com/biomejs/pre-commit,992342fc7460b8fe94b98b7e2f3e811d0bebdc5c,v2.5.13,tag points elsewhere,742ab683a70977bd4648797d799ddd6b5496ae87,1,2026-09-14T18:20:06Z,scverse/scverse-misc
+github.com/biomejs/pre-commit,ad326a08e5961ea74b94651bf656cc109d47aeb2,v2.6.5,same commit,ad326a08e5961ea74b94651bf656cc109d47aeb2,1,2026-11-12T16:27:18Z,scverse/scverse-misc
+github.com/biomejs/pre-commit,bc3c1d9acd69eaa1e5912f282ca563f914fd78d3,v2.6.4,tag points elsewhere,eb45ebf3cb7c3a872b3ff0814883e8ab81fc451f,1,2026-11-02T18:47:42Z,scverse/scverse-misc
+github.com/biomejs/pre-commit,cd5d6ed44598e228e214b704d673541d9675f8e4,v2.5.6,same commit,cd5d6ed44598e228e214b704d673541d9675f8e4,1,2026-08-03T15:58:25+02:00,scverse/scverse-misc
+github.com/biomejs/pre-commit,d1ce4972fb5ad09afd33b432bca71e8c5dfbb2b5,v2.5.6,tag points elsewhere,cd5d6ed44598e228e214b704d673541d9675f8e4,1,2026-08-03T18:28:07Z,scverse/scverse-misc
+github.com/biomejs/pre-commit,d1d67cb1a73ea0917eb553c4f025e212c8cd0465,v2.5.15,tag points elsewhere,5090c1e080cc8cec15feee68a9355c0f660d3712,1,2026-10-05T21:31:00+02:00,scverse/scverse-misc
+github.com/checkmake/checkmake,59931d556f8f5cf4fbacf2c8390a8122ef7a881d,v0.3.2,same commit,59931d556f8f5cf4fbacf2c8390a8122ef7a881d,1,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/cheshirekow/cmake-format-precommit,e2c2116d86a80e72e7146a06e68b7c228afc6319,v0.6.13,same commit,e2c2116d86a80e72e7146a06e68b7c228afc6319,1,2026-05-28T09:40:04-04:00,scikit-hep/awkward
+github.com/codespell-project/codespell,193cd7d27cd571f79358af09a8fb8997e54f8fff,v2.3.0,same commit,193cd7d27cd571f79358af09a8fb8997e54f8fff,1,2024-07-04T22:41:18-07:00,scientific-python/lazy-loader
+github.com/codespell-project/codespell,2ccb47ff45ad361a21071a7eedda4c37e6ae8c5a,v2.4.2,same commit,2ccb47ff45ad361a21071a7eedda4c37e6ae8c5a,16,2026-07-20T19:10:55-04:00,SciTools/cartopy
+github.com/codespell-project/codespell,57b21406f092110c18776e39b0bda50d37c945c8,v2.4.3,same commit,57b21406f092110c18776e39b0bda50d37c945c8,30,2026-07-24T03:35:28Z,SciTools/cartopy
+github.com/codespell-project/codespell,63c8f8312b7559622c0d82815639671ae42132ac,v2.4.1,same commit,63c8f8312b7559622c0d82815639671ae42132ac,6,2025-08-11T23:23:42+02:00,apache/airflow
+github.com/commitizen-tools/commitizen,5857050259653556030b6b1f19f53e8868a427f6,v4.12.1,same commit,5857050259653556030b6b1f19f53e8868a427f6,1,2026-01-23T13:43:27+01:00,guillp/requests_oauth2client
+github.com/commitizen-tools/commitizen,89a69f56703fb6c1d4096bc1d82a1ed0774156df,v4.12.0,same commit,89a69f56703fb6c1d4096bc1d82a1ed0774156df,1,2026-01-20T09:29:55+01:00,guillp/requests_oauth2client
+github.com/commitizen-tools/commitizen,93c7b51d860138c34a0613756c0151209b88d56f,v4.17.0,same commit,93c7b51d860138c34a0613756c0151209b88d56f,1,2026-07-31T18:02:37+02:00,guillp/requests_oauth2client
+github.com/compwa/taplo-pre-commit,ade0f95ddcf661c697d4670d2cfcbe95d0048a0a,v0.9.3,same commit,ade0f95ddcf661c697d4670d2cfcbe95d0048a0a,1,2026-08-23T16:38:35+03:00,ionelmc/pytest-benchmark
+github.com/crate-ci/typos,00f422f3b19c57bc6338715ebfe3316d38768461,v1.50.3,same commit,00f422f3b19c57bc6338715ebfe3316d38768461,8,2026-10-27T17:25:59-07:00,astral-sh/ruff
+github.com/crate-ci/typos,0758ccd3261dc7b0594e9b698113eb08d3ba25b5,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,8,2026-06-12T22:25:15+02:00,adamchainz/django-browser-reload
+github.com/crate-ci/typos,09ff140a597dff1bd317c87564989d22a8f97bdb,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,1,2025-06-05T10:23:36+01:00,pytest-dev/pytest-randomly
+github.com/crate-ci/typos,0b8af0682a6ecfd3fc5cce8240de1415d67d0d82,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,1,2025-06-05T10:23:32+01:00,adamchainz/django-linear-migrations
+github.com/crate-ci/typos,12ffd4a04b4893ab75db66a59aaad2d996c3e982,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,8,2026-08-04T09:42:27+01:00,adamchainz/django-browser-reload
+github.com/crate-ci/typos,1976b238f2710646b971e06bc25737249ee6406d,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,7,2025-10-07T11:07:58+01:00,adamchainz/django-browser-reload
+github.com/crate-ci/typos,24c5854966d17070a3b25e2c2dfc63ec5bc94cf4,v1.40.0,tag points elsewhere,2d0ce569feab1f8752f1dde43cc2f2aa53236e06,1,2025-12-05T08:38:47+01:00,holoviz/holoviews
+github.com/crate-ci/typos,276087d9a4f06398b3e04825487805e2d7375888,v1.52.2,same commit,276087d9a4f06398b3e04825487805e2d7375888,1,2026-11-13T17:33:17-08:00,svix/python-ksuid
+github.com/crate-ci/typos,2d0ce569feab1f8752f1dde43cc2f2aa53236e06,v1.40.0,same commit,2d0ce569feab1f8752f1dde43cc2f2aa53236e06,1,2025-12-19T12:06:17+02:00,jazzband/dj-database-url
+github.com/crate-ci/typos,37bb98842b0d8c4ffebdb75301a13db0267cef89,v1.47.2,same commit,37bb98842b0d8c4ffebdb75301a13db0267cef89,5,2026-06-30T00:40:12-07:00,astral-sh/ruff
+github.com/crate-ci/typos,3a4d65230db538caabac6e156599c8ba8380ff07,v1.43.1,same commit,3a4d65230db538caabac6e156599c8ba8380ff07,1,2026-02-04T09:32:13Z,holoviz/holoviews
+github.com/crate-ci/typos,3d97dc5b9833a60a62e70d5b56af2cc7ddd522f6,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,9,2025-07-14T14:02:09+01:00,adamchainz/django-browser-reload
+github.com/crate-ci/typos,446daaf6c4727635aae862fb0e7c8e833cd5cbf6,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,1,2025-10-07T11:08:08+01:00,pytest-dev/pytest-randomly
+github.com/crate-ci/typos,4d9c206a77c041268485162b8e2579ad7a5cb9a3,v1.50.0,same commit,4d9c206a77c041268485162b8e2579ad7a5cb9a3,3,2026-09-30T08:28:46+02:00,astral-sh/ruff
+github.com/crate-ci/typos,512fc24f32f44ab01972217aaaf3dc86ec234d53,v1.50.2,same commit,512fc24f32f44ab01972217aaaf3dc86ec234d53,5,2026-10-20T19:49:46-07:00,astral-sh/ruff
+github.com/crate-ci/typos,5374cbf686e897b15713110e233094e2874de7ef,v1.46.1,same commit,5374cbf686e897b15713110e233094e2874de7ef,1,2026-05-19T00:03:25Z,holoviz/holoviews
+github.com/crate-ci/typos,5745f2a8dd91cd7b684680e2e10a2b388ba6e5cf,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,9,2026-03-08T21:01:00Z,adamchainz/django-browser-reload
+github.com/crate-ci/typos,631208b7aac2daa8b707f55e7331f9112b0e062d,v1.44.0,same commit,631208b7aac2daa8b707f55e7331f9112b0e062d,3,2026-03-03T08:28:20Z,holoviz/holoviews
+github.com/crate-ci/typos,672d45b4e77223b8fcf1b4b8560bf987f0839902,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,9,2026-02-11T22:55:37Z,adamchainz/django-browser-reload
+github.com/crate-ci/typos,6cb49915af2e93e61f5f0d0a82216e28ad5c7c18,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,9,2025-05-15T05:19:28Z,adamchainz/django-browser-reload
+github.com/crate-ci/typos,7b04f660f4ee4f048d18fd341887cf28dfbedfe2,v1.46.3,same commit,7b04f660f4ee4f048d18fd341887cf28dfbedfe2,2,2026-06-02T03:14:42Z,holoviz/holoviews
+github.com/crate-ci/typos,7f9d0819ca1c008ade73f4b41fa9d258d48f605b,v1.51.1,same commit,7f9d0819ca1c008ade73f4b41fa9d258d48f605b,12,2026-11-11T00:59:43Z,astral-sh/ruff
+github.com/crate-ci/typos,802d5794ff9cf7b15610c47eca99cd1ab757d8d4,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,8,2025-12-06T23:27:14Z,adamchainz/django-cors-headers
+github.com/crate-ci/typos,8a48f81b6c64dcfea44b3633223084c4be58ac5f,v1.49.0,same commit,8a48f81b6c64dcfea44b3633223084c4be58ac5f,13,2026-08-11T22:43:07-04:00,astral-sh/ruff
+github.com/crate-ci/typos,8d96c408b0dca5cc2e5b125482e8aabe5473e153,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,9,2025-08-05T12:00:30+01:00,adamchainz/django-browser-reload
+github.com/crate-ci/typos,9023c1f779400877cafdd98052113fc777e2cfdc,v1.51.1,tag points elsewhere,7f9d0819ca1c008ade73f4b41fa9d258d48f605b,11,2026-11-04T18:12:08Z,adamchainz/django-browser-reload
+github.com/crate-ci/typos,96d9af6217dc2855210655af7e1ff19d23d4e593,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,8,2026-07-24T22:22:06+01:00,adamchainz/django-browser-reload
+github.com/crate-ci/typos,a078fb205d445ce8d249ddb64fa61de0f4381759,v1.37.3,tag points elsewhere,64e4db431eb262bb5c6baa19dce280d78532830c,1,2025-10-07T11:07:59+01:00,adamchainz/django-cors-headers
+github.com/crate-ci/typos,a90d2a917d59472bef788897931c1a5a5d12870a,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,8,2026-05-13T11:17:37+01:00,adamchainz/django-browser-reload
+github.com/crate-ci/typos,aca895bf05aec0cb7dffa6f94495e923224d9f17,v1.46.2,same commit,aca895bf05aec0cb7dffa6f94495e923224d9f17,1,2026-05-26T01:27:51Z,holoviz/holoviews
+github.com/crate-ci/typos,b04a3e939a8f2800a1dc330d7e569e7557879d41,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,9,2025-11-15T22:55:55Z,adamchainz/django-browser-reload
+github.com/crate-ci/typos,b31d3aa6e8e43e6a9cf7a1d137baf189dec0922b,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,9,2026-01-05T18:20:11Z,adamchainz/django-browser-reload
+github.com/crate-ci/typos,b859c0df7f391deba73030f79b957e62b4d81dc6,varcon-core-v5.0.7,same commit,b859c0df7f391deba73030f79b957e62b4d81dc6,1,2026-08-13T16:08:33Z,notatallshaw/nab
+github.com/crate-ci/typos,bbaefadf97b0ec5fdc942684b647f1a6ab250274,v1.46.0,same commit,bbaefadf97b0ec5fdc942684b647f1a6ab250274,1,2026-05-01T09:40:01Z,holoviz/holoviews
+github.com/crate-ci/typos,bee27e3a4fd1ea2111cf90ab89cd076c870fce14,v1.48.0,same commit,bee27e3a4fd1ea2111cf90ab89cd076c870fce14,12,2026-07-07T20:30:53-04:00,astral-sh/ruff
+github.com/crate-ci/typos,c132f8b9e3ac7f8f0625490b1cb5b906d1d6a63a,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,7,2026-09-08T23:28:58+01:00,adamchainz/django-browser-reload
+github.com/crate-ci/typos,d43b6c087ac471e2ea7b8af622ff15f05c0c365b,v1.50.1,same commit,d43b6c087ac471e2ea7b8af622ff15f05c0c365b,3,2026-10-07T09:46:43-04:00,astral-sh/ruff
+github.com/crate-ci/typos,dd369349b73c245acd4dd4154a4bdf771d052150,typos-dict-v0.14.2,tag points elsewhere,13d4ad9e5ad5db0958564fe6fb02b9b0f5ddb1aa,7,2026-10-25T23:27:07Z,adamchainz/django-browser-reload
+github.com/crate-ci/typos,edb4e206047e89b93ebe08f1a2ccc3d581a70cc7,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,9,2025-09-06T22:30:20Z,adamchainz/django-browser-reload
+github.com/crate-ci/typos,ef3265d70a75c507b4c110d855cdfab6ce90d4bf,v1.52.0,tag points elsewhere,4c8b7f51ca60df14e3c5ca82770dfbbe6c3dae85,2,2026-11-11T22:18:49-05:00,notatallshaw/nab
+github.com/crate-ci/typos,f06b85043a5ab470afbb0a5592456e733243983a,v1,tag points elsewhere,53821664afd79bb88fcdd22fdc2f49d8d3f6cac9,9,2026-04-06T22:12:02+01:00,adamchainz/django-browser-reload
+github.com/crate-ci/typos,f8a58b6b53f2279f71eb605f03a4ae4d10608f45,v1.47.0,same commit,f8a58b6b53f2279f71eb605f03a4ae4d10608f45,1,2026-06-08T00:45:56Z,holoviz/holoviews
+github.com/davidanson/markdownlint-cli2,341e2a331ba578029e66c2e01183e7a6b5ca9ab4,v0.24.0,same commit,341e2a331ba578029e66c2e01183e7a6b5ca9ab4,1,2026-10-28T15:39:01-07:00,vllm-project/vllm
+github.com/dzhu/rstfmt,81e5b5eafe45c61b9d1e2410aa16ae39390ad43d,v0.0.14,same commit,81e5b5eafe45c61b9d1e2410aa16ae39390ad43d,1,2025-02-09T11:24:13-06:00,pycountry/pycountry
+github.com/eclipse-csi/octopin,67eac129b3e1d8ddb47e657bb2fda28c33d948ca,v0.1.4,same commit,67eac129b3e1d8ddb47e657bb2fda28c33d948ca,1,2026-01-14T16:17:25+01:00,apache/airflow
+github.com/editorconfig-checker/editorconfig-checker,6fa6539948897d1dceee75b6680d7e9688b5c9e9,v3.8.0,same commit,6fa6539948897d1dceee75b6680d7e9688b5c9e9,2,2026-07-25T11:20:04-05:00,kurtmckee/feedparser
+github.com/editorconfig-checker/editorconfig-checker,e98e4ec6d3bb64b4b62ec4f0ce6cacdfba12f9a0,v4.0.1,same commit,e98e4ec6d3bb64b4b62ec4f0ce6cacdfba12f9a0,1,2026-10-08T07:47:19-05:00,jsonpath-ng/jsonpath-ng
+github.com/editorconfig-checker/editorconfig-checker.python,bebfac867564fbd992e5b45379b4b0568d5cb85b,3.6.1,same commit,bebfac867564fbd992e5b45379b4b0568d5cb85b,1,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/editorconfig-checker/editorconfig-checker.python,e8b4e28241a9ae8296ba6e4a491b5da4eda73283,3.11.1,same commit,e8b4e28241a9ae8296ba6e4a491b5da4eda73283,1,2026-09-05T21:12:22-07:00,apache/sedona
+github.com/fizyk/pyproject-validator,4ec6447bfaa56ea3503cd9fa9ba6e54577121aaa,v1.1.0,tag points elsewhere,dba43a3da860553a5d41824ef949c244658cd6d1,1,2026-11-02T04:01:44+03:00,dbfixtures/pytest-postgresql
+github.com/fizyk/pyproject-validator,dba43a3da860553a5d41824ef949c244658cd6d1,v1.1.0,same commit,dba43a3da860553a5d41824ef949c244658cd6d1,1,2026-11-02T16:45:43+03:00,dbfixtures/pytest-postgresql
+github.com/gaborbernat/simplint-pre-commit,073bd9250c7a4d15b71eef71f2c95e4af5c76283,v0.10.3,same commit,073bd9250c7a4d15b71eef71f2c95e4af5c76283,8,2026-11-11T18:28:19-08:00,pypa/pipx
+github.com/gaborbernat/simplint-pre-commit,5f12b15e1199c42bdeb3e13ea1c8b45952fbd802,v0.11.0,same commit,5f12b15e1199c42bdeb3e13ea1c8b45952fbd802,12,2026-11-12T16:58:03-08:00,pypa/pipx
+github.com/gaborbernat/simplint-pre-commit,a12d8eaac290be24041a3e2778c636c56453722e,v0.12.2,same commit,a12d8eaac290be24041a3e2778c636c56453722e,12,2026-11-13T15:08:01-08:00,pypa/pipx
+github.com/gaborbernat/simplint-pre-commit,c8719dca99c13381570bc69f8955c9448fc271b7,v0.7.1,same commit,c8719dca99c13381570bc69f8955c9448fc271b7,1,2026-11-06T23:38:34-08:00,tox-dev/tox-uv
+github.com/gaborbernat/simplint-pre-commit,d14a8917a5f578a176baf72ab9ee76314558769f,v0.12.3,same commit,d14a8917a5f578a176baf72ab9ee76314558769f,6,2026-11-13T19:42:37-08:00,tox-dev/filelock
+github.com/gaborbernat/simplint-pre-commit,f15525433ac9797aa1580f46fdadfe60dd77923c,v0.8.0,same commit,f15525433ac9797aa1580f46fdadfe60dd77923c,11,2026-11-08T13:33:40-08:00,pypa/pipx
+github.com/gitleaks/gitleaks,6eaad039603a4de39fddd1cf5f727391efe9974e,v8.30.0,same commit,6eaad039603a4de39fddd1cf5f727391efe9974e,1,2026-01-20T09:29:55+01:00,guillp/requests_oauth2client
+github.com/gitleaks/gitleaks,83d9cd684c87d95d656c1458ef04895a7f1cbd8e,v8.30.1,same commit,83d9cd684c87d95d656c1458ef04895a7f1cbd8e,2,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/golangci/golangci-lint,72798d34b1eb36745915b0d4eea5c2b3b31bdfe3,v2.9.0,same commit,72798d34b1eb36745915b0d4eea5c2b3b31bdfe3,1,2026-02-14T17:33:24+09:00,apache/arrow-adbc
+github.com/golangci/golangci-lint,c4e8435b673b0c51918007429309bf9d3cbca904,v2.13.2,tag points elsewhere,27774aaf853a4fd21f1dd5e69439459dc1b26e68,1,2026-10-02T14:02:12+09:00,apache/arrow-adbc
+github.com/golangci/golangci-lint,e6ebea0145f385056bce15041d3244c0e5e15848,v2.7.0,same commit,e6ebea0145f385056bce15041d3244c0e5e15848,1,2025-12-05T08:54:43+09:00,apache/arrow-adbc
+github.com/google/pyink,8383e5df6527cc1173183875258347be0a7e07c0,24.3.0,same commit,8383e5df6527cc1173183875258347be0a7e07c0,1,2024-08-27T13:53:03-07:00,jax-ml/ml_dtypes
+github.com/google/yamlfmt,21ca5323a9c87ee37a434e0ca908efc0a89daa07,v0.21.0,same commit,21ca5323a9c87ee37a434e0ca908efc0a89daa07,13,2026-10-26T22:55:08-07:00,pypa/pipx
+github.com/google/yamlfmt,884e367e8fae92b238653fd950a54d235d418e4e,v0.20.0,tag points elsewhere,42486acb2b9ef7aa4850b754d933989bca887349,1,2025-12-29T23:07:09+01:00,pytest-dev/pytest-factoryboy
+github.com/google/yamlfmt,a69a26f0e2a6d5768f3496239ba1e41c6bb74b6e,v0.17.2,tag points elsewhere,398e72ad8473251b65d9da2cbd43a4b92a61fab7,1,2025-06-28T06:02:45+02:00,pytest-dev/pytest-factoryboy
+github.com/google/yamlfmt,b5ca1890231d5e1e5181fef75a1be609d1e25029,v0.21.0,tag points elsewhere,21ca5323a9c87ee37a434e0ca908efc0a89daa07,2,2026-10-03T11:16:57-07:00,pypa/build
+github.com/henryiii/check-sdist,377c4f639d3c5fd025ee882a22ae243e12bef469,v1.5.0,same commit,377c4f639d3c5fd025ee882a22ae243e12bef469,3,2026-06-24T07:24:23-07:00,pypa/build
+github.com/henryiii/check-sdist,5230295f53448dcfc8cc4a9eb00cc776ca92f964,v1.6.0,same commit,5230295f53448dcfc8cc4a9eb00cc776ca92f964,3,2026-08-10T12:35:07-07:00,pypa/build
+github.com/henryiii/check-sdist,8d786ae74939ac1d9b12681bc43f72a0980283dd,v1.4.0,same commit,8d786ae74939ac1d9b12681bc43f72a0980283dd,2,2026-06-13T10:35:11-04:00,pypa/build
+github.com/henryiii/flake8-lazy,1e661c3087909adc5c1603b304848b02641facdc,v0.8.1,same commit,1e661c3087909adc5c1603b304848b02641facdc,1,2026-06-04T15:58:22+01:00,pypa/build
+github.com/henryiii/flake8-lazy,2db69f40494cc912ede966160695ede82eb6ebac,v0.10.1,same commit,2db69f40494cc912ede966160695ede82eb6ebac,5,2026-10-06T21:46:58+01:00,pypa/build
+github.com/henryiii/flake8-lazy,3b5e52593dfaec56e6e4a48f237bafcf3d0b83ea,v0.9.0,same commit,3b5e52593dfaec56e6e4a48f237bafcf3d0b83ea,2,2026-08-18T10:06:53-04:00,pypa/build
+github.com/henryiii/flake8-lazy,49dc7dae7344de80e88a65586120a1f536ac446b,v0.8.3,same commit,49dc7dae7344de80e88a65586120a1f536ac446b,1,2026-06-24T07:24:23-07:00,pypa/build
+github.com/henryiii/flake8-lazy,5fed9a818f2583f0403aed779bf2b6c9aa8d25f4,v0.8.5,same commit,5fed9a818f2583f0403aed779bf2b6c9aa8d25f4,3,2026-07-06T15:59:47-07:00,pypa/build
+github.com/henryiii/flake8-lazy,65b94e97b1091634368592d98072160842265fe4,v0.8.2,same commit,65b94e97b1091634368592d98072160842265fe4,2,2026-06-09T11:59:10-07:00,pypa/build
+github.com/henryiii/flake8-lazy,7f268b3b3aaf7feca756ca610e37971382976365,v0.11.0,same commit,7f268b3b3aaf7feca756ca610e37971382976365,8,2026-11-09T14:20:50-05:00,pypa/build
+github.com/henryiii/validate-pyproject-schema-store,0683153730d698451fb362e2ab58639b73172b64,2026.01.10,same commit,0683153730d698451fb362e2ab58639b73172b64,1,2026-01-21T01:08:28-06:00,pycountry/pycountry
+github.com/henryiii/validate-pyproject-schema-store,0cee1769d7b9f642b7545be04c079f94277d6833,2026.09.04,same commit,0cee1769d7b9f642b7545be04c079f94277d6833,1,2026-09-08T13:27:10+02:00,scikit-hep/uhi
+github.com/henryiii/validate-pyproject-schema-store,1f2b6ab5a6189525ce4ac4db58c2c1cb5c7ca48c,2026.10.30,same commit,1f2b6ab5a6189525ce4ac4db58c2c1cb5c7ca48c,1,2026-11-04T12:53:50-05:00,pypa/pyproject-metadata
+github.com/henryiii/validate-pyproject-schema-store,5e6f0fbc775cf099208a6aaece4e3d22b76f3e3c,2026.02.15,same commit,5e6f0fbc775cf099208a6aaece4e3d22b76f3e3c,1,2026-02-16T21:23:14-06:00,pycountry/pycountry
+github.com/henryiii/validate-pyproject-schema-store,9efb3138f1d55c197b17348a8dd5b732d384603f,2026.08.01,same commit,9efb3138f1d55c197b17348a8dd5b732d384603f,1,2026-09-02T00:07:32-04:00,pypa/pyproject-metadata
+github.com/henryiii/validate-pyproject-schema-store,a12c4f2e45f39cfb516be7842efbe98633eb3789,2026.08.05,same commit,a12c4f2e45f39cfb516be7842efbe98633eb3789,1,2026-08-15T17:34:28-04:00,scikit-hep/uhi
+github.com/henryiii/validate-pyproject-schema-store,a4ec1952e236bbc3b6ec29909724a33ff9d83327,2026.05.28,same commit,a4ec1952e236bbc3b6ec29909724a33ff9d83327,1,2026-06-29T18:14:42-04:00,pypa/pyproject-metadata
+github.com/henryiii/validate-pyproject-schema-store,ae9c8c7039f4ec4ae005660c80dbcb954f61da5a,2026.10.02,same commit,ae9c8c7039f4ec4ae005660c80dbcb954f61da5a,2,2026-10-21T14:00:40-04:00,pypa/pyproject-metadata
+github.com/henryiii/validate-pyproject-schema-store,e108f61bae1a8c397143d8b451fde38d531c2721,2026.01.22,same commit,e108f61bae1a8c397143d8b451fde38d531c2721,1,2026-01-26T19:00:02Z,pycountry/pycountry
+github.com/hoxbro/clean_notebook,2e6f506fab3cdfbe16bc18fd0d24e828db773b74,v0.2.1,same commit,2e6f506fab3cdfbe16bc18fd0d24e828db773b74,4,2026-04-24T10:23:20Z,holoviz/colorcet
+github.com/hoxbro/clean_notebook,3b2c8151041168800c746b6d021c9a4b34187f3b,v0.2.0,same commit,3b2c8151041168800c746b6d021c9a4b34187f3b,1,2026-02-04T09:32:13Z,holoviz/holoviews
+github.com/hoxbro/clean_notebook,9f524ec87ccbde34b35dbab058b45024cdb41887,v0.1.17,tag points elsewhere,e21afc0863da54e0d24e9351f241c30c48327558,1,2025-12-05T08:38:47+01:00,holoviz/holoviews
+github.com/hoxbro/clean_notebook,ba97036e6f0408aa318165535665c35a9423c352,v0.2.1,tag points elsewhere,2e6f506fab3cdfbe16bc18fd0d24e828db773b74,1,2026-07-24T09:35:15+02:00,holoviz/panel
+github.com/hoxbro/prettier-pre-commit,1b134e04ec20e9fccbc0629189f6e3f8d6ec61f6,v3.9.10,same commit,1b134e04ec20e9fccbc0629189f6e3f8d6ec61f6,1,2026-11-01T00:44:15Z,holoviz/holoviews
+github.com/hoxbro/prettier-pre-commit,427d39ef146f86217d4fc50b93a35ac0a7bc4f27,v3.9.1,same commit,427d39ef146f86217d4fc50b93a35ac0a7bc4f27,1,2026-07-06T03:02:50Z,holoviz/holoviews
+github.com/hoxbro/prettier-pre-commit,542048186c045692b23a08adfbc3191ef44ca017,v3.9.6,same commit,542048186c045692b23a08adfbc3191ef44ca017,1,2026-08-03T01:34:42Z,holoviz/holoviews
+github.com/hoxbro/prettier-pre-commit,6b2e09e3ab1326207797989aad927e316dac8c3b,v3.8.2,same commit,6b2e09e3ab1326207797989aad927e316dac8c3b,1,2026-04-14T10:54:13+02:00,holoviz/pyviz_comms
+github.com/hoxbro/prettier-pre-commit,723303adce45b84f96dc1d9f1c697dc9d993ff7e,v3.9.4,same commit,723303adce45b84f96dc1d9f1c697dc9d993ff7e,2,2026-07-13T01:16:21Z,holoviz/holoviews
+github.com/hoxbro/prettier-pre-commit,86ff8f664c20f581d71c90a6ea0073c1bcafe1e5,v3.8.1,same commit,86ff8f664c20f581d71c90a6ea0073c1bcafe1e5,1,2026-02-04T09:32:13Z,holoviz/holoviews
+github.com/hoxbro/prettier-pre-commit,bae77de89db2ee6b2052f9647b14246e9ee19cd1,v3.7.4,same commit,bae77de89db2ee6b2052f9647b14246e9ee19cd1,1,2025-12-05T08:38:47+01:00,holoviz/holoviews
+github.com/hoxbro/prettier-pre-commit,df80de29d357cd4f5a116d1226eae3b8352271bd,v3.8.4,same commit,df80de29d357cd4f5a116d1226eae3b8352271bd,1,2026-06-22T01:29:08Z,holoviz/holoviews
+github.com/hoxbro/prettier-pre-commit,f2dfb6d98e1dd163dbf2bfee4cd79e0bb5e6e6bb,v3.9.5,same commit,f2dfb6d98e1dd163dbf2bfee4cd79e0bb5e6e6bb,1,2026-07-27T02:06:37Z,holoviz/holoviews
+github.com/hoxbro/prettier-pre-commit,f2fe865d9b280380f8c25ca9e5f4b1c76013df23,v3.9.9,same commit,f2fe865d9b280380f8c25ca9e5f4b1c76013df23,2,2026-10-01T06:17:45Z,holoviz/holoviews
+github.com/hoxbro/prettier-pre-commit,fb4fd26ea947350ec231580772317ec7261c8e21,v3.8.3,same commit,fb4fd26ea947350ec231580772317ec7261c8e21,2,2026-05-01T09:40:01Z,holoviz/holoviews
+github.com/hoxbro/taplo-pre-commit,605f960c3c571f814f535622a688bcde63ee87f6,v0.9.3,same commit,605f960c3c571f814f535622a688bcde63ee87f6,1,2025-12-05T08:38:47+01:00,holoviz/holoviews
+github.com/hukkin/docformatter,ab802050e6e96aaaf7f917fcbc333bb74e2e57f7,v1.4.2,tag points elsewhere,748c26f34e5ccc39839a0269f091069a964cacd8,3,2024-10-11T10:44:49+03:00,executablebooks/mdurl
+github.com/hukkin/mdformat,00812cd1850e41aae5c0916645b4b7404f538e8c,0.7.19,tag points elsewhere,e4610eb89da7633170df4c298347558c914780d9,3,2024-12-13T11:18:51+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,05db904714137bf4c34b021df696ae13c31b23da,0.7.5,tag points elsewhere,44bd2891780d54d928c2bac091ac6f78985f79cc,1,2021-05-02T12:57:39+03:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,075b8590b091dac398f13de81a63c2cac0db49d1,0.5.2,tag points elsewhere,8866c4250292a770672401fc93cd7ec5802e71fd,1,2020-11-17T21:25:29+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,08fba30538869a440b5059de90af03e3502e35fb,0.7.17,tag points elsewhere,6c1288142f351100fb24babd44aedd20e1599e99,4,2023-12-01T16:19:23+02:00,executablebooks/mdurl
+github.com/hukkin/mdformat,0c0af8f5055b092cc0ffb90e20ae4a03af3a0e8a,0.7.11,tag points elsewhere,a15958c03cf69dc21ed667a2b0fe0cc4c4bbd2a5,3,2021-12-04T02:05:53+01:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,164fba9cb747cbd37191a3ee921712886140dcd9,0.5.3,tag points elsewhere,82e5b5717a3965deff7c60c706143f3e6b5d7f91,1,2020-11-18T17:47:14+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,2d496dbc18e31b83a1596685347ffe0b6041daf0,1.0.0,tag points elsewhere,82912cdaea4fb830f751504486a7879c70526547,4,2026-01-17T13:08:07+02:00,hukkin/tomli
+github.com/hukkin/mdformat,427df9181bd4d8e65c1108b912ad47a81628f03b,0.7.10,tag points elsewhere,b0958df4a9348fefb954f54d3568a8a4e2ee5e5f,3,2021-11-03T01:10:33+01:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,492440cdb4f3ca87eff24dea09c85881b0e5d597,0.4.0,tag points elsewhere,ecbfb5da3b0fdaefbdc1b7af88e42e2474df9e0f,1,2020-11-12T14:53:23+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,53980a1e7094a1da5aa947a5d62afdeb0a05be2c,0.6.1,tag points elsewhere,4abc413f4989116911c42807d2a0139ef97d2b36,1,2021-03-06T20:25:48+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,767a107bac7c4503d9960bfd73f999c9950b69bf,0.7.6,tag points elsewhere,6559640485ac494bd6e9b6b8b26d6077e2183422,1,2021-05-27T08:17:22+03:00,hukkin/tomli
+github.com/hukkin/mdformat,80404251e36bffe9518d41a3525bf8570266f7b1,0.5.0,tag points elsewhere,0e192561dfcbe93047118ffd6cd8022b5554b7d5,1,2020-11-12T16:25:37+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,81004d0c8121946432e8265bc5cdec58a62da6f7,0.7.4,tag points elsewhere,b83e8dff7c15372766121b9280dcbb3422e69afd,1,2021-04-20T02:12:55+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,82912cdaea4fb830f751504486a7879c70526547,1.0.0,same commit,82912cdaea4fb830f751504486a7879c70526547,15,2026-06-30T00:40:12-07:00,astral-sh/ruff
+github.com/hukkin/mdformat,82f84976fc57d5ae61cbf2d457a26a89d4b4eef4,0.7.16,tag points elsewhere,95f54802479ca59dc48ed026ece50d944d1eedd6,2,2022-12-13T12:15:25+02:00,executablebooks/mdurl
+github.com/hukkin/mdformat,86542e37a3a40974eb812b16b076220fe9bb4278,0.7.18,tag points elsewhere,42b9462bb3d6f151faff3cd5c6426d6531474f50,1,2024-10-27T15:33:14+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,86c561a5f43137c6c968e3d69d7983dd272bb04c,0.5.7,tag points elsewhere,6ca1e0160e2c6f39b32497a5dc9dbc83597c0f25,1,2021-02-24T18:24:53+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,86e5456ae9e9de3d5319ec49c4273a0c30224e8c,0.7.8,tag points elsewhere,c4685fd7152ec24520cb6a2406213003d15a1ae3,3,2021-08-05T09:33:26+03:00,executablebooks/mdurl
+github.com/hukkin/mdformat,a5f167d00d7a1990e69ee02efacc15d6136ea1aa,0.7.13,tag points elsewhere,bc62108c8454a04708fc6d737e0606f88a1eebd1,1,2022-01-13T14:28:15+02:00,hukkin/tomli
+github.com/hukkin/mdformat,b8c05ae822d53326e967da45367d0408afc56a81,0.7.14,tag points elsewhere,c5d5dd0265dc870a3fac0e5ff011ffc4afbbbf72,3,2022-04-12T23:11:43+03:00,executablebooks/mdurl
+github.com/hukkin/mdformat,b9b885e183ca16670b6d4a5ef8058664395dec58,0.7.7,tag points elsewhere,884626ce1a775b3959656f0dc0086be53c5bd6be,4,2021-07-20T00:05:15+03:00,executablebooks/mdurl
+github.com/hukkin/mdformat,bd00d4d3d6ea002a81c5002125f2946c793f2259,0.5.4,tag points elsewhere,7b45f24c6777d7cecb541313d0fc4e09bc956534,1,2021-01-04T02:33:13+02:00,hukkin/mdformat-gfm
+github.com/hukkin/mdformat,ff29be1a1ba8029d9375882aa2c812b62112a593,0.7.22,tag points elsewhere,83dc2ce5ca115d3390b9b5561d2898366faf0742,4,2025-02-03T19:50:41+02:00,executablebooks/mdurl
+github.com/hukkinj1/mdformat,455addd06c321784180b563dc9187be27e33dbd6,0.0.1,tag points elsewhere,a6480910b83296c1a0f4cd58fad2c871493f894e,1,2020-07-11T20:39:20+03:00,hukkin/mdformat
+github.com/igorshubovych/markdownlint-cli,11c08644ce6df850480d98f628596446a526cbc6,v0.31.1,same commit,11c08644ce6df850480d98f628596446a526cbc6,1,2022-06-23T10:04:54+02:00,aws-powertools/powertools-lambda-python
+github.com/igorshubovych/markdownlint-cli,5b5dddc4fb0f83c3ea1fc5616fa63e115dce83e0,v0.49.1,same commit,5b5dddc4fb0f83c3ea1fc5616fa63e115dce83e0,3,2026-08-04T11:21:57-07:00,apache/sedona
+github.com/igorshubovych/markdownlint-cli,a4d5d37e66ebcd6b3705204a1d6dbb56dea66338,v0.49.0,same commit,a4d5d37e66ebcd6b3705204a1d6dbb56dea66338,3,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/igorshubovych/markdownlint-cli,cbcdc463be5464e25e3e955a511599a67b9b987f,v0.50.0,same commit,cbcdc463be5464e25e3e955a511599a67b9b987f,1,2026-11-01T23:25:07-08:00,apache/sedona
+github.com/igorshubovych/markdownlint-cli,e72a3ca1632f0b11a07d171449fe447a7ff6795e,v0.48.0,same commit,e72a3ca1632f0b11a07d171449fe447a7ff6795e,1,2026-06-30T00:40:12-07:00,astral-sh/ruff
+github.com/ikamensh/flynt,97be693bf18bc2f050667dd282d243e2824b81e2,1.0.6,same commit,97be693bf18bc2f050667dd282d243e2824b81e2,1,2025-08-11T23:23:42+02:00,apache/airflow
+github.com/jackdewinter/pymarkdown,64f75ae7f8a6b1372c684abbe3301ed95aca267b,v0.9.31,same commit,64f75ae7f8a6b1372c684abbe3301ed95aca267b,1,2025-07-25T11:18:33-05:00,pycountry/pycountry
+github.com/jackdewinter/pymarkdown,6d356e098eda1e0bb80b8180d408feb0cb296d65,v0.9.34,same commit,6d356e098eda1e0bb80b8180d408feb0cb296d65,1,2026-01-21T00:59:54-06:00,pycountry/pycountry
+github.com/jackdewinter/pymarkdown,9e5b364978ea69ef4512c10e81f0495945de2bca,v0.9.27,same commit,9e5b364978ea69ef4512c10e81f0495945de2bca,1,2025-02-09T11:24:13-06:00,pycountry/pycountry
+github.com/jackdewinter/pymarkdown,c5755e272a13da06be38d74052658af46c1ee447,v0.9.35,same commit,c5755e272a13da06be38d74052658af46c1ee447,1,2026-01-26T19:00:02Z,pycountry/pycountry
+github.com/jendrikseipp/vulture,258fe6a1974e89a2add9a45519a9e9dd9f46154e,v2.16,tag points elsewhere,b0f67ba0044693aa9ec0d38fe460590facc98004,1,2026-07-15T10:40:08+02:00,cansarigol/pdbr
+github.com/jupytext/jupytext,8ed836db64ad5d304f2315e6bfd9049c9142e190,v1.16.4,same commit,8ed836db64ad5d304f2315e6bfd9049c9142e190,1,2024-08-27T15:23:13-07:00,jax-ml/jax
+github.com/jvllmr/pre-commit-prettier,17dfa8703c8f518a3d797a8dfa115b9875926b36,v3.9.6,same commit,17dfa8703c8f518a3d797a8dfa115b9875926b36,1,2026-07-31T18:02:37+02:00,guillp/requests_oauth2client
+github.com/jvllmr/pre-commit-prettier,8e4984701c0ec40a5feed8eac345284462430024,v3.8.0,same commit,8e4984701c0ec40a5feed8eac345284462430024,1,2026-01-20T09:29:55+01:00,guillp/requests_oauth2client
+github.com/jvllmr/pre-commit-prettier,c6c4f2c09b36f023c17d43bce4d86b8aa3b09493,v3.8.1,same commit,c6c4f2c09b36f023c17d43bce4d86b8aa3b09493,1,2026-01-23T13:43:27+01:00,guillp/requests_oauth2client
+github.com/kjanat/actionlint,08bb2c4f0d039744455b87aef1c647fb8b66d37b,v1.17.0,same commit,08bb2c4f0d039744455b87aef1c647fb8b66d37b,1,2026-11-02T16:45:43+03:00,dbfixtures/pytest-postgresql
+github.com/kjanat/actionlint,220b76cfa568e00ed8b3c476898f849a722b88e2,v1.17.1,same commit,220b76cfa568e00ed8b3c476898f849a722b88e2,1,2026-11-17T12:58:04-08:00,svix/svix-webhooks
+github.com/kjanat/actionlint,2da2ceb4af2c7ecc48f5b9311d85080c3971b5f0,v1.17.0,tag points elsewhere,08bb2c4f0d039744455b87aef1c647fb8b66d37b,1,2026-11-02T04:01:44+03:00,dbfixtures/pytest-postgresql
+github.com/kurtmckee/pre-commit-hooks,44b638c826f1acd2ba2c5995db3156be60c5efea,v1.0.0,same commit,44b638c826f1acd2ba2c5995db3156be60c5efea,2,2026-07-25T11:20:04-05:00,kurtmckee/feedparser
+github.com/lilspazjoekp/docstrfmt,06455715c8a81e176748e036c1c945f3e80d5b8d,v2.1.0,same commit,06455715c8a81e176748e036c1c945f3e80d5b8d,2,2026-06-07T16:38:06-07:00,praw-dev/praw
+github.com/lilspazjoekp/docstrfmt,7653faa707cb660bc80cef0e8433932363b43504,v2.0.2,same commit,7653faa707cb660bc80cef0e8433932363b43504,3,2026-06-07T06:39:31Z,praw-dev/praw
+github.com/lilspazjoekp/docstrfmt,8688ba6420d7b5ca95a8ba0edf8a9953babdc3da,v2.1.1,same commit,8688ba6420d7b5ca95a8ba0edf8a9953babdc3da,3,2026-06-14T04:32:11Z,praw-dev/praw
+github.com/lilspazjoekp/docstrfmt,a05381030e526dc863e2006d34824271d7681d08,v2.2.0,same commit,a05381030e526dc863e2006d34824271d7681d08,3,2026-06-22T18:42:29Z,praw-dev/praw
+github.com/lilspazjoekp/docstrfmt,c1813841673cdcd6cf602dde1edb78a5d5e45235,v2.2.1,same commit,c1813841673cdcd6cf602dde1edb78a5d5e45235,11,2026-09-07T18:57:08Z,praw-dev/praw
+github.com/lucas-c/pre-commit-hooks,04618e68aa2380828a36a23ff5f65a06ae8f59b9,v1.3.1,same commit,04618e68aa2380828a36a23ff5f65a06ae8f59b9,1,2022-10-24T16:23:30+03:00,hukkin/tomli
+github.com/lucas-c/pre-commit-hooks,12885e376b93dc4536ad68d156065601e4433665,v1.5.1,same commit,12885e376b93dc4536ad68d156065601e4433665,1,2023-04-29T12:55:06-07:00,hukkin/tomli
+github.com/lucas-c/pre-commit-hooks,3592548bbd98528887eeed63486cf6c9bae00b98,v1.1.10,same commit,3592548bbd98528887eeed63486cf6c9bae00b98,2,2022-01-13T14:28:15+02:00,hukkin/tomli
+github.com/lucas-c/pre-commit-hooks,79b8e4f273301e412602c856ddbc0c066765c98c,v1.1.11,same commit,79b8e4f273301e412602c856ddbc0c066765c98c,1,2022-01-31T20:03:45+02:00,hukkin/tomli
+github.com/lucas-c/pre-commit-hooks,a30f0d816e5062a67d87c8de753cfe499672b959,v1.5.5,same commit,a30f0d816e5062a67d87c8de753cfe499672b959,2,2025-08-11T23:23:42+02:00,apache/airflow
+github.com/lucas-c/pre-commit-hooks,ad1b27d73581aa16cca06fc4a0761fc563ffe8e8,v1.5.6,same commit,ad1b27d73581aa16cca06fc4a0761fc563ffe8e8,3,2026-01-13T21:08:38+01:00,apache/airflow
+github.com/lucas-c/pre-commit-hooks,ca52c4245639abd55c970e6bbbca95cab3de22d8,v1.1.13,same commit,ca52c4245639abd55c970e6bbbca95cab3de22d8,2,2022-05-07T23:30:47+03:00,hukkin/tomli
+github.com/lucas-c/pre-commit-hooks,f30f4974a08a6b2f6a1eeaf30a4d501cf909163a,v1.1.9,same commit,f30f4974a08a6b2f6a1eeaf30a4d501cf909163a,1,2020-09-01T20:16:46+03:00,python-pillow/Pillow
+github.com/lucas-c/pre-commit-hooks,ffbd448645bad2e7ca13f96fca5830058d27ccd5,v1.1.7,same commit,ffbd448645bad2e7ca13f96fca5830058d27ccd5,1,2020-06-08T21:08:58+10:00,python-pillow/Pillow
+github.com/lycheeverse/lychee,1662ec573c55eb9648db2797a66f74bcc6216d62,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-05-26T00:17:02+02:00,apache/airflow
+github.com/lycheeverse/lychee,2bba271688c1abb1503097a064e6c3bc1d1b6a9b,lychee-lib-v0.24.2,same commit,2bba271688c1abb1503097a064e6c3bc1d1b6a9b,1,2026-05-07T01:25:06+02:00,apache/airflow
+github.com/lycheeverse/lychee,2bba271688c1abb1503097a064e6c3bc1d1b6a9b,lychee-v0.24.2,same commit,2bba271688c1abb1503097a064e6c3bc1d1b6a9b,1,2026-06-09T16:53:38-04:00,NVIDIA/cuda-python
+github.com/lycheeverse/lychee,2c1fb3ad1373b1eb5148176bb6dcd4773f2a564d,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-09-27T19:47:48+02:00,apache/airflow
+github.com/lycheeverse/lychee,467197f13e30c16befe54b8f83c17bf91952a741,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-06-22T16:20:08+08:00,apache/airflow
+github.com/lycheeverse/lychee,4e065481e8571d0b270c5f4e2332b74cc8342758,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-09-15T08:18:56+08:00,apache/airflow
+github.com/lycheeverse/lychee,54f8bf47ffbd35973b8eb016ccbc67221c75ba5f,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-10-20T15:26:00+08:00,apache/airflow
+github.com/lycheeverse/lychee,7e456fbd4f42a38b9caccb065289734d95778711,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-05-18T22:37:21+02:00,apache/airflow
+github.com/lycheeverse/lychee,af73b4e02731e0ff3a678b56769704d689138279,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-07-16T17:52:34+08:00,apache/airflow
+github.com/lycheeverse/lychee,d119b686aba77707bb4fc2037bdce3eea0ccaee6,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-11-10T06:54:51Z,apache/airflow
+github.com/lycheeverse/lychee,d9d97b51e395bd72c6498e0c6c4943dcae7b410a,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-10-31T17:06:37Z,apache/airflow
+github.com/lycheeverse/lychee,e85aaf5524b2f808e63bae55e594c843220f10f2,lychee-v0.24.2,tag points elsewhere,2bba271688c1abb1503097a064e6c3bc1d1b6a9b,1,2026-05-05T18:47:17+03:00,apache/airflow
+github.com/lycheeverse/lychee,ed088a72e7773e24b3ed72a2c4323f594736aa39,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-06-07T20:21:06+02:00,apache/airflow
+github.com/lycheeverse/lychee,f723f0d30c48cd62f4c4617fbe8e62115ace3b72,nightly,tag points elsewhere,f10ac2774dac100dfdbf014647487520a8ffe08d,1,2026-07-01T01:58:01+02:00,apache/airflow
+github.com/macisamuele/language-formatters-pre-commit-hooks,4380fbb73a154b5f5624794c1c78d9719ccc860f,v2.16.0,same commit,4380fbb73a154b5f5624794c1c78d9719ccc860f,2,2026-10-23T07:56:02+09:00,apache/arrow-adbc
+github.com/marcogorelli/absolufy-imports,1683a63d850e065495c05b771e4a20db010a58e7,v0.3.1,tag points elsewhere,2b275ea7e0241bf601527d8378dc68d6e31e03e0,2,2022-05-08T00:54:45+03:00,hukkin/mdformat
+github.com/marcogorelli/auto-walrus,1743edbed52f3d61886b59d98a27164a8af29c0d,0.4.1,tag points elsewhere,d376c6a49feac78bc2115bf3df7e862629cce612,2,2026-06-07T06:39:31Z,praw-dev/praw
+github.com/marcogorelli/cython-lint,1ac5158c1b0f405350517c218f03d3a21bbb381c,v0.16.6,tag points elsewhere,3ec6c1bde453a0872373b6365a305d9138a8b91a,1,2025-01-23T17:29:45+01:00,scikit-image/scikit-image
+github.com/marcogorelli/cython-lint,35dbc940c2bd4499ebf39aba00ad717e05cec9b5,v0.22.0,same commit,35dbc940c2bd4499ebf39aba00ad717e05cec9b5,1,2026-10-24T19:43:36Z,NVIDIA/cuda-python
+github.com/marcogorelli/cython-lint,399947374c9564f1d3bf9921c94ff8b71fc15f4e,v0.21.0,tag points elsewhere,cd1e9c4e6b51ca206dc6282d8b15fe3e2299de3c,1,2026-08-16T11:57:15+02:00,scikit-image/scikit-image
+github.com/marcogorelli/cython-lint,582556b052c898dc484a981bea48de3284a4b8ee,v0.16.0,tag points elsewhere,07aec8fb5cc7f71216ba1a16db2417c738db8333,1,2024-01-26T12:48:28+01:00,scikit-image/scikit-image
+github.com/marcogorelli/cython-lint,7c6152f6c8f9087684ff2e09a9227941e233bafb,v0.19.0,tag points elsewhere,facb0499950f6ab1e292f2669d03339998a613d3,1,2026-04-06T23:43:12Z,NVIDIA/cuda-python
+github.com/marcogorelli/cython-lint,9247866fce7128f2c0eaf4a09f437880397d4689,v0.16.2,tag points elsewhere,223594b5ad78f819d762ee7401298f5d11a85d7b,1,2024-09-30T09:24:58-07:00,scikit-image/scikit-image
+github.com/marcogorelli/cython-lint,cd1e9c4e6b51ca206dc6282d8b15fe3e2299de3c,v0.21.0,same commit,cd1e9c4e6b51ca206dc6282d8b15fe3e2299de3c,1,2026-08-12T07:35:12+02:00,jawah/charset_normalizer
+github.com/marcogorelli/cython-lint,d9ff7ce99ef4f2ae8fba93079ca9d76c4651d4ac,v0.18.0,same commit,d9ff7ce99ef4f2ae8fba93079ca9d76c4651d4ac,1,2025-10-15T10:11:23-04:00,NVIDIA/cuda-python
+github.com/marcogorelli/cython-lint,eb2f695bb80387913b8cb1f91ba7ff6cb3026715,v0.21.1,same commit,eb2f695bb80387913b8cb1f91ba7ff6cb3026715,1,2026-10-03T01:58:26Z,NVIDIA/cuda-python
+github.com/nvidia/security-workflows,0659a2e36defdf66209a135d216f40a63b7aec94,v0.5.0,same commit,0659a2e36defdf66209a135d216f40a63b7aec94,1,2026-11-12T10:38:31-08:00,nvidia/cutile-python
+github.com/nvidia/security-workflows,711025b090f2aa728da576700750b195d1e816dc,v0.3.0,same commit,711025b090f2aa728da576700750b195d1e816dc,1,2026-09-09T18:53:28-04:00,NVIDIA/cuda-python
+github.com/nvidia/security-workflows,c736f0454dc99764a66af6b906adfcdfbf621985,v0.4.0,same commit,c736f0454dc99764a66af6b906adfcdfbf621985,1,2026-10-03T01:58:26Z,NVIDIA/cuda-python
+github.com/openstack/bashate,fbd7c2534c2701351c603ff700ddf08202430a31,2.1.1,same commit,fbd7c2534c2701351c603ff700ddf08202430a31,1,2026-01-20T09:29:55+01:00,guillp/requests_oauth2client
+github.com/oxc-project/mirrors-oxfmt,1fb54d06ff80b555a6a428d9b12ff0796e67d923,v0.74.0,same commit,1fb54d06ff80b555a6a428d9b12ff0796e67d923,1,2026-11-02T18:25:54+03:00,djlint/djLint
+github.com/oxc-project/mirrors-oxfmt,45ab8ff3cdd7a4f08acb093f7f650b42bae5dd4f,v0.78.0,same commit,45ab8ff3cdd7a4f08acb093f7f650b42bae5dd4f,1,2026-11-12T21:05:20Z,djlint/djLint
+github.com/oxc-project/mirrors-oxfmt,9d4396bc7213c9392d3ee75974bbf2bfa34bfe29,v0.77.0,same commit,9d4396bc7213c9392d3ee75974bbf2bfa34bfe29,1,2026-11-09T21:00:58Z,djlint/djLint
+github.com/oxipng/oxipng,340cd9878d8d8289f09fa101b48a8f5f0b7783f4,v10.2.0,same commit,340cd9878d8d8289f09fa101b48a8f5f0b7783f4,1,2026-09-05T21:12:22-07:00,apache/sedona
+github.com/oxipng/oxipng,36f3ef8aac65ecf1761739ea2f2e530281f1312b,v10.2.1,same commit,36f3ef8aac65ecf1761739ea2f2e530281f1312b,2,2026-10-12T22:10:26-07:00,apache/sedona
+github.com/oxipng/oxipng,628e241e23f368097883807fa6e985ccf7c00357,v10.1.1,same commit,628e241e23f368097883807fa6e985ccf7c00357,3,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/oxipng/oxipng,95d521c81b1f50a0ea1e1b74a6ccfb09cd8115f8,v8.0.0,same commit,95d521c81b1f50a0ea1e1b74a6ccfb09cd8115f8,1,2026-05-12T18:45:44+02:00,holoviz/panel
+github.com/pappasam/toml-sort,2970ae9bb7124fe5117a27e10c10d2da051ce05a,v0.24.4,same commit,2970ae9bb7124fe5117a27e10c10d2da051ce05a,2,2026-06-07T06:39:31Z,praw-dev/praw
+github.com/pappasam/toml-sort,6bcff12c5d156baa6897ca2a85f6d534af296e7c,v0.25.0,same commit,6bcff12c5d156baa6897ca2a85f6d534af296e7c,2,2026-09-14T19:42:44Z,praw-dev/praw
+github.com/praw-dev/codesorter,03a8cecfa6ae82183f9e152d1bbb16ea6a6c1d11,v0.2.8,same commit,03a8cecfa6ae82183f9e152d1bbb16ea6a6c1d11,2,2026-06-22T18:42:29Z,praw-dev/praw
+github.com/praw-dev/codesorter,2eaa2ef4f23a9ac80dc51a1792ad74c783144419,v0.2.6,same commit,2eaa2ef4f23a9ac80dc51a1792ad74c783144419,2,2026-06-14T14:27:17-07:00,praw-dev/praw
+github.com/praw-dev/codesorter,33c79d5c2fab0b6f1a6850c97f92da1739951f2d,v0.1.0,same commit,33c79d5c2fab0b6f1a6850c97f92da1739951f2d,2,2026-06-14T04:32:11Z,praw-dev/praw
+github.com/praw-dev/codesorter,8aa6144b41e0f789124b2ca377d246ffd1fbb317,v0.2.7,same commit,8aa6144b41e0f789124b2ca377d246ffd1fbb317,2,2026-06-14T19:19:31-07:00,praw-dev/praw
+github.com/praw-dev/codesorter,a8b600db67edfc9f71a13e97f67c10d72f87fec7,unreleased,tag absent now,,2,2026-06-13T22:32:39-05:00,praw-dev/praw
+github.com/pre-commit/mirrors-clang-format,05241dc3def184dba136e62d54ff57f1c8a497a9,v17.0.6,same commit,05241dc3def184dba136e62d54ff57f1c8a497a9,1,2024-09-04T08:44:07+01:00,jax-ml/ml_dtypes
+github.com/pre-commit/mirrors-clang-format,98ad4ddb9c057de2f5b9e93e44e6db959807d68c,v23.1.3,same commit,98ad4ddb9c057de2f5b9e93e44e6db959807d68c,3,2026-10-26T23:38:27Z,NVIDIA/cuda-python
+github.com/pre-commit/mirrors-clang-format,a9a8a861f30ed207ead7d5a3b7e8032283ba5da7,v23.1.2,same commit,a9a8a861f30ed207ead7d5a3b7e8032283ba5da7,1,2026-10-10T19:58:11-04:00,bloomberg/memray
+github.com/pre-commit/mirrors-clang-format,dd18dad857d6133e90bbe478f4f2f22ec0030269,v22.1.5,same commit,dd18dad857d6133e90bbe478f4f2f22ec0030269,1,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/pre-commit/mirrors-clang-format,e2b496dc2bd8340c2524cb9a2d2a943cde1bb6df,v23.1.1,same commit,e2b496dc2bd8340c2524cb9a2d2a943cde1bb6df,1,2026-10-12T22:10:26-07:00,apache/sedona
+github.com/pre-commit/mirrors-clang-format,f4d7745e17a28aad7eed2f4874ca8d1568c11c4c,v22.1.8,same commit,f4d7745e17a28aad7eed2f4874ca8d1568c11c4c,1,2026-08-04T11:21:57-07:00,apache/sedona
+github.com/pre-commit/mirrors-eslint,04b676c196b231e9f352b22b180b32ba5612d227,v8.53.0,same commit,04b676c196b231e9f352b22b180b32ba5612d227,1,2026-09-04T19:01:12+03:00,urllib3/urllib3
+github.com/pre-commit/mirrors-eslint,10e29bbf6681d33cb90d555ea2f7ea71e162d259,v10.12.0,same commit,10e29bbf6681d33cb90d555ea2f7ea71e162d259,1,2026-10-12T16:04:29+01:00,holoviz/panel
+github.com/pre-commit/mirrors-eslint,809d037d62978decc620b5a55e8ee5b8b54d8d65,v10.11.0,same commit,809d037d62978decc620b5a55e8ee5b8b54d8d65,1,2026-10-02T23:01:51Z,urllib3/urllib3
+github.com/pre-commit/mirrors-eslint,8763fc929b6232999d541a3d8eb49965a6b71afb,v10.6.0,same commit,8763fc929b6232999d541a3d8eb49965a6b71afb,1,2026-07-24T09:35:15+02:00,holoviz/panel
+github.com/pre-commit/mirrors-eslint,9158d5162f915488785c296b5d08d6d18be10d32,v10.3.0,same commit,9158d5162f915488785c296b5d08d6d18be10d32,1,2026-05-12T18:45:44+02:00,holoviz/panel
+github.com/pre-commit/mirrors-eslint,be68a779a7464c7c4c92e9410fb56e0cfc983d0d,v10.9.1,same commit,be68a779a7464c7c4c92e9410fb56e0cfc983d0d,1,2026-09-04T17:12:15Z,urllib3/urllib3
+github.com/pre-commit/mirrors-mypy,08cbc46b6e135adec84911b20e98e5bc52032152,v1.5.1,same commit,08cbc46b6e135adec84911b20e98e5bc52032152,1,2023-09-26T13:45:44+03:00,hukkin/tomli-w
+github.com/pre-commit/mirrors-mypy,0b037c2b59aa62dc3be3287d175295f1a5547eb9,v0.991,same commit,0b037c2b59aa62dc3be3287d175295f1a5547eb9,1,2022-12-13T12:15:25+02:00,executablebooks/mdurl
+github.com/pre-commit/mirrors-mypy,0f369d245750787ce34997d464ed9605391a5283,v1.20.1,same commit,0f369d245750787ce34997d464ed9605391a5283,1,2026-04-21T18:30:54-04:00,matplotlib/matplotlib
+github.com/pre-commit/mirrors-mypy,0f75d9fd2d6e07a5f96515d1b82c7161b23aed7d,v0.901,same commit,0f75d9fd2d6e07a5f96515d1b82c7161b23aed7d,1,2021-06-09T12:34:17+03:00,hukkin/tomli
+github.com/pre-commit/mirrors-mypy,0f86793af5ef5f6dc63c8d04a3cabfa3ea8f9c6a,v1.16.1,same commit,0f86793af5ef5f6dc63c8d04a3cabfa3ea8f9c6a,10,2025-07-15T13:52:05-07:00,NVIDIA/cuda-python
+github.com/pre-commit/mirrors-mypy,102bbee94061ff02fd361ec29c27b7cb26582f5f,v1.12.2,tag absent now,,1,2024-10-21T21:58:41+01:00,jax-ml/jax
+github.com/pre-commit/mirrors-mypy,2834ec6639549dd6796205c8f011dedcd587288b,v2.4.0,same commit,2834ec6639549dd6796205c8f011dedcd587288b,22,2026-10-24T19:43:36Z,NVIDIA/cuda-python
+github.com/pre-commit/mirrors-mypy,33f4a30be4e66513c51a857712fc732e1a9ddd78,v0.982,same commit,33f4a30be4e66513c51a857712fc732e1a9ddd78,1,2022-10-24T16:23:30+03:00,hukkin/tomli
+github.com/pre-commit/mirrors-mypy,412de98d50e846f31ea6f4b0ad036f2c24a7a024,v1.17.1,same commit,412de98d50e846f31ea6f4b0ad036f2c24a7a024,9,2025-08-05T12:00:30+01:00,adamchainz/django-browser-reload
+github.com/pre-commit/mirrors-mypy,41e691678310dfd3833f7ab4e180ddb014310356,v2.3.0,same commit,41e691678310dfd3833f7ab4e180ddb014310356,22,2026-08-04T09:42:27+01:00,adamchainz/django-browser-reload
+github.com/pre-commit/mirrors-mypy,44afb68a9695d04030edc5cdc5a4fc4f17e4f9e2,v0.910,same commit,44afb68a9695d04030edc5cdc5a4fc4f17e4f9e2,3,2021-08-17T19:45:47+03:00,executablebooks/mdurl
+github.com/pre-commit/mirrors-mypy,4c8a8c7d5eb892ab5a6e23e11f36dbba5874d40c,v1.7.0,same commit,4c8a8c7d5eb892ab5a6e23e11f36dbba5874d40c,1,2023-12-01T16:19:23+02:00,executablebooks/mdurl
+github.com/pre-commit/mirrors-mypy,5cf22ccb774a8be8f47dfe4c1e8c4f177c608cbf,v0.910-1,same commit,5cf22ccb774a8be8f47dfe4c1e8c4f177c608cbf,2,2021-10-19T18:08:53+03:00,hukkin/tomli
+github.com/pre-commit/mirrors-mypy,7010b10a09f65cd60a23c207349b539aa36dbec1,v1.16.0,same commit,7010b10a09f65cd60a23c207349b539aa36dbec1,9,2025-06-05T10:23:30+01:00,adamchainz/django-browser-reload
+github.com/pre-commit/mirrors-mypy,7ff8d35ae36a7d2b968f2f90b4c723e292e594ee,v2.3.1,same commit,7ff8d35ae36a7d2b968f2f90b4c723e292e594ee,18,2026-10-03T01:58:26Z,NVIDIA/cuda-python
+github.com/pre-commit/mirrors-mypy,8254732e2eec9747094eff37f7e3450e67eff349,v0.902,same commit,8254732e2eec9747094eff37f7e3450e67eff349,1,2021-06-14T21:54:17+03:00,hukkin/tomli
+github.com/pre-commit/mirrors-mypy,886e1c39f0dcddeee1cd260418372cf5f3932391,v0.930,same commit,886e1c39f0dcddeee1cd260418372cf5f3932391,2,2021-12-27T19:33:31+02:00,hukkin/tomli
+github.com/pre-commit/mirrors-mypy,8e5c80792e2ec0c87804d8ef915bf35e2caea6da,v1.20.0,same commit,8e5c80792e2ec0c87804d8ef915bf35e2caea6da,11,2026-04-06T23:43:12Z,NVIDIA/cuda-python
+github.com/pre-commit/mirrors-mypy,9f70dc58c23dfcca1b97af99eaeee3140a807c7e,v1.18.2,same commit,9f70dc58c23dfcca1b97af99eaeee3140a807c7e,12,2025-09-29T22:57:41-04:00,NVIDIA/cuda-python
+github.com/pre-commit/mirrors-mypy,a04404bdf52c2cbc9c5bd705454b89bd83b84383,v0.950,same commit,a04404bdf52c2cbc9c5bd705454b89bd83b84383,2,2022-05-23T14:46:24+03:00,hukkin/tomli
+github.com/pre-commit/mirrors-mypy,a66e98df7b4aeeb3724184b332785976d062b92e,v1.19.1,same commit,a66e98df7b4aeeb3724184b332785976d062b92e,16,2026-01-06T11:44:15-05:00,NVIDIA/cuda-python
+github.com/pre-commit/mirrors-mypy,ad26ebfa797fcb9b8f83275937c1c1d6e126719c,v2.4.1,same commit,ad26ebfa797fcb9b8f83275937c1c1d6e126719c,18,2026-11-03T20:56:44Z,NVIDIA/cuda-python
+github.com/pre-commit/mirrors-mypy,b176ead5d5b92b1d4e651c118017f8fd32de424a,v1.1.1,same commit,b176ead5d5b92b1d4e651c118017f8fd32de424a,1,2023-03-14T09:36:04+02:00,executablebooks/mdurl
+github.com/pre-commit/mirrors-mypy,b84480de6124681d551749528ab4b42c2269df8c,v1.2.0,same commit,b84480de6124681d551749528ab4b42c2269df8c,1,2023-04-29T12:55:06-07:00,hukkin/tomli
+github.com/pre-commit/mirrors-mypy,bbc3dc1f890007061f18f17e2334f216ea9e5df7,v1.14.1,same commit,bbc3dc1f890007061f18f17e2334f216ea9e5df7,3,2025-02-03T19:50:41+02:00,executablebooks/mdurl
+github.com/pre-commit/mirrors-mypy,bdfdfda2221c4fd123dbc9ac0f2074951bd5af58,v0.942,same commit,bdfdfda2221c4fd123dbc9ac0f2074951bd5af58,1,2022-04-12T23:11:43+03:00,executablebooks/mdurl
+github.com/pre-commit/mirrors-mypy,c2738302f5cf2bfb559c1f210950badb133613ea,v1.19.0,same commit,c2738302f5cf2bfb559c1f210950badb133613ea,7,2025-12-06T23:27:14Z,adamchainz/django-cors-headers
+github.com/pre-commit/mirrors-mypy,d2823d321df3af8f878f7ee3414dc94d037145b9,v2.1.0,same commit,d2823d321df3af8f878f7ee3414dc94d037145b9,18,2026-06-12T22:25:15+02:00,adamchainz/django-browser-reload
+github.com/pre-commit/mirrors-mypy,d4911cfb7f1010759fde68da196036feeb25b99d,v1.11.2,same commit,d4911cfb7f1010759fde68da196036feeb25b99d,4,2024-10-11T10:44:49+03:00,executablebooks/mdurl
+github.com/pre-commit/mirrors-mypy,d6e31aeb109d8ff85282c3fd632c89f8ea7b0dee,v0.782,same commit,d6e31aeb109d8ff85282c3fd632c89f8ea7b0dee,1,2020-07-11T18:44:40+03:00,hukkin/mdformat
+github.com/pre-commit/mirrors-mypy,f40886d54c729f533f864ed6ce584e920feb0af7,v1.15.0,same commit,f40886d54c729f533f864ed6ce584e920feb0af7,10,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/pre-commit/mirrors-mypy,f56614daa94d5cd733d3b7004c5df9caad267b4a,v1.13.0,same commit,f56614daa94d5cd733d3b7004c5df9caad267b4a,2,2024-11-18T20:07:09+02:00,hukkin/tomli
+github.com/pre-commit/mirrors-mypy,f6f816c65d285f8a4a15e0e9965b3dd66ecddd79,v0.931,same commit,f6f816c65d285f8a4a15e0e9965b3dd66ecddd79,1,2022-01-13T14:28:15+02:00,hukkin/tomli
+github.com/pre-commit/mirrors-mypy,fc0f09a29bb495f4a91f00266155d6282d52485d,v1.20.2,same commit,fc0f09a29bb495f4a91f00266155d6282d52485d,12,2026-05-13T11:17:37+01:00,adamchainz/django-browser-reload
+github.com/pre-commit/mirrors-mypy,fde4bb992b03943ecb94207a52739ba07957bd06,v0.971,same commit,fde4bb992b03943ecb94207a52739ba07957bd06,1,2022-08-14T15:30:18+03:00,executablebooks/mdurl
+github.com/pre-commit/mirrors-prettier,1bedde25f5cae9b6e8799b161ccc3ab401f421bd,v4.0.0-alpha.3,same commit,1bedde25f5cae9b6e8799b161ccc3ab401f421bd,1,2023-12-04T18:45:09Z,numpy/numpydoc
+github.com/pre-commit/mirrors-prettier,672abe14d309fc28817d45b6be25ea976a92222a,v3.0.2,same commit,672abe14d309fc28817d45b6be25ea976a92222a,1,2023-08-17T08:37:42-07:00,numpy/numpydoc
+github.com/pre-commit/mirrors-prettier,f12edd9c7be1c20cfa42420fd0e6df71e42b51ea,v4.0.0-alpha.8,same commit,f12edd9c7be1c20cfa42420fd0e6df71e42b51ea,1,2024-01-02T09:41:39-05:00,numpy/numpydoc
+github.com/pre-commit/mirrors-prettier,fc260393cc4ec09f8fc0a5ba4437f481c8b55dc1,v3.0.3,same commit,fc260393cc4ec09f8fc0a5ba4437f481c8b55dc1,2,2023-09-18T06:07:02-07:00,PyWavelets/pywt
+github.com/pre-commit/mirrors-prettier,ffb6a759a979008c0e6dff86e39f4745a2d9eac4,v3.1.0,same commit,ffb6a759a979008c0e6dff86e39f4745a2d9eac4,6,2026-10-10T19:58:11-04:00,bloomberg/memray
+github.com/pre-commit/pre-commit,b152e922ef11a97efe22ca7dc4f90011f0d1711c,v4.1.0,same commit,b152e922ef11a97efe22ca7dc4f90011f0d1711c,1,2025-01-30T17:36:14+02:00,hukkin/mdformat
+github.com/pre-commit/pre-commit,b74a22d96cca546b8e0bb9f68f1d7d8565205b65,v4.3.0,same commit,b74a22d96cca546b8e0bb9f68f1d7d8565205b65,1,2025-09-10T13:55:30+03:00,hukkin/mdformat
+github.com/pre-commit/pre-commit,cc4a52241565440ce200666799eef70626457488,v4.0.1,same commit,cc4a52241565440ce200666799eef70626457488,1,2024-10-14T11:16:31+03:00,hukkin/mdformat
+github.com/pre-commit/pre-commit,dbccd57db0e9cf993ea909e929eea97f6e4389ea,v4.0.0,same commit,dbccd57db0e9cf993ea909e929eea97f6e4389ea,1,2024-10-07T16:20:23+03:00,hukkin/mdformat
+github.com/pre-commit/pre-commit-hooks,2c9f875913ee60ca25ce70243dc24d5b6415598c,v4.6.0,same commit,2c9f875913ee60ca25ce70243dc24d5b6415598c,6,2024-09-25T10:52:48+03:00,hukkin/tomli
+github.com/pre-commit/pre-commit-hooks,3298ddab3c13dd77d6ce1fc0baf97691430d84b0,v4.3.0,same commit,3298ddab3c13dd77d6ce1fc0baf97691430d84b0,3,2022-08-14T15:30:18+03:00,executablebooks/mdurl
+github.com/pre-commit/pre-commit-hooks,38b88246ccc552bffaaf54259d064beeee434539,v4.0.1,same commit,38b88246ccc552bffaaf54259d064beeee434539,6,2021-07-20T00:05:15+03:00,executablebooks/mdurl
+github.com/pre-commit/pre-commit-hooks,3e8a8703264a2f4a69428a0aa4dcb512790b2c8c,v6.0.0,same commit,3e8a8703264a2f4a69428a0aa4dcb512790b2c8c,104,2026-06-20T18:13:13+05:30,HIPS/autograd
+github.com/pre-commit/pre-commit-hooks,6e2418c5521b7d606e72914dced3253f9ace1205,v3.4.0,same commit,6e2418c5521b7d606e72914dced3253f9ace1205,2,2021-01-01T00:49:48+02:00,hukkin/mdformat
+github.com/pre-commit/pre-commit-hooks,8fe62d14e0b4d7d845a7022c5c2c3ae41bdd3f26,v4.1.0,same commit,8fe62d14e0b4d7d845a7022c5c2c3ae41bdd3f26,4,2022-01-07T23:51:26+02:00,hukkin/mdformat
+github.com/pre-commit/pre-commit-hooks,9136088a246768144165fcc3ecc3d31bb686920a,v3.3.0,same commit,9136088a246768144165fcc3ecc3d31bb686920a,2,2020-11-12T14:53:23+02:00,hukkin/mdformat
+github.com/pre-commit/pre-commit-hooks,c4a0b883114b00d8d76b479c820ce7950211c99b,v4.5.0,same commit,c4a0b883114b00d8d76b479c820ce7950211c99b,5,2023-12-01T16:19:23+02:00,executablebooks/mdurl
+github.com/pre-commit/pre-commit-hooks,cef0300fd0fc4d2a87a85fa2093c6b283ea36f4b,v5.0.0,same commit,cef0300fd0fc4d2a87a85fa2093c6b283ea36f4b,35,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/pre-commit/pre-commit-hooks,db7346d375eda68a0174f2c057dd97f2fbffe030,v4.2.0,same commit,db7346d375eda68a0174f2c057dd97f2fbffe030,4,2022-04-12T23:11:43+03:00,executablebooks/mdurl
+github.com/pre-commit/pre-commit-hooks,e1668fe86af3810fbca72b8653fe478e66a0afdc,v3.2.0,same commit,e1668fe86af3810fbca72b8653fe478e66a0afdc,2,2020-08-21T05:56:13+03:00,hukkin/mdformat
+github.com/pre-commit/pre-commit-hooks,ebc15addedad713c86ef18ae9632c88e187dd0af,v3.1.0,same commit,ebc15addedad713c86ef18ae9632c88e187dd0af,2,2020-07-11T18:44:40+03:00,hukkin/mdformat
+github.com/pre-commit/pre-commit-hooks,f71fa2c1f9cf5cb705f73dffe4b21f7c61470ba9,v4.4.0,same commit,f71fa2c1f9cf5cb705f73dffe4b21f7c61470ba9,6,2022-12-13T12:15:25+02:00,executablebooks/mdurl
+github.com/pre-commit/pygrep-hooks,0d7d077d6ed5624854f93ac601739c1804ebeb98,v1.5.1,same commit,0d7d077d6ed5624854f93ac601739c1804ebeb98,2,2020-07-11T18:44:40+03:00,hukkin/mdformat
+github.com/pre-commit/pygrep-hooks,3a6eb0fadf60b3cccfd80bad9dbb6fae7e47b316,v1.10.0,same commit,3a6eb0fadf60b3cccfd80bad9dbb6fae7e47b316,21,2026-06-20T18:13:13+05:30,HIPS/autograd
+github.com/pre-commit/pygrep-hooks,4f4c0a4cda27980be153cca2cb7710c9fec57ba3,v1.7.0,same commit,4f4c0a4cda27980be153cca2cb7710c9fec57ba3,2,2020-11-12T16:25:37+02:00,hukkin/mdformat
+github.com/pre-commit/pygrep-hooks,58ace0d0dc6b2439b737a5ea353f836f6a2bad13,v1.8.0,same commit,58ace0d0dc6b2439b737a5ea353f836f6a2bad13,3,2021-02-24T18:24:53+02:00,hukkin/mdformat
+github.com/pre-commit/pygrep-hooks,6f51a66bba59954917140ec2eeeaa4d5e630e6ce,v1.9.0,same commit,6f51a66bba59954917140ec2eeeaa4d5e630e6ce,6,2021-07-20T00:05:15+03:00,executablebooks/mdurl
+github.com/pre-commit/pygrep-hooks,eae6397e4c259ed3d057511f6dd5330b92867e62,v1.6.0,same commit,eae6397e4c259ed3d057511f6dd5330b92867e62,3,2020-11-12T14:53:23+02:00,hukkin/mdformat
+github.com/psf/black,1728bb441e6cc3ba5a5ce52ec62014bbfa435a82,21.4b1,same commit,1728bb441e6cc3ba5a5ce52ec62014bbfa435a82,1,2021-04-28T14:17:05+03:00,hukkin/mdformat
+github.com/psf/black,193ee766ca496871f93621d6b58d57a6564ff81b,23.7.0,same commit,193ee766ca496871f93621d6b58d57a6564ff81b,3,2023-08-25T13:47:11+03:00,hukkin/mdformat
+github.com/psf/black,19f6aa8208154de4560ee1e4a3e638e120dcdba5,21.11b1,same commit,19f6aa8208154de4560ee1e4a3e638e120dcdba5,1,2021-12-04T02:05:53+01:00,hukkin/mdformat-gfm
+github.com/psf/black,1b2427a2b785cc4aac97c19bb4b9a0de063f9547,24.10.0,same commit,1b2427a2b785cc4aac97c19bb4b9a0de063f9547,6,2024-10-11T12:29:14+03:00,hukkin/mdformat
+github.com/psf/black,27d20144a7517594e24a1649451177b2a11284be,22.10.0,same commit,27d20144a7517594e24a1649451177b2a11284be,1,2022-10-24T16:23:30+03:00,hukkin/tomli
+github.com/psf/black,2a1c67e0b2f81df602ec1f6e7aeb030b9709dc7c,23.11.0,same commit,2a1c67e0b2f81df602ec1f6e7aeb030b9709dc7c,1,2023-12-04T18:45:09Z,numpy/numpydoc
+github.com/psf/black,2ddea293a88919650266472186620a98a4a8bb37,22.12.0,same commit,2ddea293a88919650266472186620a98a4a8bb37,1,2022-12-13T12:15:25+02:00,executablebooks/mdurl
+github.com/psf/black,2f52e4b4929370ec503ee272bcc10d3176db8e89,21.5b1,same commit,2f52e4b4929370ec503ee272bcc10d3176db8e89,2,2021-05-12T01:14:05+03:00,hukkin/mdformat
+github.com/psf/black,3702ba224ecffbcec30af640c149f231d90aebdb,24.4.2,same commit,3702ba224ecffbcec30af640c149f231d90aebdb,2,2024-05-11T07:57:26-07:00,numpy/numpydoc
+github.com/psf/black,552baf822992936134cbd31a38f69c8cfe7c0f05,24.3.0,same commit,552baf822992936134cbd31a38f69c8cfe7c0f05,2,2024-04-01T13:35:38-04:00,numpy/numpydoc
+github.com/psf/black,6305bf1ae645ab7541be4f5028a86239316178eb,26.1.0,same commit,6305bf1ae645ab7541be4f5028a86239316178eb,1,2026-01-21T00:59:54-06:00,pycountry/pycountry
+github.com/psf/black,64c8be01f0cfedc94cb1c9ebd342ea77cafbb78a,21.10b0,same commit,64c8be01f0cfedc94cb1c9ebd342ea77cafbb78a,1,2021-11-03T01:10:33+01:00,hukkin/mdformat-gfm
+github.com/psf/black,67d5532c3392280de0ce717a1ab728eca2beb698,21.4b0,same commit,67d5532c3392280de0ce717a1ab728eca2beb698,1,2021-04-26T15:04:02+02:00,hukkin/mdformat
+github.com/psf/black,6bedb5c58a7d8c25aa9509f8217bc24e9797e90d,19.10b0,same commit,6bedb5c58a7d8c25aa9509f8217bc24e9797e90d,2,2020-07-11T18:44:40+03:00,hukkin/mdformat
+github.com/psf/black,6fdf8a4af28071ed1d079c01122b34c5d587207a,24.2.0,same commit,6fdf8a4af28071ed1d079c01122b34c5d587207a,2,2024-02-23T18:08:53-05:00,hukkin/mdformat-gfm
+github.com/psf/black,744d23b34800c06e10272149b70752396e90eeb8,23.10.1,same commit,744d23b34800c06e10272149b70752396e90eeb8,1,2023-11-06T11:43:29-08:00,numpy/numpydoc
+github.com/psf/black,87928e6d6761a4a6d22250e1fee5601b3998086e,26.5.1,same commit,87928e6d6761a4a6d22250e1fee5601b3998086e,1,2026-07-15T10:40:08+02:00,cansarigol/pdbr
+github.com/psf/black,8a737e727ac5ab2f1d4cf5876720ed276dc8dc4b,25.1.0,same commit,8a737e727ac5ab2f1d4cf5876720ed276dc8dc4b,6,2025-09-15T14:00:11+03:00,hukkin/mdformat
+github.com/psf/black,911470a610e47d9da5ea938b0887c3df62819b85,21.9b0,same commit,911470a610e47d9da5ea938b0887c3df62819b85,4,2021-10-06T12:01:03+03:00,hukkin/mdformat
+github.com/psf/black,93c10bf9ebccf8d7cc686b0b9579f2e5e41c5328,21.6b0,same commit,93c10bf9ebccf8d7cc686b0b9579f2e5e41c5328,5,2021-07-20T00:05:15+03:00,executablebooks/mdurl
+github.com/psf/black,a8b4665e7d6eb945c47820adb1a3f8b006adce0c,21.8b0,same commit,a8b4665e7d6eb945c47820adb1a3f8b006adce0c,1,2021-08-31T14:48:22+02:00,hukkin/mdformat
+github.com/psf/black,ae2c0758c9e61a385df9700dc9c231bf54887041,22.3.0,same commit,ae2c0758c9e61a385df9700dc9c231bf54887041,4,2022-04-12T23:11:43+03:00,executablebooks/mdurl
+github.com/psf/black,af0ba72a73598c76189d6dd1b21d8532255d5942,25.9.0,same commit,af0ba72a73598c76189d6dd1b21d8532255d5942,1,2025-09-23T06:57:17+02:00,pytest-dev/pytest-factoryboy
+github.com/psf/black,b0d1fba7ac3be53c71fb0d3211d911e629f8aecb,23.1.0,same commit,b0d1fba7ac3be53c71fb0d3211d911e629f8aecb,1,2023-03-14T09:36:04+02:00,executablebooks/mdurl
+github.com/psf/black,b39999da7f451c285befac217f1f9a685774b34d,21.4b2,same commit,b39999da7f451c285befac217f1f9a685774b34d,2,2021-05-02T12:57:39+03:00,hukkin/mdformat
+github.com/psf/black,b965c2a5026f8ba399283ba3e01898b012853c79,24.8.0,same commit,b965c2a5026f8ba399283ba3e01898b012853c79,3,2024-10-07T16:20:23+03:00,hukkin/mdformat
+github.com/psf/black,bf7a16254ec96b084a6caf3d435ec18f0f245cc7,23.3.0,same commit,bf7a16254ec96b084a6caf3d435ec18f0f245cc7,1,2023-04-29T12:55:06-07:00,hukkin/tomli
+github.com/psf/black,cf75673e1a2c993025a2113ce194d5c65f311c85,21.5b2,same commit,cf75673e1a2c993025a2113ce194d5c65f311c85,2,2021-06-08T22:56:38+03:00,hukkin/mdformat
+github.com/psf/black,e026c93888f91a47a9c9f4e029f3eb07d96375e6,24.1.1,same commit,e026c93888f91a47a9c9f4e029f3eb07d96375e6,2,2024-02-06T11:00:14-05:00,hukkin/mdformat-gfm
+github.com/psf/black,e3000ace2fd1fcb1c181bb7a8285f1f976bcbdc7,21.7b0,same commit,e3000ace2fd1fcb1c181bb7a8285f1f976bcbdc7,6,2021-08-05T09:33:26+03:00,executablebooks/mdurl
+github.com/psf/black,e66be67b9b6811913470f70c28b4d50f94d05b22,20.8b1,tag points elsewhere,235412635e91950c8ef2d9ebe777f97fffd4f01d,3,2020-11-12T14:53:23+02:00,hukkin/mdformat
+github.com/psf/black,e87737140f32d3cd7c44ede75f02dcd58e55820e,23.9.1,same commit,e87737140f32d3cd7c44ede75f02dcd58e55820e,2,2023-09-26T13:45:44+03:00,hukkin/tomli-w
+github.com/psf/black,ec91a2be3c44d88e1a3960a4937ad6ed3b63464e,23.12.1,same commit,ec91a2be3c44d88e1a3960a4937ad6ed3b63464e,2,2024-01-02T09:41:39-05:00,numpy/numpydoc
+github.com/psf/black,f1d4e742c91dd5179d742b0db9293c4472b765f8,21.12b0,same commit,f1d4e742c91dd5179d742b0db9293c4472b765f8,4,2022-01-07T23:51:26+02:00,hukkin/mdformat
+github.com/psf/black,f6c139c5215ce04fd3e73a900f1372942d58eca0,22.6.0,same commit,f6c139c5215ce04fd3e73a900f1372942d58eca0,2,2022-08-14T15:30:18+03:00,executablebooks/mdurl
+github.com/psf/black,fc0be6eb1e2a96091e6f64009ee5e9081bf8b6c6,22.1.0,tag points elsewhere,d038a24ca200da9dacc1dcb05090c9e5b45b7869,2,2022-01-31T20:03:45+02:00,hukkin/tomli
+github.com/psf/black-pre-commit-mirror,1aca2956f585f85e2f3935c3afdc5341f3c40a73,24.3.0,same commit,1aca2956f585f85e2f3935c3afdc5341f3c40a73,1,2024-04-03T02:17:58-07:00,scikit-image/scikit-image
+github.com/psf/black-pre-commit-mirror,2892f1f81088477370d4fbc56545c05d33d2493f,25.11.0,same commit,2892f1f81088477370d4fbc56545c05d33d2493f,1,2026-09-04T19:01:12+03:00,urllib3/urllib3
+github.com/psf/black-pre-commit-mirror,30528d9894a7da387a9f8e236b65d90d0d6b54b5,26.5.0,same commit,30528d9894a7da387a9f8e236b65d90d0d6b54b5,1,2026-05-19T07:47:18+02:00,pytest-dev/pytest-factoryboy
+github.com/psf/black-pre-commit-mirror,34974913abb598ee76541db1900f24fde7dd1d76,23.11.0,same commit,34974913abb598ee76541db1900f24fde7dd1d76,1,2023-12-01T16:19:23+02:00,executablebooks/mdurl
+github.com/psf/black-pre-commit-mirror,3de533c80a7e95bb6efb213169d269267e9b234b,23.12.1,same commit,3de533c80a7e95bb6efb213169d269267e9b234b,1,2024-01-26T12:48:28+01:00,scikit-image/scikit-image
+github.com/psf/black-pre-commit-mirror,4160603246a6b365d4a2af661c6d71b0a0f50478,26.5.1,same commit,4160603246a6b365d4a2af661c6d71b0a0f50478,11,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/psf/black-pre-commit-mirror,831207fd435b47aeffdf6af853097e64322b4d44,25.12.0,same commit,831207fd435b47aeffdf6af853097e64322b4d44,3,2026-01-17T13:08:07+02:00,hukkin/tomli
+github.com/psf/black-pre-commit-mirror,96ae3e5802f3fe2d551e703e18f0a367d1a81ac2,26.10.0,same commit,96ae3e5802f3fe2d551e703e18f0a367d1a81ac2,5,2026-10-06T10:35:05+02:00,colour-science/flask-compress
+github.com/psf/black-pre-commit-mirror,a4920527036bb9a3f3e6055d595849d67d0da066,25.1.0,same commit,a4920527036bb9a3f3e6055d595849d67d0da066,10,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/psf/black-pre-commit-mirror,a5439e9af2ff9371297bb1a76a01b8ad17989b88,26.10.1,same commit,a5439e9af2ff9371297bb1a76a01b8ad17989b88,5,2026-11-01T23:25:07-08:00,apache/sedona
+github.com/psf/black-pre-commit-mirror,c53240a7f974b3707e13eac6710542cc96a2d61a,24.10.0,same commit,c53240a7f974b3707e13eac6710542cc96a2d61a,2,2024-12-29T17:24:47Z,cucumber/gherkin
+github.com/psf/black-pre-commit-mirror,ea488cebbfd88a5f50b8bd95d5c829d0bb76feb8,26.1.0,same commit,ea488cebbfd88a5f50b8bd95d5c829d0bb76feb8,2,2026-02-23T22:22:51+02:00,hukkin/tomli
+github.com/psf/black-pre-commit-mirror,fa505ab9c3e0fedafe1709fd7ac2b5f8996c670d,26.3.1,same commit,fa505ab9c3e0fedafe1709fd7ac2b5f8996c670d,2,2026-04-06T21:41:29Z,pytest-dev/pytest-factoryboy
+github.com/psf/black-pre-commit-mirror,fe95161893684893d68b1225356702ca71f8d388,25.9.0,same commit,fe95161893684893d68b1225356702ca71f8d388,3,2025-09-24T11:11:38+03:00,executablebooks/mdurl
+github.com/pycqa/autoflake,0544741e2b4a22b472d9d93e37d4ea9153820bb1,v2.3.1,same commit,0544741e2b4a22b472d9d93e37d4ea9153820bb1,1,2025-10-28T19:59:37-04:00,networkx/networkx
+github.com/pycqa/bandit,2d0b675b04c80ae42277e10500db06a0a37bae17,1.8.6,same commit,2d0b675b04c80ae42277e10500db06a0a37bae17,1,2025-07-08T20:13:44-04:00,NVIDIA/cuda-python
+github.com/pycqa/bandit,36fd65054fc8864b4037d0918904f9331512feb5,1.7.10,same commit,36fd65054fc8864b4037d0918904f9331512feb5,1,2025-09-03T14:27:51-04:00,NVIDIA/cuda-python
+github.com/pycqa/bandit,92ae8b82fb422a639f0ed8d99e96cea769594e08,1.9.4,same commit,92ae8b82fb422a639f0ed8d99e96cea769594e08,1,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/pycqa/docformatter,11d9a03865ae1f859d56517daec72e4f9f2401f0,v1.5.1,tag points elsewhere,c7ee0f3659ec03470ab207819772bbf147335b70,1,2023-03-14T09:36:04+02:00,executablebooks/mdurl
+github.com/pycqa/docformatter,67919ee01837761f2d954d7fbb08c12cdd38ec5a,v1.4,tag points elsewhere,99099d5dc4c94a4367612e3034814f3b6aa8b19a,5,2021-07-20T00:05:15+03:00,executablebooks/mdurl
+github.com/pycqa/docformatter,8b8dae1d990e2e4fec7ff6704a79c23a403cd605,v1.5.0,tag points elsewhere,c90a8708d5b8f2abfc97804052041728403d72e4,2,2022-12-13T12:15:25+02:00,executablebooks/mdurl
+github.com/pycqa/docformatter,de0bf8fa254d25a01383fecdb6335bea01daeae3,v1.3.1,tag points elsewhere,346833b60cebf36fd1d304edc165a718640dcf6e,2,2020-11-12T14:53:23+02:00,hukkin/mdformat
+github.com/pycqa/docformatter,dfefe062799848234b4cd60b04aa633c0608025e,v1.7.5,same commit,dfefe062799848234b4cd60b04aa633c0608025e,4,2023-12-01T16:19:23+02:00,executablebooks/mdurl
+github.com/pycqa/docformatter,e0c24db9430c0df94a077c07af2e1de536689c5f,v1.5.0-rc1,tag absent now,,1,2022-08-18T14:44:21+03:00,hukkin/mdformat
+github.com/pycqa/flake8,10f4af6dbcf93456ba7df762278ae61ba3120dc6,6.1.0,tag points elsewhere,7ef0350a439c93166bc8ba89fcc3de6a9a664e6c,4,2023-12-01T16:19:23+02:00,executablebooks/mdurl
+github.com/pycqa/flake8,1c7fec1973ed3a7c192dbe1e96906fbbd1dbe49e,7.5.0,same commit,1c7fec1973ed3a7c192dbe1e96906fbbd1dbe49e,1,2026-11-18T12:00:27-05:00,notatallshaw/nab
+github.com/pycqa/flake8,4b5e89b4b108a6c1a000c591d334a99a80d34c7b,7.2.0,tag points elsewhere,16f5f28a384f0781bebb37a08aa45e65b9526c50,10,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/pycqa/flake8,7d37d9032d0d161634be4554273c30efd4dea0b3,7.0.0,tag points elsewhere,88a4f9b2f48fc44b025a48fa6a8ac7cc89ef70e0,1,2024-02-06T11:00:14-05:00,hukkin/mdformat-gfm
+github.com/pycqa/flake8,7eccf20b526fe4f2230bf9afeeef2fc9f97faf8d,7.4.1,same commit,7eccf20b526fe4f2230bf9afeeef2fc9f97faf8d,4,2026-10-06T10:35:05+02:00,colour-science/flask-compress
+github.com/pycqa/flake8,960c1d286190804104f7255b97da034446fdaac3,7.5.0,tag points elsewhere,1c7fec1973ed3a7c192dbe1e96906fbbd1dbe49e,1,2026-11-05T01:20:08-06:00,python-jsonschema/check-jsonschema
+github.com/pycqa/flake8,c48217e1fc006c2dddd14df54e83b67da15de5cd,7.3.0,same commit,c48217e1fc006c2dddd14df54e83b67da15de5cd,6,2026-08-04T16:35:41+02:00,colour-science/flask-compress
+github.com/pycqa/flake8,c838a5e98878f17889cfce311e1406d252f87ec5,6.0.0,tag points elsewhere,b9a7794c4f425ef8419081e6993f99419cc667ea,2,2022-12-13T12:15:25+02:00,executablebooks/mdurl
+github.com/pycqa/flake8,cbeb4c9c4137cff1568659fcc48e8b85cddd0c8d,4.0.1,tag points elsewhere,82b698e09996cdde5d473e234681d8380810d7a2,6,2022-04-12T23:11:43+03:00,executablebooks/mdurl
+github.com/pycqa/flake8,cfbbfdeb2391c14a37e101e92a77f54f329e1726,7.4.1,tag points elsewhere,7eccf20b526fe4f2230bf9afeeef2fc9f97faf8d,3,2026-10-07T14:28:30+03:00,hukkin/tomli
+github.com/pycqa/flake8,d93590f5be797aabb60e3b09f2f52dddb02f349f,7.3.0,tag points elsewhere,c48217e1fc006c2dddd14df54e83b67da15de5cd,5,2025-09-24T11:11:38+03:00,executablebooks/mdurl
+github.com/pycqa/flake8,dcd740bc0ebaf2b3d43e59a0060d157c97de13f3,3.9.2,tag points elsewhere,c6e0d27593a45342ffa96a18bba708a5aab32fdf,6,2021-07-20T00:05:15+03:00,executablebooks/mdurl
+github.com/pycqa/flake8,e43806be3607110919eff72939fda031776e885a,7.1.1,tag points elsewhere,cf1542cefa3e766670b2066dd75c4571d682a649,7,2024-12-29T17:24:47Z,cucumber/gherkin
+github.com/pycqa/flake8,f8e1b317742036ff11ff86356fd2b68147e169f7,5.0.4,tag points elsewhere,6027577d325b0dd8bf1e465ebd29b71b5f0d005b,3,2022-08-14T15:30:18+03:00,executablebooks/mdurl
+github.com/pycqa/isort,046a62f799b34121c38c8b86487a46ff54bf8ee3,5.0.8,same commit,046a62f799b34121c38c8b86487a46ff54bf8ee3,1,2020-07-11T20:39:20+03:00,hukkin/mdformat
+github.com/pycqa/isort,04dda885af509c520faeb4a691a22727c5ae2178,5.1.4,same commit,04dda885af509c520faeb4a691a22727c5ae2178,1,2020-07-22T01:20:36+03:00,hukkin/mdformat
+github.com/pycqa/isort,05baa33ff0fbaaa6a4c3d19523975a9d1b7c91f0,5.2.0,same commit,05baa33ff0fbaaa6a4c3d19523975a9d1b7c91f0,1,2020-07-27T13:55:12+03:00,hukkin/mdformat
+github.com/pycqa/isort,0a09c783808cfe77bb3269250f663ff733d23302,7.0.0,same commit,0a09c783808cfe77bb3269250f663ff733d23302,5,2026-01-17T13:08:07+02:00,hukkin/tomli
+github.com/pycqa/isort,0a0b7a830386ba6a31c2ec8316849ae4d1b8240d,6.0.0,same commit,0a0b7a830386ba6a31c2ec8316849ae4d1b8240d,5,2025-02-03T19:50:41+02:00,executablebooks/mdurl
+github.com/pycqa/isort,131f4adcd5582bfc53928ab0d740eceb8b506b6c,9.0.1,same commit,131f4adcd5582bfc53928ab0d740eceb8b506b6c,3,2026-10-08T07:47:19-05:00,jsonpath-ng/jsonpath-ng
+github.com/pycqa/isort,1d7e37c3ff2536abf4359f73c46c418cfec12ada,5.9.1,same commit,1d7e37c3ff2536abf4359f73c46c418cfec12ada,4,2021-07-20T00:05:15+03:00,executablebooks/mdurl
+github.com/pycqa/isort,2e02c195afdb499be9068ca0d08c9d7d45912d4d,5.5.4,same commit,2e02c195afdb499be9068ca0d08c9d7d45912d4d,1,2020-09-30T17:22:59+03:00,hukkin/mdformat
+github.com/pycqa/isort,3459bdee0962449aad91235273c3fd1306dfebe5,8.0.0,same commit,3459bdee0962449aad91235273c3fd1306dfebe5,1,2026-02-23T22:22:51+02:00,hukkin/tomli
+github.com/pycqa/isort,377d260ffa6f746693f97b46d95025afc4bd8275,5.4.2,same commit,377d260ffa6f746693f97b46d95025afc4bd8275,2,2020-08-21T05:56:13+03:00,hukkin/mdformat
+github.com/pycqa/isort,473d150c1db60f4614a574e30993e9e0d3ca0cce,5.7.0,same commit,473d150c1db60f4614a574e30993e9e0d3ca0cce,2,2021-01-01T00:49:48+02:00,hukkin/mdformat
+github.com/pycqa/isort,5d9c96196def28a1819b6a755a669ec0a3add6aa,10.0.0b2,same commit,5d9c96196def28a1819b6a755a669ec0a3add6aa,2,2026-11-02T23:36:28Z,pytest-dev/pytest-factoryboy
+github.com/pycqa/isort,6bb47b7acc1554ecb59d2855e9110c447162f674,5.6.4,same commit,6bb47b7acc1554ecb59d2855e9110c447162f674,2,2020-11-12T14:53:23+02:00,hukkin/mdformat
+github.com/pycqa/isort,6e4281f018ff848226d8993596765b2285e1624f,5.9.2,same commit,6e4281f018ff848226d8993596765b2285e1624f,4,2021-07-13T00:31:29+02:00,hukkin/mdformat
+github.com/pycqa/isort,7431db7744ca858e8b6787b571c66c5140582918,5.5.2,same commit,7431db7744ca858e8b6787b571c66c5140582918,1,2020-09-14T23:39:40+03:00,hukkin/mdformat
+github.com/pycqa/isort,7c29dd9d55161704cfc45998c6f5c2c43d39264b,4.3.21,same commit,7c29dd9d55161704cfc45998c6f5c2c43d39264b,1,2020-06-08T21:08:58+10:00,python-pillow/Pillow
+github.com/pycqa/isort,7f321d375f31a2f03833bc9a548e8783f2b5c420,9.0.0b1,same commit,7f321d375f31a2f03833bc9a548e8783f2b5c420,1,2026-07-14T06:28:51+02:00,pytest-dev/pytest-factoryboy
+github.com/pycqa/isort,8d8d49d0f5ded46bb10bb860b0841be14ba42a65,9.0.0b2,same commit,8d8d49d0f5ded46bb10bb860b0841be14ba42a65,1,2026-08-11T10:55:16+02:00,pytest-dev/pytest-factoryboy
+github.com/pycqa/isort,9f905615631c545f5aea2516508109350d1d2f7d,9.0.2,same commit,9f905615631c545f5aea2516508109350d1d2f7d,5,2026-10-10T19:58:11-04:00,bloomberg/memray
+github.com/pycqa/isort,a333737ed43df02b18e6c95477ea1b285b3de15a,8.0.1,same commit,a333737ed43df02b18e6c95477ea1b285b3de15a,3,2026-05-12T18:45:44+02:00,holoviz/panel
+github.com/pycqa/isort,a6222a8a125ec719724e628a5d3d0d5c60923281,5.8.0,same commit,a6222a8a125ec719724e628a5d3d0d5c60923281,3,2021-04-20T02:12:55+02:00,hukkin/mdformat
+github.com/pycqa/isort,b49aba99b919473b66f05b663588cfac2472c601,5.0.9,same commit,b49aba99b919473b66f05b663588cfac2472c601,1,2020-07-14T22:49:08+03:00,hukkin/mdformat
+github.com/pycqa/isort,c235f5e450b4b84e58d114ed4c589cbf454175a3,5.13.2,tag points elsewhere,c655831799765e9593989ee12faba13b6ca391a5,7,2024-10-11T10:44:49+03:00,executablebooks/mdurl
+github.com/pycqa/isort,c5e8fa75dda5f764d20f66a215d71c21cfa198e1,5.10.1,same commit,c5e8fa75dda5f764d20f66a215d71c21cfa198e1,6,2022-04-12T23:11:43+03:00,executablebooks/mdurl
+github.com/pycqa/isort,c8ab4a5b21bac924d106e3103dd7c979fdd0f9bc,6.0.1,same commit,c8ab4a5b21bac924d106e3103dd7c979fdd0f9bc,15,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/pycqa/isort,ceabe5320d6f117ad501f038bc0e85d5f720ee41,5.0.7,same commit,ceabe5320d6f117ad501f038bc0e85d5f720ee41,1,2020-07-11T18:44:40+03:00,hukkin/mdformat
+github.com/pycqa/isort,d5f40fa0553aa4bba71fcd73cf42933ae14d5116,9.0.0b5,same commit,d5f40fa0553aa4bba71fcd73cf42933ae14d5116,1,2026-08-18T06:48:11+02:00,pytest-dev/pytest-factoryboy
+github.com/pycqa/isort,dac090ce4d9ee313d086e2e89ab1acb8c2664fa1,9.0.0a3,same commit,dac090ce4d9ee313d086e2e89ab1acb8c2664fa1,4,2026-07-24T09:35:15+02:00,holoviz/panel
+github.com/pycqa/isort,dbf82f2dd09ae41d9355bcd7ab69187a19e6bf2f,5.12.0,tag points elsewhere,e44834b7b294701f596c9118d6c370f86671a50d,5,2023-03-14T09:36:04+02:00,executablebooks/mdurl
+github.com/pycqa/isort,eb62da318ea543b82340f3d0a52bc0509c7e626e,10.0.0b3,same commit,eb62da318ea543b82340f3d0a52bc0509c7e626e,1,2026-11-17T03:55:16+01:00,pytest-dev/pytest-factoryboy
+github.com/pycqa/isort,ec0efaee4acfce198521e43caa3029b06cedd64a,6.1.0,same commit,ec0efaee4acfce198521e43caa3029b06cedd64a,2,2025-10-08T11:00:40+03:00,hukkin/tomli
+github.com/pycqa/isort,f97a190a40acf1ccdce6689df518a0321d41c1a3,10.0.0b1,same commit,f97a190a40acf1ccdce6689df518a0321d41c1a3,2,2026-10-22T15:31:36+02:00,pytest-dev/pytest-factoryboy
+github.com/pycqa/isort,fd5ba70665a37ec301a1f714ed09336048b3be63,5.9.3,same commit,fd5ba70665a37ec301a1f714ed09336048b3be63,6,2021-08-05T09:33:26+03:00,executablebooks/mdurl
+github.com/pypa/pip-audit,8894eb8cee033531a1fbd9f2fb160892531c14e3,v2.10.1,same commit,8894eb8cee033531a1fbd9f2fb160892531c14e3,1,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/pyrefly-org/pyrefly-pre-commit,099622e491908f1e032f6fa734057ea1e5b6058b,v0.50.0,tag absent now,,1,2026-01-30T14:32:14-08:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,0b6d8a11ae0f009232f0a316601f1eaa20c6601a,v0.64.0,tag absent now,,1,2026-05-07T11:02:23+01:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,0ed71f5d10c035e02f24a220058b39070d165142,v0.54.0,tag absent now,,1,2026-02-25T09:19:00-08:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,14025642291adc2db2f9d9fa398e98699ef3fafc,v1.1.1,tag absent now,,1,2026-06-22T16:05:29+01:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,17b22cbf6722a3b9593b8874d9d67ca89f363b0e,v0.56.0,tag absent now,,1,2026-03-12T09:31:20-07:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,30778c6e83a71508a62b7297f8b22660ce4496fc,v0.55.0,tag absent now,,1,2026-03-03T11:47:32-08:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,3a0d5b91af8c539860d7f7e40cc36b42ce7432a6,v0.62.0,tag absent now,,1,2026-04-21T15:57:10+01:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,442488886535c5e530391851a63d96c775477eda,v1.4.0,tag absent now,,1,2026-10-16T10:07:46-07:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,4c4bc90ba8bfd4e1609063a467d8e8146a913e44,v1.2.0,tag absent now,,1,2026-09-17T14:56:23-07:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,5baa9159e6c65fded74dc4f30fd95a4ef6a83e3e,v0.60.2,tag absent now,,1,2026-04-13T09:20:53+01:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,5e6e78f5ccc72cc6dc6091e9015fc286d4f47f83,v0.63.0,tag absent now,,1,2026-04-28T13:00:31+01:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,71206df798736b40e4d4ef82233b04d5e0e9ccaa,v0.63.1,tag absent now,,1,2026-04-30T15:48:38+01:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,75ee4da7d7615e07d0349d254b58ccdb50992f74,v0.57.0,tag absent now,,1,2026-03-18T15:10:56-07:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,9569f98bf3727cd14dfce56cc9ef5619463ea68e,v0.60.0,tag absent now,,1,2026-04-07T13:33:15+01:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,9a1f9496fbaeef712203986d6953bb573f2511fe,v0.52.0,tag absent now,,1,2026-02-11T13:33:36Z,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,a77f80030f5102b796b8131f70959375ee0f4bea,v1.3.2,tag absent now,,1,2026-10-02T08:01:07-07:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,b12404a8c8109c337e78bae52ed68b42f2941f39,v0.58.0,tag absent now,,1,2026-03-27T14:25:57Z,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,f004b203e460a00e957840a0be7223380b5f735e,v0.57.1,tag absent now,,1,2026-03-24T16:04:44Z,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,f0d6ae09431cf86ecc3dad5d8f323ae04fa81533,v0.61.0,tag absent now,,1,2026-04-14T13:53:48+01:00,jax-ml/jax
+github.com/pyrefly-org/pyrefly-pre-commit,f772f11b52cdfff378966338b063ad83d6e1af9a,v1.0.0,tag absent now,,1,2026-05-13T12:19:18+01:00,jax-ml/jax
+github.com/python-jsonschema/check-jsonschema,0494aa7fa1314e98913a41227d8f0a515b2c1049,0.38.2,same commit,0494aa7fa1314e98913a41227d8f0a515b2c1049,22,2026-10-12T22:10:26-07:00,apache/sedona
+github.com/python-jsonschema/check-jsonschema,0fe8648804a32455c690e0519c217f8cee6a48c6,0.36.0,same commit,0fe8648804a32455c690e0519c217f8cee6a48c6,1,2026-01-20T09:29:55+01:00,guillp/requests_oauth2client
+github.com/python-jsonschema/check-jsonschema,12e63946db2c5cfcc9030fac21c3883ba88c6ed8,0.38.0,same commit,12e63946db2c5cfcc9030fac21c3883ba88c6ed8,6,2026-09-05T21:12:22-07:00,apache/sedona
+github.com/python-jsonschema/check-jsonschema,13614ab716a3113145f1294ed259d9fbe5678ff3,0.37.1,same commit,13614ab716a3113145f1294ed259d9fbe5678ff3,1,2026-04-21T18:30:54-04:00,matplotlib/matplotlib
+github.com/python-jsonschema/check-jsonschema,1a4bb160cab6417b3045e1b37b6b72449243e658,0.37.4,tag points elsewhere,6b63472e72e1a91ed8a2f6d483790dfb644fa1d3,4,2026-07-07T10:45:25+05:30,pypa/cibuildwheel
+github.com/python-jsonschema/check-jsonschema,39478bf2c099a58683d3f1aedf675105318b078d,0.39.0,tag points elsewhere,a76b92851fc9eede9f9bc4073eb55202f34eb0df,5,2026-11-06T17:42:51-05:00,nipy/nibabel
+github.com/python-jsonschema/check-jsonschema,4f85d46a92dc17713078e5de73f8a13190edf6fc,0.38.2,tag points elsewhere,0494aa7fa1314e98913a41227d8f0a515b2c1049,6,2026-09-27T11:12:24+02:00,pypa/cibuildwheel
+github.com/python-jsonschema/check-jsonschema,5030dca3047414c338091455ac41803200ec1f0f,0.37.3,same commit,5030dca3047414c338091455ac41803200ec1f0f,4,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/python-jsonschema/check-jsonschema,6b63472e72e1a91ed8a2f6d483790dfb644fa1d3,0.37.4,same commit,6b63472e72e1a91ed8a2f6d483790dfb644fa1d3,9,2026-08-04T11:21:57-07:00,apache/sedona
+github.com/python-jsonschema/check-jsonschema,8ef330cbb7204d388aa7a620f9549bcea8009663,0.37.3,tag points elsewhere,5030dca3047414c338091455ac41803200ec1f0f,1,2026-06-28T11:24:02+02:00,scikit-build/ninja-python-distributions
+github.com/python-jsonschema/check-jsonschema,943377262562a12b57292fc98fabd7dbf81451fe,0.37.2,tag points elsewhere,f805888065fdb6162e1f800e50bb9460cbd223d6,2,2026-05-04T15:58:12-04:00,pypa/cibuildwheel
+github.com/python-jsonschema/check-jsonschema,9f48a48aa91a6040d749ad68ec70907d907a5a7f,0.37.0,same commit,9f48a48aa91a6040d749ad68ec70907d907a5a7f,1,2026-03-24T18:03:54-04:00,pypa/cibuildwheel
+github.com/python-jsonschema/check-jsonschema,a76b92851fc9eede9f9bc4073eb55202f34eb0df,0.39.0,same commit,a76b92851fc9eede9f9bc4073eb55202f34eb0df,17,2026-11-03T14:56:32-05:00,langchain-ai/langchain-litellm
+github.com/python-jsonschema/check-jsonschema,b6230f5861248507c2f7d7fc002ce66bd8dfa742,0.32.1,same commit,b6230f5861248507c2f7d7fc002ce66bd8dfa742,1,2026-09-01T08:43:17-07:00,python/mypy
+github.com/python-jsonschema/check-jsonschema,c4654a7e007c9619a5eb63c39a456572a0fa1851,0.38.0,tag points elsewhere,12e63946db2c5cfcc9030fac21c3883ba88c6ed8,2,2026-08-15T14:55:58-04:00,scikit-build/ninja-python-distributions
+github.com/python-jsonschema/check-jsonschema,ed81924a8b1cecdaa570b072528fa80c9c4d6ccd,0.37.1,tag points elsewhere,13614ab716a3113145f1294ed259d9fbe5678ff3,1,2026-04-07T14:46:13+05:30,pypa/cibuildwheel
+github.com/python-jsonschema/check-jsonschema,f805888065fdb6162e1f800e50bb9460cbd223d6,0.37.2,same commit,f805888065fdb6162e1f800e50bb9460cbd223d6,3,2026-06-03T04:47:53Z,matplotlib/matplotlib
+github.com/python-poetry/poetry,3fc8b33d8c46bf3fbbf06255f1688a2a7bfdfc6b,2.4.0,same commit,3fc8b33d8c46bf3fbbf06255f1688a2a7bfdfc6b,1,2026-05-04T23:05:12+02:00,pytest-dev/pytest-factoryboy
+github.com/python-poetry/poetry,4dba0e1b041366b3f05bec89dca82e902e6386e8,2.2.0,same commit,4dba0e1b041366b3f05bec89dca82e902e6386e8,1,2025-09-16T22:00:13+02:00,pytest-dev/pytest-factoryboy
+github.com/python-poetry/poetry,811a12dae0fe81f199e3f1b88b8b8be9eed543c2,2.4.1,same commit,811a12dae0fe81f199e3f1b88b8b8be9eed543c2,2,2026-07-01T23:52:37+02:00,pytest-dev/pytest-bdd
+github.com/python-poetry/poetry,84eeadc21f92a04d46ea769e3e39d7c902e44136,2.1.3,same commit,84eeadc21f92a04d46ea769e3e39d7c902e44136,1,2025-05-26T20:43:27Z,pytest-dev/pytest-factoryboy
+github.com/python-poetry/poetry,8cad7a423b459871e9ed6094252b15c9ddb8a7dd,2.0.0,same commit,8cad7a423b459871e9ed6094252b15c9ddb8a7dd,1,2025-01-08T20:52:27+01:00,pytest-dev/pytest-bdd
+github.com/python-poetry/poetry,94b6e35b9091991887aa54feeb3771a86d3bd692,2.5.1,same commit,94b6e35b9091991887aa54feeb3771a86d3bd692,1,2026-09-22T11:10:41+02:00,pytest-dev/pytest-factoryboy
+github.com/python-poetry/poetry,a84cd0f1bedb5769ef6ef7389d8ee99b93b9ba4c,2.3.2,same commit,a84cd0f1bedb5769ef6ef7389d8ee99b93b9ba4c,2,2026-04-06T21:41:24Z,pytest-dev/pytest-bdd
+github.com/python-poetry/poetry,b9e5d79fc57de2f2e60973019d56662b7398440b,2.2.1,same commit,b9e5d79fc57de2f2e60973019d56662b7398440b,1,2025-09-23T06:57:17+02:00,pytest-dev/pytest-factoryboy
+github.com/python-poetry/poetry,bd500dd3bdfaec3de6894144c9cedb3a9358be84,2.0.1,same commit,bd500dd3bdfaec3de6894144c9cedb3a9358be84,2,2025-02-10T23:15:01Z,pytest-dev/pytest-bdd
+github.com/python-poetry/poetry,f03d8f98781934df7910be5b6c14756e047ef432,2.0.0,tag points elsewhere,8cad7a423b459871e9ed6094252b15c9ddb8a7dd,2,2025-01-08T21:50:15+01:00,pytest-dev/pytest-bdd
+github.com/rbubley/mirrors-prettier,06507ab9500d4a9919b5ebd76d9d5b7074f15c1f,v3.8.4,same commit,06507ab9500d4a9919b5ebd76d9d5b7074f15c1f,3,2026-06-30T00:40:12-07:00,astral-sh/ruff
+github.com/rbubley/mirrors-prettier,0ee178619d696787ca73d210cc191d720868c631,v3.9.6,same commit,0ee178619d696787ca73d210cc191d720868c631,5,2026-07-30T09:09:25-04:00,astral-sh/ruff
+github.com/rbubley/mirrors-prettier,1463d990e0801964764a375260dca598513f3be5,v3.3.3,same commit,1463d990e0801964764a375260dca598513f3be5,1,2024-09-30T09:24:58-07:00,scikit-image/scikit-image
+github.com/rbubley/mirrors-prettier,14abee445aea04b39069c19b4bd54efff6775819,v3.7.4,same commit,14abee445aea04b39069c19b4bd54efff6775819,1,2026-01-05T21:33:54Z,scientific-python/lazy-loader
+github.com/rbubley/mirrors-prettier,309e9b0af1bbf98f1f6cd8e2b283b68cf87814e7,v3.8.0,same commit,309e9b0af1bbf98f1f6cd8e2b283b68cf87814e7,1,2026-03-18T09:35:34-07:00,executablebooks/sphinx-book-theme
+github.com/rbubley/mirrors-prettier,331f33fa4dfbcbca7c3da3620c137fde0faab273,v3.9.10,same commit,331f33fa4dfbcbca7c3da3620c137fde0faab273,4,2026-11-11T00:59:43Z,astral-sh/ruff
+github.com/rbubley/mirrors-prettier,39e2973981e6d2f9b6c543b0086a2d2393abdc89,v3.9.4,same commit,39e2973981e6d2f9b6c543b0086a2d2393abdc89,5,2026-07-07T20:30:53-04:00,astral-sh/ruff
+github.com/rbubley/mirrors-prettier,4923370d55631aa5b66f612f52d67b2e0ca2a38c,v3.9.1,same commit,4923370d55631aa5b66f612f52d67b2e0ca2a38c,1,2026-06-29T12:14:04-07:00,pypa/build
+github.com/rbubley/mirrors-prettier,515f543f5718ebfd6ce22e16708bb32c68ff96e1,v3.8.3,same commit,515f543f5718ebfd6ce22e16708bb32c68ff96e1,3,2026-05-04T10:22:06-07:00,executablebooks/sphinx-book-theme
+github.com/rbubley/mirrors-prettier,5ba47274f9b181bce26a5150a725577f3c336011,v3.6.2,same commit,5ba47274f9b181bce26a5150a725577f3c336011,1,2025-09-06T20:10:36-07:00,scientific-python/lazy-loader
+github.com/rbubley/mirrors-prettier,5c9b20b95f2bc1c4d3d929b83a96d5c96a29e752,v3.9.8,same commit,5c9b20b95f2bc1c4d3d929b83a96d5c96a29e752,3,2026-10-20T19:49:46-07:00,astral-sh/ruff
+github.com/rbubley/mirrors-prettier,787fb9f542b140ba0b2aced38e6a3e68021647a3,v3.5.3,same commit,787fb9f542b140ba0b2aced38e6a3e68021647a3,2,2025-05-02T21:44:07+05:30,networkx/networkx
+github.com/rbubley/mirrors-prettier,9337a74165b178ae2c766f60bee7252a0f06f3e8,v3.9.5,same commit,9337a74165b178ae2c766f60bee7252a0f06f3e8,3,2026-07-22T08:25:48+02:00,astral-sh/ruff
+github.com/rbubley/mirrors-prettier,bc7af46104f0f5368b95878decf720f9f00c2559,v3.4.2,same commit,bc7af46104f0f5368b95878decf720f9f00c2559,3,2025-01-16T10:43:26-08:00,networkx/networkx
+github.com/rbubley/mirrors-prettier,c2bc67fe8f8f549cc489e00ba8b45aa18ee713b1,v3.8.1,same commit,c2bc67fe8f8f549cc489e00ba8b45aa18ee713b1,1,2026-04-06T09:52:31-07:00,executablebooks/sphinx-book-theme
+github.com/rbubley/mirrors-prettier,ef4a397f916211b4a39ccf9d3d9cbb6562157251,v3.9.9,same commit,ef4a397f916211b4a39ccf9d3d9cbb6562157251,5,2026-10-27T17:25:59-07:00,astral-sh/ruff
+github.com/rhysd/actionlint,03d0035246f3e81f36aed592ffb4bebf33a03106,v1.7.7,same commit,03d0035246f3e81f36aed592ffb4bebf33a03106,2,2025-09-26T03:40:53Z,NVIDIA/cuda-python
+github.com/rhysd/actionlint,0933c147c9d6587653d45fdcb4c497c57a65f9af,v1.7.10,same commit,0933c147c9d6587653d45fdcb4c497c57a65f9af,1,2026-01-06T11:44:15-05:00,NVIDIA/cuda-python
+github.com/rhysd/actionlint,393031adb9afb225ee52ae2ccd7a5af5525e03e8,v1.7.11,same commit,393031adb9afb225ee52ae2ccd7a5af5525e03e8,3,2026-04-10T12:08:12-07:00,jax-ml/jax
+github.com/rhysd/actionlint,914e7df21a07ef503a81201c76d2b11c789d3fca,v1.7.12,same commit,914e7df21a07ef503a81201c76d2b11c789d3fca,15,2026-04-06T23:43:12Z,NVIDIA/cuda-python
+github.com/rstcheck/rstcheck,27258fde1ee7d3b1e6a7bbc58f4c7b1dd0e719e5,v6.2.5,tag points elsewhere,77490ffa33bfc0928975ae3cf904219903db755d,10,2025-06-05T10:23:30+01:00,adamchainz/django-browser-reload
+github.com/rstcheck/rstcheck,27a8027d6c6df787891a01b76e8298bac493fb58,v6.3.0,tag points elsewhere,d8774e96810795967ed9603f445b4e751e7b313f,10,2026-08-04T09:42:27+01:00,adamchainz/django-browser-reload
+github.com/rstcheck/rstcheck,77490ffa33bfc0928975ae3cf904219903db755d,v6.2.5,same commit,77490ffa33bfc0928975ae3cf904219903db755d,4,2026-04-21T18:30:54-04:00,matplotlib/matplotlib
+github.com/rstcheck/rstcheck,d8774e96810795967ed9603f445b4e751e7b313f,v6.3.0,same commit,d8774e96810795967ed9603f445b4e751e7b313f,3,2026-10-10T19:58:11-04:00,bloomberg/memray
+github.com/rstcheck/rstcheck,f30c4d170a36ea3812bceb5f33004afc213bd797,v6.2.4,tag points elsewhere,1fb8ceaa49b8492ad630d689fcf216c8a53c9542,10,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/rvben/rumdl-pre-commit,b28bdfeabf9f8b43c4a0f286bd5fdb5162fdb789,v0.2.47,same commit,b28bdfeabf9f8b43c4a0f286bd5fdb5162fdb789,1,2026-07-31T18:02:37+02:00,guillp/requests_oauth2client
+github.com/scientific-python/cookie,04d0e44c1d3b036e9714aca375d965504ba5ea4a,2026.04.04,same commit,04d0e44c1d3b036e9714aca375d965504ba5ea4a,1,2026-06-29T18:14:42-04:00,pypa/pyproject-metadata
+github.com/scientific-python/cookie,1589a99867d6cac494ac7545fe6a83108580a3ee,2026.08.14,same commit,1589a99867d6cac494ac7545fe6a83108580a3ee,1,2026-10-21T14:00:40-04:00,pypa/pyproject-metadata
+github.com/scientific-python/cookie,8f0581cc50b14023b14a9c77e9b358738ba637e7,2026.06.18,same commit,8f0581cc50b14023b14a9c77e9b358738ba637e7,1,2026-09-02T00:07:32-04:00,pypa/pyproject-metadata
+github.com/scop/pre-commit-shfmt,479be5958357ba5ab65ce47172117348516860e9,v3.14.1-1,same commit,479be5958357ba5ab65ce47172117348516860e9,1,2026-10-26T22:39:33-07:00,tox-dev/python-discovery
+github.com/shellcheck-py/shellcheck-py,745eface02aef23e168a8afb6b5737818efbea95,v0.11.0.1,same commit,745eface02aef23e168a8afb6b5737818efbea95,9,2026-07-14T12:33:51-07:00,apache/sedona
+github.com/shellcheck-py/shellcheck-py,a6564f5d57444e123433a5c9af733e3975c77229,v0.11.0.1-1,same commit,a6564f5d57444e123433a5c9af733e3975c77229,4,2026-09-27T11:12:24+02:00,pypa/cibuildwheel
+github.com/simple-icons/svglint,8402586b94f073686e46707a163082e270ee5768,v4.2.1,same commit,8402586b94f073686e46707a163082e270ee5768,1,2026-05-12T16:19:08-04:00,matplotlib/matplotlib
+github.com/sirosen/slyp,072ea633cef088f143be7c16499d1564485dfc0c,0.9.0,same commit,072ea633cef088f143be7c16499d1564485dfc0c,1,2026-07-20T09:58:06-05:00,python-syndication/feedparser-sgmllib
+github.com/sirosen/slyp,5eda35ad8f51f572b10523884f466df187335f74,0.10.3,same commit,5eda35ad8f51f572b10523884f466df187335f74,2,2026-10-08T07:47:19-05:00,jsonpath-ng/jsonpath-ng
+github.com/sirosen/slyp,88fffb04eb1c7ec993922377ccdf2c50f1d452c4,0.10.3,tag points elsewhere,5eda35ad8f51f572b10523884f466df187335f74,1,2026-10-19T19:01:28Z,python-jsonschema/check-jsonschema
+github.com/sirosen/texthooks,13a42592dd28b6b688bb1c23fa769234984d4ca7,0.6.8,tag points elsewhere,c1a669453f31baa33e32761cb670aa1f10141937,1,2025-02-09T11:24:13-06:00,pycountry/pycountry
+github.com/sirosen/texthooks,815307a61a62d48c84412f34f3e6789a2cd9179a,0.7.1,tag points elsewhere,869eecde9a62460e123fa60b83858fac426163e8,2,2025-07-25T11:18:33-05:00,pycountry/pycountry
+github.com/sirosen/texthooks,869eecde9a62460e123fa60b83858fac426163e8,0.7.1,same commit,869eecde9a62460e123fa60b83858fac426163e8,1,2026-07-23T10:11:16-04:00,scikit-build/scikit-build
+github.com/sphinx-contrib/sphinx-lint,c883505f64b59c3c5c9375191e4ad9f98e727ccd,v1.0.2,same commit,c883505f64b59c3c5c9375191e4ad9f98e727ccd,4,2025-12-06T23:27:14Z,adamchainz/django-htmx
+github.com/sphinx-contrib/sphinx-lint,e24bb0e1a3d80232373e49ca855721ec44e6340f,v1.0.1,same commit,e24bb0e1a3d80232373e49ca855721ec44e6340f,2,2025-11-15T22:55:54Z,adamchainz/django-htmx
+github.com/sphinx-contrib/sphinx-lint,ff671d6a030a3141634793e6d1e8909ab6091830,v1.0.0,same commit,ff671d6a030a3141634793e6d1e8909ab6091830,2,2025-05-15T04:51:48Z,adamchainz/django-htmx
+github.com/standard/standard,6269588ae7d5d3bd6c4f7a2044436b95a6366b06,v17.1.2,tag points elsewhere,be621152d2c0a23079296035bb26e57cebe2f319,1,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/thibaudcolas/pre-commit-stylelint,a43d64a23287d2dc2e02289bd3b2cb0da5eddfb1,v17.16.0,same commit,a43d64a23287d2dc2e02289bd3b2cb0da5eddfb1,1,2026-11-18T17:46:55+03:00,djlint/djLint
+github.com/thlorenz/doctoc,59dcae910a6ad4bbe8711275b854e3cd5c30f08b,v2.5.0,same commit,59dcae910a6ad4bbe8711275b854e3cd5c30f08b,2,2026-06-22T16:20:08+08:00,apache/airflow
+github.com/thlorenz/doctoc,68f070c98b9a053eabfa7f8899d1f42b9919f98c,v2.2.0,same commit,68f070c98b9a053eabfa7f8899d1f42b9919f98c,1,2025-12-14T09:36:08+01:00,apache/airflow
+github.com/thlorenz/doctoc,70fdcd39ef919754011a827bd25f23a0b141c3c3,v2.2.0,tag points elsewhere,68f070c98b9a053eabfa7f8899d1f42b9919f98c,1,2025-08-11T23:23:42+02:00,apache/airflow
+github.com/thlorenz/doctoc,8c02ba71e7e9c5c90d85f05b676523cb8fd897c6,v2.4.0,same commit,8c02ba71e7e9c5c90d85f05b676523cb8fd897c6,1,2026-04-15T19:22:17+02:00,apache/airflow
+github.com/thlorenz/doctoc,d77825acdc8ca194308680fa4f8385ae5bb61cb4,v2.4.1,same commit,d77825acdc8ca194308680fa4f8385ae5bb61cb4,1,2026-04-20T17:51:22+02:00,apache/airflow
+github.com/thlorenz/doctoc,d7815f1f950f8d5ec933fa4f70208bf316bb13f8,v2.3.0,same commit,d7815f1f950f8d5ec933fa4f70208bf316bb13f8,1,2026-02-25T07:24:06+01:00,apache/airflow
+github.com/tombi-toml/tombi-pre-commit,07b2b7487be8f4137139be67feb2b5e53b3bb025,v1.9.3,same commit,07b2b7487be8f4137139be67feb2b5e53b3bb025,1,2026-10-27T12:55:41Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,0b38d622dd760f14333c8cf6b49cd6588f7d2427,v1.9.7,same commit,0b38d622dd760f14333c8cf6b49cd6588f7d2427,1,2026-10-31T10:17:08Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,0ef7ac30dfac0cfebb39128e30445c8bc0edd74d,v1.8.10,same commit,0ef7ac30dfac0cfebb39128e30445c8bc0edd74d,1,2026-10-25T00:44:12Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,10da57f75d36ba93b257a4e7f2c70796fa2da683,v1.9.8,same commit,10da57f75d36ba93b257a4e7f2c70796fa2da683,2,2026-11-01T16:32:32Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,3338d92255ee53d31bd0f5d0bac85f355418c36b,v1.11.0,same commit,3338d92255ee53d31bd0f5d0bac85f355418c36b,1,2026-11-11T20:12:48Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,3b1e4ab6fa2722963cd6e9c5b35b607f87da7646,v1.9.4,same commit,3b1e4ab6fa2722963cd6e9c5b35b607f87da7646,1,2026-10-27T23:26:35Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,67d13bcf8d97660524276ba6716c22211aa59f3b,v1.9.9,same commit,67d13bcf8d97660524276ba6716c22211aa59f3b,1,2026-11-06T02:57:06Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,69174e0716a3900d9ada7f01f14c2514ed6fb965,v1.9.1,same commit,69174e0716a3900d9ada7f01f14c2514ed6fb965,1,2026-10-26T15:12:11Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,6f428aba5ced98b5a579ff23cab6b39822b4347d,v1.11.2,same commit,6f428aba5ced98b5a579ff23cab6b39822b4347d,1,2026-11-13T20:02:57Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,7c1739b6be770a7ccc8170a43993ccbb8e19dfb9,v1.8.9,same commit,7c1739b6be770a7ccc8170a43993ccbb8e19dfb9,1,2026-10-23T21:10:03+03:00,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,b3f6e09de51290a21d6c7b05b4f5cbe6cfe65b4f,v1.9.6,same commit,b3f6e09de51290a21d6c7b05b4f5cbe6cfe65b4f,1,2026-10-29T07:28:56Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,b92a6526b182617e157a91c82c378e24bd36c30d,v1.9.5,same commit,b92a6526b182617e157a91c82c378e24bd36c30d,1,2026-10-28T06:35:10Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,d89e7f1227a0574e4bd50f58c7ac72b08b245e04,v1.9.0,same commit,d89e7f1227a0574e4bd50f58c7ac72b08b245e04,1,2026-10-25T04:33:47Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,dd68bbd8cdd8891c942fb6f33a6e87a477b2c375,v1.4.1,same commit,dd68bbd8cdd8891c942fb6f33a6e87a477b2c375,1,2026-08-23T17:21:45+03:00,ionelmc/pytest-benchmark
+github.com/tombi-toml/tombi-pre-commit,eb5a34a798c45a534791de7aa408a25100554273,v1.11.1,same commit,eb5a34a798c45a534791de7aa408a25100554273,1,2026-11-12T06:56:47Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,f26bd20264b5e50a1b1755cc2585b3464ca5c3b9,v1.10.0,same commit,f26bd20264b5e50a1b1755cc2585b3464ca5c3b9,1,2026-11-07T12:55:21Z,djlint/djLint
+github.com/tombi-toml/tombi-pre-commit,f48750208f2ea4f3e43065bb5ba733c6a8a646f9,v1.9.2,same commit,f48750208f2ea4f3e43065bb5ba733c6a8a646f9,1,2026-10-27T09:03:53Z,djlint/djLint
+github.com/tox-dev/pyproject-fmt,0c8c15d8fe996493035be407c5cf4a288cf6bf8e,v2.25.1,same commit,0c8c15d8fe996493035be407c5cf4a288cf6bf8e,8,2026-07-24T22:22:06+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,2a892e1706c9e0e1f853be3f34a9e04f0d5c86d9,v2.12.1,same commit,2a892e1706c9e0e1f853be3f34a9e04f0d5c86d9,9,2026-02-11T22:55:37Z,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,3a8ef795727fa946dfcb21c5d07b1442c2362c09,v2.23.0,same commit,3a8ef795727fa946dfcb21c5d07b1442c2362c09,8,2026-06-12T22:25:15+02:00,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,3b42b9776870badc9eaffdef9a4a0834b764d87c,v2.29.3,same commit,3b42b9776870badc9eaffdef9a4a0834b764d87c,8,2026-09-08T23:28:58+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,3c6e76e10abcae02303212289efed3413350769c,v2.30.6,same commit,3c6e76e10abcae02303212289efed3413350769c,14,2026-11-16T04:25:16Z,dbfixtures/pytest-postgresql
+github.com/tox-dev/pyproject-fmt,50e0f3aee9dc5747a5f173f79a7417403c18dda6,v2.30.3,same commit,50e0f3aee9dc5747a5f173f79a7417403c18dda6,23,2026-11-04T18:12:08Z,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,51905ea0435df7e0b1dacf8108081e6a14b620bd,v2.16.2,same commit,51905ea0435df7e0b1dacf8108081e6a14b620bd,9,2026-03-08T21:01:00Z,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,57b6ff7bf72affdd12c7f3fd6de761ba18a33b3a,v2.5.1,same commit,57b6ff7bf72affdd12c7f3fd6de761ba18a33b3a,10,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,59e7b26529dc6f15c43063064b8b06ded60d0910,v2.29.4,same commit,59e7b26529dc6f15c43063064b8b06ded60d0910,1,2026-09-14T18:20:06Z,scverse/scverse-misc
+github.com/tox-dev/pyproject-fmt,67cd950188cc8e2611e9ac21d1b032fdd446c601,v2.28.0,same commit,67cd950188cc8e2611e9ac21d1b032fdd446c601,1,2026-08-17T20:38:11+02:00,scverse/scverse-misc
+github.com/tox-dev/pyproject-fmt,68b1ed526e7533ac54a2e42874b99ae6c26807a2,v2.11.0,same commit,68b1ed526e7533ac54a2e42874b99ae6c26807a2,9,2025-11-15T22:55:55Z,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,6e10264313f53d6247a8b1b984f5b5ccf50ba539,v2.21.0,same commit,6e10264313f53d6247a8b1b984f5b5ccf50ba539,9,2026-04-06T22:12:02+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,8184a5b72f4a8fcd003b041ecb04c41a9f34fd2b,v2.6.0,same commit,8184a5b72f4a8fcd003b041ecb04c41a9f34fd2b,9,2025-06-05T10:23:30+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,8a22e281b3f6d1bb298aaabfc165a943a943882c,v2.7.0,same commit,8a22e281b3f6d1bb298aaabfc165a943a943882c,9,2025-10-07T11:07:58+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,91de51aef61c5f2383f03da25604e3d65a8309e0,v2.21.1,same commit,91de51aef61c5f2383f03da25604e3d65a8309e0,8,2026-05-13T11:17:37+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,a72ae8edd6eeddb9d942168912362945651212f8,v2.30.1,same commit,a72ae8edd6eeddb9d942168912362945651212f8,8,2026-10-25T23:27:07Z,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,b82a24a520c5d496cb7b23b4e9b63537c280f51b,v2.27.0,same commit,b82a24a520c5d496cb7b23b4e9b63537c280f51b,1,2026-08-10T18:19:51Z,scverse/scverse-misc
+github.com/tox-dev/pyproject-fmt,bdc53142c79093f52931be2be9aee90756f39f53,v2.29.0,same commit,bdc53142c79093f52931be2be9aee90756f39f53,1,2026-08-31T18:29:29Z,scverse/scverse-misc
+github.com/tox-dev/pyproject-fmt,cc0b0f8d4107cfe80d6571644e639b05aee29128,v2.28.1,same commit,cc0b0f8d4107cfe80d6571644e639b05aee29128,1,2026-08-24T18:20:42Z,scverse/scverse-misc
+github.com/tox-dev/pyproject-fmt,d252a2a7678b47d1f2eea2f6b846ddfdcd012759,v2.11.1,same commit,d252a2a7678b47d1f2eea2f6b846ddfdcd012759,9,2026-01-05T18:20:11Z,adamchainz/django-browser-reload
+github.com/tox-dev/pyproject-fmt,d600c142bb19f521ae6a6a345f94a2efd7937759,v2.26.0,same commit,d600c142bb19f521ae6a6a345f94a2efd7937759,9,2026-08-04T09:42:27+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/tox-ini-fmt,183ade1283cfdec14cfb1cb0044871f13d5d7fe9,1.10.1,same commit,183ade1283cfdec14cfb1cb0044871f13d5d7fe9,8,2026-11-04T18:12:08Z,adamchainz/django-browser-reload
+github.com/tox-dev/tox-ini-fmt,241ced4140307006cfd8b2b9ccfd43b1139cfe4a,1.9.0,same commit,241ced4140307006cfd8b2b9ccfd43b1139cfe4a,8,2026-09-08T23:28:58+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/tox-ini-fmt,4e2cb0e98735e1a57a027d9440b91663e31d10b0,1.6.0,same commit,4e2cb0e98735e1a57a027d9440b91663e31d10b0,9,2025-08-05T12:00:30+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/tox-ini-fmt,69e8f0ead1b1164c731b4a702896e3218feecf0b,1.8.1,same commit,69e8f0ead1b1164c731b4a702896e3218feecf0b,8,2026-08-04T09:42:27+01:00,adamchainz/django-browser-reload
+github.com/tox-dev/tox-ini-fmt,862ac086ad15d25561e66cc5b4af7db6acafa80a,1.10.0,same commit,862ac086ad15d25561e66cc5b4af7db6acafa80a,1,2026-10-25T23:39:29Z,evansd/whitenoise
+github.com/tox-dev/tox-ini-fmt,a55736a49694e73b4b885c78a827d9771515b9dd,1.7.1,same commit,a55736a49694e73b4b885c78a827d9771515b9dd,9,2026-01-05T18:20:11Z,adamchainz/django-browser-reload
+github.com/tox-dev/tox-ini-fmt,be26ee0d710a48f7c1acc1291d84082036207bd3,1.7.0,same commit,be26ee0d710a48f7c1acc1291d84082036207bd3,9,2025-11-15T22:55:55Z,adamchainz/django-browser-reload
+github.com/tox-dev/tox-ini-fmt,e732f664aa3fd7b32cce3de8abbac43f4c3c375d,1.5.0,same commit,e732f664aa3fd7b32cce3de8abbac43f4c3c375d,9,2025-05-15T04:54:09Z,adamchainz/django-browser-reload
+github.com/tox-dev/tox-toml-fmt,5125f601c3e134347288c3d42f3b34298b7cf1be,v1.11.1,same commit,5125f601c3e134347288c3d42f3b34298b7cf1be,8,2026-10-26T22:39:32-07:00,pytest-dev/pytest-env
+github.com/tox-dev/tox-toml-fmt,522f1a9f55dca6596a20adaae2f1f08e61c0f0a4,v1.11.3,same commit,522f1a9f55dca6596a20adaae2f1f08e61c0f0a4,8,2026-11-17T13:29:08-08:00,pytest-dev/pytest-env
+github.com/zendern/pre-commit-hooks,cb3feef6aa5b1864d521e8bc84acc35391146974,v1.3.0,same commit,cb3feef6aa5b1864d521e8bc84acc35391146974,2,2026-11-13T17:33:17-08:00,svix/python-ksuid
+github.com/zizmorcore/zizmor-pre-commit,04a94ec45c8e92de281e3cc55754eb6d9db526a1,v1.25.1,same commit,04a94ec45c8e92de281e3cc55754eb6d9db526a1,1,2026-05-20T21:15:36+02:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,067260dc5fe6ea86b7551bfd6f8b3ba4e6c93129,v1.28.0,same commit,067260dc5fe6ea86b7551bfd6f8b3ba4e6c93129,6,2026-08-01T19:36:52Z,SciTools/cartopy
+github.com/zizmorcore/zizmor-pre-commit,06a39750ec31860bb44f2acf67182c40016cd1e7,v1.32.0,same commit,06a39750ec31860bb44f2acf67182c40016cd1e7,19,2026-11-10T06:54:51Z,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,0703f40666c15722d5402120b1bbd61bc3503772,v1.24.0,same commit,0703f40666c15722d5402120b1bbd61bc3503772,1,2026-04-17T21:54:19+02:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,122913fcf3aa27fa6867c902c3e803b7bff22d28,v1.25.0,same commit,122913fcf3aa27fa6867c902c3e803b7bff22d28,2,2026-05-29T18:10:16-04:00,pypa/build
+github.com/zizmorcore/zizmor-pre-commit,122d24ec728f140b38330ae8b04e3c5fe8b774c5,v1.15.2,same commit,122d24ec728f140b38330ae8b04e3c5fe8b774c5,1,2025-10-15T12:13:48+05:30,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,1e30511413f07e516c1844ba91abce8aca984963,v1.18.0,same commit,1e30511413f07e516c1844ba91abce8aca984963,1,2025-11-30T01:38:58+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,3c10df247c55cf21f75003105b879f145096bd4a,v1.14.2,same commit,3c10df247c55cf21f75003105b879f145096bd4a,1,2025-09-30T01:39:51+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,3e50ebcc1d478936bdb594f0b97f4f006cb4244f,v1.17.0,same commit,3e50ebcc1d478936bdb594f0b97f4f006cb4244f,1,2025-11-26T15:12:26+05:30,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,4480de6c701c7f476b12a986d852cb55ad9ef504,v1.21.0,same commit,4480de6c701c7f476b12a986d852cb55ad9ef504,1,2026-01-20T16:57:46+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,451b56af716f9f0d0c2b816503a3fd0cf8b036fa,v1.29.0,same commit,451b56af716f9f0d0c2b816503a3fd0cf8b036fa,24,2026-09-01T19:40:27Z,SciTools/cartopy
+github.com/zizmorcore/zizmor-pre-commit,5fee7cc03a2498e0ce36a18f36dfb558a30a426c,v1.12.1,same commit,5fee7cc03a2498e0ce36a18f36dfb558a30a426c,1,2025-08-15T11:14:18+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,64a97fb7fa63188393d3215c6e312f5f9c6d0f78,v1.27.0,same commit,64a97fb7fa63188393d3215c6e312f5f9c6d0f78,6,2026-07-24T03:35:28Z,SciTools/cartopy
+github.com/zizmorcore/zizmor-pre-commit,69e8371612aaabe3bb5e548eea7b426475399842,v1.15.0,same commit,69e8371612aaabe3bb5e548eea7b426475399842,1,2025-10-14T14:09:14+02:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,69fa534d69454f44ddd4451b5e2da7a1c48e525b,v1.11.0,same commit,69fa534d69454f44ddd4451b5e2da7a1c48e525b,1,2025-08-11T23:23:42+02:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,77c6d22b0c515f1635e07a99140d2230db2e2c97,v1.16.1,same commit,77c6d22b0c515f1635e07a99140d2230db2e2c97,1,2025-10-29T17:43:49+05:30,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,7b62fec6c4f376218c44a74344d2153ee841da89,v1.23.0,same commit,7b62fec6c4f376218c44a74344d2153ee841da89,1,2026-03-12T18:29:03+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,7fc963270df722f37707d47ff41265fe8f460822,v1.20.0,same commit,7fc963270df722f37707d47ff41265fe8f460822,1,2026-01-10T10:59:40+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,807e9d4c61778a1c3082413cf4ff50629483d8bb,v1.12.0,same commit,807e9d4c61778a1c3082413cf4ff50629483d8bb,1,2025-08-13T15:20:03+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,840cce705b583e3f1f152679df542776eb1a27da,v1.15.1,same commit,840cce705b583e3f1f152679df542776eb1a27da,1,2025-10-14T16:17:52+02:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,86ee5ea442ee969842e00913c6b76c060a7aa8ef,v1.16.3,same commit,86ee5ea442ee969842e00913c6b76c060a7aa8ef,2,2025-11-06T11:27:15+05:30,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,8f753a0c7419954e6ec3923d0a3cd2ddf5523e5b,v1.14.1,same commit,8f753a0c7419954e6ec3923d0a3cd2ddf5523e5b,1,2025-09-28T00:06:48+02:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,9257c6050c0261b8c57e712f632dc4a8010109a9,v1.25.2,same commit,9257c6050c0261b8c57e712f632dc4a8010109a9,11,2026-05-25T09:58:55+02:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,9baeaa387a1df56d3baa6b66227f5de12a8ff94a,v1.14.0,same commit,9baeaa387a1df56d3baa6b66227f5de12a8ff94a,1,2025-09-26T21:57:38+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,a4727cbbcd26d7098e96b9cb738169b59711ae51,v1.24.1,same commit,a4727cbbcd26d7098e96b9cb738169b59711ae51,7,2026-07-20T19:14:36-04:00,SciTools/cartopy
+github.com/zizmorcore/zizmor-pre-commit,b546b77c44c466a54a42af5499dcc0dcc1a3193f,v1.22.0,same commit,b546b77c44c466a54a42af5499dcc0dcc1a3193f,1,2026-01-21T22:15:56+08:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,b933184438555436e38621f46ceb0c417cbed400,v1.13.0,same commit,b933184438555436e38621f46ceb0c417cbed400,1,2025-09-13T10:40:13+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,bbd57e2e77d04e39722d2976d5d6bfa227f101e8,v1.16.2,same commit,bbd57e2e77d04e39722d2976d5d6bfa227f101e8,1,2025-11-02T10:03:43+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,c2a58da700f433eee600b605a327e6e346f76043,v1.17.0,tag points elsewhere,3e50ebcc1d478936bdb594f0b97f4f006cb4244f,1,2025-11-26T01:47:54+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,c92afdf2c6ca336aaa8f39e2bd8d48f62dbd8e1f,v1.31.1,same commit,c92afdf2c6ca336aaa8f39e2bd8d48f62dbd8e1f,33,2026-11-01T19:36:50Z,SciTools/cartopy
+github.com/zizmorcore/zizmor-pre-commit,cef8b8350da46d8114c7e6b7272aebdccdf193ce,v1.30.0,same commit,cef8b8350da46d8114c7e6b7272aebdccdf193ce,16,2026-09-10T02:52:52+02:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,d0bc12378d4f1619265f64726c5726f2c072a7ed,v1.16.0,same commit,d0bc12378d4f1619265f64726c5726f2c072a7ed,1,2025-10-24T17:41:52+05:30,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,d25b2b1dc80689fb633f21f6978bba69871181d3,v1.31.0,same commit,d25b2b1dc80689fb633f21f6978bba69871181d3,1,2026-10-15T11:32:24-04:00,notatallshaw/nab
+github.com/zizmorcore/zizmor-pre-commit,e3eebf65325ccc992422292cb7a4baee967cf815,v1.26.1,same commit,e3eebf65325ccc992422292cb7a4baee967cf815,17,2026-07-01T01:58:01+02:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,ea18690d7f8e44203c9efd7bc6229447d02e3951,v1.19.0,same commit,ea18690d7f8e44203c9efd7bc6229447d02e3951,1,2025-12-23T13:26:38+05:30,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,ea2eb407b4cbce87cf0d502f36578950494f5ac9,v1.23.1,same commit,ea2eb407b4cbce87cf0d502f36578950494f5ac9,4,2026-03-12T23:52:51+01:00,apache/airflow
+github.com/zizmorcore/zizmor-pre-commit,eceb361ada9e95f78db843bf214d5691568f5c36,v1.5.2,same commit,eceb361ada9e95f78db843bf214d5691568f5c36,1,2026-09-01T08:43:17-07:00,python/mypy
+github.com/zizmorcore/zizmor-pre-commit,fa412071e4f5d44d44f9e365f4676f9df92456a2,v1.30.1,same commit,fa412071e4f5d44d44f9e365f4676f9df92456a2,25,2026-10-01T19:37:40Z,SciTools/cartopy
+gitlab.com/pycqa/flake8,05f6544aef321e2fee03a1277ce2eef8880fb927,3.8.3,hook repository unreadable,,2,2020-07-11T18:44:40+03:00,hukkin/mdformat
+gitlab.com/pycqa/flake8,55855a5e3b1ab82f4bbcb899b368fbb0afbe7ee8,3.9.1,hook repository unreadable,,2,2021-04-20T02:12:55+02:00,hukkin/mdformat
+gitlab.com/pycqa/flake8,56370aae451722f9d77a5ccd6fb6e231a4a8e651,3.9.0,hook repository unreadable,,1,2021-03-21T18:19:29+02:00,hukkin/mdformat
+gitlab.com/pycqa/flake8,735cfe7e1c57a8e05f660ba75de72313005af54a,3.8.2,hook repository unreadable,,1,2020-06-08T21:08:58+10:00,python-pillow/Pillow
+gitlab.com/pycqa/flake8,bb6a530e28acab8d3551043b3e8709db8bcbac6b,3.8.4,hook repository unreadable,,2,2020-11-12T14:53:23+02:00,hukkin/mdformat
+gitlab.com/pycqa/flake8,dcd740bc0ebaf2b3d43e59a0060d157c97de13f3,3.9.2,hook repository unreadable,,3,2021-05-12T01:14:05+03:00,hukkin/mdformat

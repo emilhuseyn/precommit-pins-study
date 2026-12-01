@@ -350,4 +350,5 @@ def main():
     print("\nunmapped hook repositories (top 25):", unmapped.most_common(25))
 
 
-main()
+if __name__ == "__main__":
+    main()

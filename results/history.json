@@ -1,0 +1,114 @@
+{
+ "history_files": 1338,
+ "history_failures": {},
+ "unparsable_versions": 280,
+ "repos_with_history": 1338,
+ "commits_touching_config_median": 12.0,
+ "config_age_days_median": 1238.65,
+ "repos_with_any_pin_change": {
+  "k": 1109,
+  "n": 1338,
+  "pct": 82.9,
+  "ci95": [
+   80.8,
+   84.8
+  ]
+ },
+ "pin_changes": 64152,
+ "direction": {
+  "up": 62252,
+  "same version": 638,
+  "down": 562,
+  "unknown": 700
+ },
+ "actor": {
+  "pre-commit.ci": {
+   "k": 38415,
+   "n": 64152,
+   "pct": 59.9,
+   "ci95": [
+    59.5,
+    60.3
+   ]
+  },
+  "person": {
+   "k": 19843,
+   "n": 64152,
+   "pct": 30.9,
+   "ci95": [
+    30.6,
+    31.3
+   ]
+  },
+  "Renovate": {
+   "k": 3699,
+   "n": 64152,
+   "pct": 5.8,
+   "ci95": [
+    5.6,
+    5.9
+   ]
+  },
+  "other bot": {
+   "k": 1239,
+   "n": 64152,
+   "pct": 1.9,
+   "ci95": [
+    1.8,
+    2.0
+   ]
+  },
+  "Dependabot": {
+   "k": 956,
+   "n": 64152,
+   "pct": 1.5,
+   "ci95": [
+    1.4,
+    1.6
+   ]
+  }
+ },
+ "latency_n": {
+  "person": 16838,
+  "bot": 40117
+ },
+ "latency_median_days": {
+  "person": 10.03,
+  "bot": 4.91
+ },
+ "latency_median_days_by_actor": {
+  "person": 10.03,
+  "pre-commit.ci": 5.03,
+  "Dependabot": 8.175,
+  "other bot": 2.73,
+  "Renovate": 1.79
+ },
+ "latency_n_by_actor": {
+  "person": 16838,
+  "pre-commit.ci": 35545,
+  "Dependabot": 768,
+  "other bot": 993,
+  "Renovate": 2811
+ },
+ "latency_negative": 174,
+ "latency_mw_bot_vs_person": {
+  "n1": 40117,
+  "n2": 16838,
+  "U": 253110891.5,
+  "z": -47.267,
+  "p": 0.0,
+  "rank_biserial": 0.251
+ },
+ "skipped_median_by_actor": {
+  "bot": 0.0,
+  "person": 1
+ },
+ "frozen_pairs": 786,
+ "frozen_status": {
+  "same commit": 616,
+  "tag points elsewhere": 140,
+  "tag absent now": 24,
+  "hook repository unreadable": 6
+ },
+ "tags_read_on": "2026-12-01"
+}
